@@ -14,6 +14,97 @@
 <description>&lt;!doctype html&gt;&lt;html lang=&quot;zh&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;文献精选 2026-12-02&lt;/title&gt;&lt;style&gt;body{font-family:-apple-system,sans-serif;max-width:680px;margin:auto;padding:12px;line-height:1.6;color:#222;background:#fafafa}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0}.t{font-weight:600}.cn{color:#333;margin:.15em 0 .2em}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;文献精选 2026-12-02（10 篇）&lt;/h1&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. Root microbiota enhance rice salt tolerance via a specific bacterial metabolite&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;根系微生物群通过一种特定细菌代谢物增强水稻耐盐性&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Genetics&lt;/div&gt;&lt;p&gt;对不同耐盐性水稻品种的根系细菌群落分析发现，可遗传的微生物类群与植株在盐胁迫下的表现密切相关，全基因组关联还定位到与关键类群相关的宿主区间。水稻基因 OsLEA12 在盐胁迫下通过根系分泌的脱落酸信号招募根际细菌 Pannonibacter phragmitetus P5，该菌产生代谢物 pannoniphragmitoside A，经调控 OsHKT1;4 介导的 Na+/K+ 稳态来提高耐盐性。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：今天最值得先看的一篇：把水稻耐盐、宿主基因和功能根际微生物及其代谢物连成一条完整通路，直接贴合作物胁迫方向。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41588-026-02847-w&quot;&gt;https://doi.org/10.1038/s41588-026-02847-w&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. Jasmonate signaling regulates rice inflorescence branching through the OsJAZ1-DST-OsCKX2 regulatory module&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;茉莉酸信号通过 OsJAZ1–DST–OsCKX2 调控模块调节水稻花序分枝&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;&lt;p&gt;茉莉酸（JA）缺乏或不敏感突变体产生更多二次枝和颖花，而 OsCOI1A 过量表达则相反。低 JA 水平使抑制因子 OsJAZ1 积累，与锌指转录因子 DST 互作并抑制其对细胞分裂素氧化酶基因 OsCKX2 的激活，从而调节细胞分裂素稳态和花序分枝；该 JA–CK 途径在拟南芥中也影响花数。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：在 The Plant Cell 上把茉莉酸信号、分生组织和细胞分裂素代谢接到水稻穗分枝这一产量相关性状上，机制完整。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag370&quot;&gt;https://doi.org/10.1093/plcell/koag370&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. Engineered TasR genome editors enhance target-motif-independent editing in plants&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;工程改造的 TasR 基因组编辑器增强植物中不依赖靶序列基序的编辑&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（molecular biology）&lt;/div&gt;&lt;p&gt;TIGR-Tas 是不同于 CRISPR-Cas 的紧凑型 RNA 引导核酸酶，不依赖严格的 PAM/TAM 等靶基序，但野生型 TasR 编辑活性很低。作者通过酵母功能筛选改造 ParTasR，得到的 TasRe4 和 TasRe9 在植物中仍保持不依赖基序的靶向能力，在部分位点编辑效率最高约 23%，较野生型提高约 50 倍；该核糖核蛋白体积约为 SpCas9 的 25%。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：针对植物基因组中 CRISPR 难以触及的位点，给出可在植物中验证的、不依赖靶基序的紧凑编辑工具。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.11.23.768706&quot;&gt;https://doi.org/10.64898/2026.11.23.768706&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. Sequential PRC2 activities establish and maintain the H3K27me3 landscape during Arabidopsis embryogenesis&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;PRC2 的序贯活性在拟南芥胚胎发生过程中建立并维持 H3K27me3 景观&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（plant biology）&lt;/div&gt;&lt;p&gt;作者对拟南芥胚胎连续发育阶段的 H3K27me3 做了图谱分析，并比较催化亚基 MEDEA（MEA）与 CURLY LEAF（CLF）的作用。该修饰在球形胚期已广泛建立，成熟期发生动态重塑。尽管 MEA 积累较低、表达窗口较短，其对胚胎体轴相关调控因子的 H3K27me3 影响却更为关键，且在得以发育的 mea 胚中可持续至成熟期；CLF 缺失影响的位点少得多，且主要与防卫反应相关。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把 PRC2 催化亚基的功能分化落到胚胎染色质景观上，对植物发育表观基因组很有参考价值。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.11.27.769667&quot;&gt;https://doi.org/10.64898/2026.11.27.769667&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. MSCquartets 3.3: fast inference of species networks and trees of blobs under the multispecies coalescent&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;MSCquartets 3.3：在多物种溯祖模型下快速推断物种网络与 blob 树&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Bioinformatics&lt;/div&gt;&lt;p&gt;该 R 包用于在溯祖模型下由基因树检验和推断物种关系。3.3 版新增 TINNiK 与 ECToBlob，可在网络多物种溯祖模型（NMSC）下推断 tree of blobs，并实现用于 level-1 网络推断的快速算法 NANUQ+；全部功能通过 C++ 加速，还提供 Shiny 应用以便探索基本分析。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：直接服务谱系与进化分析中的网状进化和不完全谱系分选，是可立刻上手的方法更新。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/bioinformatics/btag775&quot;&gt;https://doi.org/10.1093/bioinformatics/btag775&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. SampleDisco: harmonizing single-cell data across studies and modalities to reveal sample heterogeneity&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;SampleDisco：跨研究与模态调和单细胞数据以揭示样本异质性&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（bioinformatics）&lt;/div&gt;&lt;p&gt;当样本表型未知、来自不同研究而存在批次效应，或采用不同组学模态时，样本水平的相似性难以准确度量。SampleDisco 是无监督框架，在共享嵌入空间中整合多分辨率细胞组成，以及相对参考的细胞类型特异分子谱平均位移，从而在无需配对测量的情况下做跨模态样本嵌入，并用于发现样本亚型和跨队列、跨模态的标签迁移。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把单细胞分析从细胞水平转到样本水平的跨研究、跨模态整合，贴合单细胞方法兴趣。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.11.27.769813&quot;&gt;https://doi.org/10.64898/2026.11.27.769813&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Dhurrin metabolism in sorghum: trade-offs among crop domestication, abiotic stress adaptation and forage-food safety&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;高粱中的蜀黍苷代谢：作物驯化、非生物胁迫适应与饲草–食品安全性之间的权衡&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Frontiers in Plant Science&lt;/div&gt;&lt;p&gt;这篇综述围绕高粱氰苷蜀黍苷（dhurrin）把驯化、生态适应与食用/饲用安全联系起来，综合其生物合成、转录调控和两条分解途径，讨论驯化过程中生氰能力被保留甚至增强的现象，并评估完全消除蜀黍苷是否总是可取。作者主张探索组织特异、环境响应的优化，并评述从 EMS 无氰突变体到 CRISPR 精准调控等策略。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把作物驯化、胁迫适应和代谢安全性放在同一框架里讨论，很贴合驯化与作物胁迫方向。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1951065&quot;&gt;https://doi.org/10.3389/fpls.2026.1951065&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. Parental cold and heat stresses shape intergenerational stress memory and offspring heat responses in rapeseed (Brassica napus L.)&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;亲代冷、热胁迫塑造油菜的代际胁迫记忆及子代热响应&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Journal of Experimental Botany&lt;/div&gt;&lt;p&gt;作者在亲代分别施加冷（4 °C、3 周）、热（38 °C、2 天）、先冷后热或无胁迫，并在子代幼苗期再施加热胁迫。亲代温度胁迫影响花期、分枝、角果数、千粒重、含油量及脂肪酸组成；子代的叶绿素、抗氧化响应和叶片相对含水量随亲代胁迫历史而异，表明子代耐热表现取决于亲代胁迫的类型与顺序。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：在油菜中用较完整的生理与分子指标展示代际温度胁迫记忆，对作物胁迫研究有直接启发。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/jxb/erag585&quot;&gt;https://doi.org/10.1093/jxb/erag585&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. CARD: causal representation and continuous dynamics for generalizable cellular perturbation response prediction&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;CARD：用于可泛化细胞扰动响应预测的因果表征与连续动力学&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（bioinformatics）&lt;/div&gt;&lt;p&gt;CARD 将因果调控表征与连续动力学结合，用初始细胞状态、被扰动基因的语义以及局部因果调控背景，条件化一个从无扰动到扰动状态的整流流（rectified-flow）模型。在五个单细胞扰动数据集上，对单基因、双基因和未见扰动的预测均优于已有方法，并能借助药物相关基因代理，将遗传扰动泛化到药物诱导的转录响应。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：针对单细胞扰动建模的核心问题——如何更可泛化地预测干预响应，方法完整且有多数据集对照。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.11.26.769387&quot;&gt;https://doi.org/10.64898/2026.11.26.769387&lt;/a&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. Suppression of aberrant small silencing RNAs derived from stem-loop structures requires Pol IV complex across plants&lt;/div&gt;&lt;div class=&quot;cn&quot;&gt;抑制源自茎环结构的异常小沉默 RNA 在植物中需要 Pol IV 复合物&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Journal of Experimental Botany&lt;/div&gt;&lt;p&gt;已知植物特异的 RNA 聚合酶 IV（Pol IV）通过 24 nt sRNA 介导 RNA 指导的 DNA 甲基化（RdDM）。作者发现 Pol IV 缺失会产生一类异常的 Pol II 来源 sRNA，且这类被 Pol IV 抑制的 sRNA 从苔藓到玉米的植物谱系中普遍存在。它们常来自茎环前体，经 DCL1 加工并载入 AGO，可通过转录后基因沉默靶向发育基因。这表明 Pol IV 复合物还作为异常 RNA 产生的负调控因子，在陆地植物基因组中保守地抑制全基因组 PTGS。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把 Pol IV 的功能从经典 RdDM 扩展到跨植物类群保守的异常 sRNA 抑制，对植物基因组与进化都有意义。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/jxb/erag602&quot;&gt;https://doi.org/10.1093/jxb/erag602&lt;/a&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</description>
 </item>
 <item>
+<title>每日文献推荐 · 2026-12-01</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-01</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-01</guid>
+<pubDate>Tue, 01 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;&lt;html lang=&quot;zh&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;文献精选 2026-12-01&lt;/title&gt;&lt;style&gt;body{font-family:-apple-system,sans-serif;max-width:680px;margin:auto;padding:12px;line-height:1.6;color:#222;background:#fafafa}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0}.t{font-weight:600}.v{color:#777;font-size:.9em}.n{color:#8a5a00;font-size:.85em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}.top{color:#666;font-size:.9em;margin:4px 0 12px}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-01（10 篇）&lt;/h1&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;1. Gibberellins repress flowering in Citrus by disrupting DELLA–NF-YA1 activation of FT&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;赤霉素通过破坏 DELLA–NF-YA1 对 FT 的激活来抑制柑橘开花&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist · 2026-11-27&lt;/div&gt;
+&lt;p&gt;在柑橘中证明 GA 抑制成花基因 CiFT3 并不经过已知的果实依赖抑制子 CcMADS19 通路,果载也不提高诱导期叶片的 GA 水平;真正的机制是 GA 去稳定 DELLA 蛋白并下调 NF-YA1,拆散 DELLA–NF-YA1 转录模块,从而关闭 CiFT3;低温则降低 GA、促进 CiFT3,把环境与激素调控接到成花诱导上。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把「果实来源 GA 抑制开花」的教科书级旧模型直接改写了,GA 生理与果树成花调控方向都值得记一笔。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1111/nph.71777&quot;&gt;https://doi.org/10.1111/nph.71777&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;2. Epistasis of two classical color genes, B and L-2, synergistically controls carotenoid accumulation in squash&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;两个经典颜色基因 B 与 L-2 的上位性协同控制南瓜类胡萝卜素积累&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;The Plant Cell · 2026-11-27&lt;/div&gt;
+&lt;p&gt;鉴定出南瓜两个经典上位基因的分子身份:B 是镁螯合酶 H 亚基的截短形式(CpCHLHB),L-2 是拟南芥 PRR2 的同源物(CpAPRR2-A);两者互作大幅上调类胡萝卜素限速酶基因 CpPSY-A 的转录,双显性组合产生强橙色果肉;野生型 CpCHLHb 与 CpAPRR2-A 互作则会削弱后者对 CpPSY-A 的激活。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：遗传学教科书里的经典上位性案例终于落到分子机制,顺带解释了果实营养品质的调控基础。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1093/plcell/koag369&quot;&gt;https://doi.org/10.1093/plcell/koag369&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;3. Phosphorylation of HSFA6b by SnRK2.2 and SnRK2.3 promotes ABA-mediated drought tolerance in Arabidopsis&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;SnRK2.2/2.3 对 HSFA6b 的磷酸化促进拟南芥 ABA 介导的耐旱性&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist · 2026-11-29&lt;/div&gt;
+&lt;p&gt;ABA 激活的激酶 SnRK2.2/2.3 直接磷酸化热激转录因子 HSFA6b(Ser154),提高其蛋白稳定性、促进核积累并增强转录活性,进而激活 DREB2A、APX2 等胁迫响应基因;磷酸模拟形式的 HSFA6b 可部分挽救干旱敏感表型。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：给「ABA 信号如何直接调制热激因子家族」补上一块机制空白,ABA×HSF 交叉是胁迫信号里少有人做的接口。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1111/nph.71790&quot;&gt;https://doi.org/10.1111/nph.71790&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;4. The PIF4–BBX17–FBA8 module integrates light quality and cold signaling to enhance tomato chilling tolerance via sugar accumulation&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;PIF4–BBX17–FBA8 模块通过糖积累整合光质与低温信号、增强番茄耐冷性&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist · 2026-11-29&lt;/div&gt;
+&lt;p&gt;低温与低红光:远红光比例(L-R:FR)协同诱导 BBX17 的转录与蛋白;BBX17 与果糖-1,6-二磷酸醛缩酶 FBA8 互作,增强其酶活性与稳定性,促进蔗糖、果糖等可溶性糖积累;bbx17 突变体失去光质差异带来的耐冷增益,过表达则增强耐冷。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：「光配方」提升设施作物耐冷的分子线路图,光质-代谢-胁迫三方整合做得完整,设施园艺方向直接可用。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1111/nph.71753&quot;&gt;https://doi.org/10.1111/nph.71753&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;5. Polygenic adaptation and ancestral variation underpin the seed evolution of Arabidopsis thaliana&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;多基因适应与祖先变异共同支撑拟南芥的种子演化&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology · 2026-11-27&lt;/div&gt;
+&lt;p&gt;利用富集 relict(祖遗)等位基因且种群结构极小的自然群体,比较南欧/非洲 relict 与全球 non-relict 两类拟南芥的深度种子性状分化(non-relict 种子更小、每果更多、萌发率更高),解析以现存变异为基础、多基因架构驱动的演化路线。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把「standing variation + 多基因适应」这条常被大效应突变叙事盖住的演化路线,做成了可操作的实证系统。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag887&quot;&gt;https://doi.org/10.1093/plphys/kiag887&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;6. Cellular constraints and flexibility in the repeated evolution of leaf miniaturisation&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;叶片小型化重复演化中的细胞约束与弹性&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Annals of Botany · 2026-11-26&lt;/div&gt;
+&lt;p&gt;以屋久岛 26 种矮化植物及其非矮化近缘种做比较解剖:矮化叶一般靠细胞数目减少而非细胞变小实现,并检验该模式在高山、贫营养、鹿啃食等不同矮化系统间的共享程度,量化重复适应演化中的发育约束与弹性。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：26 对同属/同种配对的「重复演化」取样设计难得,是发育约束 vs. 适应弹性的现成案例库。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1093/aob/mcag371&quot;&gt;https://doi.org/10.1093/aob/mcag371&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;7. The molecular phenotypes of null alleles in cells (MorPhiC) data resource&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;MorPhiC:细胞中无效等位基因分子表型的数据资源&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Nucleic Acids Research · 2026-11-26&lt;/div&gt;
+&lt;p&gt;MorPhiC 数据门户整合人类基因靶向失活的分子与细胞后果数据,第 4 版(2026 年 8 月)覆盖 300 余个基因,含 bulk/单细胞 RNA-seq、Perturb-seq、SLAM-seq、染色质可及性与代谢组;以基因为中心导航,整合实验背景、扰动策略(DNA/RNA/蛋白层面)、细胞模型(hiPSC 及类器官等衍生体系)与标准化分析。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：基因扰动的「分子表型图谱」资源化,对单细胞扰动建模既是数据源也是基准。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1093/nar/gkag1238&quot;&gt;https://doi.org/10.1093/nar/gkag1238&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;8. Rapid, accurate, and memory-frugal sub-gene-level quantification of probe-based, multiplexed single-cell data&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;面向探针式多重单细胞数据的快速、精准、低内存亚基因水平定量&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv · 2026-11-25 · 预印本&lt;/div&gt;
+&lt;p&gt;把 simpleaf/piscem/alevin-fry 工具链扩展到探针式多重单细胞检测:小探针面板用缓存友好的哈希索引直接 k-mer 查表,线程代理分配共享线程预算,配合样本域条形码纠错表与免排序外存整理处理层级条形码;在 5 个 10x Flex 数据集、44 个样本上,每个文库都取得最短运行时间与最低峰值内存,基因表达估计与既有工具一致。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：Flex/探针式多重单细胞正成为多样本实验主流,低内存定量决定能在本机跑多大规模。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.64898/2026.11.05.764594&quot;&gt;https://doi.org/10.64898/2026.11.05.764594&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;9. Chromosome-scale genome assembly of multinucleate heterokaryotic Rhizoctonia solani AG1-IB&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;多核异核立枯丝核菌 AG1-IB 的染色体级基因组组装&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv · 2026-11-26 · 预印本&lt;/div&gt;
+&lt;p&gt;用纳米孔长读 + Hi-C 挂载 + 短读抛光,做出 AG1-IB 单倍型感知的染色体级组装(两套核基因组单倍型,BUSCO 完整度 &amp;gt;96%,核基因组 N50 超 2 Mb);两单倍型间差异超过 60 万个 SNP、8 万个 indel,平均核苷酸一致性 97.75%,异核体单倍型间的分化程度堪比不同地理与宿主来源的菌株。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：异核真菌的「双单倍型」组装直接刻画 heterokaryosis 的基因组现实,作物病原群体基因组又多一份高质量参考。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.64898/2026.11.25.769220&quot;&gt;https://doi.org/10.64898/2026.11.25.769220&lt;/a&gt;
+&lt;/div&gt;
+&lt;div class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;10. Single-cell variant-to-enhancer-to-gene map for coronary artery disease&lt;/div&gt;
+&lt;div lang=&quot;zh-CN&quot;&gt;冠心病的单细胞「变异-增强子-基因」图谱&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Nature · 2026-11-25&lt;/div&gt;
+&lt;p&gt;对 44 例人冠状动脉做单核多组学(表达+染色质可及性),构建全基因组单细胞 variant-to-enhancer-to-gene 图谱:鉴定 11,269 个染色质可及性 QTL,平滑肌细胞中变异效应随细胞状态改变(向纤维肌细胞命运转变时,AP-1 基序破坏的增强子抑制被放大);并以 15 例动脉的基因组级 Hi-C 定位 ADAMTS7 位点的等位依赖增强子。(非植物,方法学可借鉴)&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：非编码 GWAS 变异落到细胞状态依赖的调控元件,caQTL+动态建模+构象捕获的组合拳值得移植到作物复杂数量性状研究。&lt;/p&gt;
+&lt;a href=&quot;https://doi.org/10.1038/s41586-026-11275-z&quot;&gt;https://doi.org/10.1038/s41586-026-11275-z&lt;/a&gt;
+&lt;/div&gt;
+&lt;/body&gt;&lt;/html&gt;</description>
+</item>
+<item>
 <title>每日文献推荐 · 2026-11-29</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-11-29</link>
 <guid isPermaLink="false">urn:literature-digest:2026-11-29</guid>
