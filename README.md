@@ -19,4 +19,4 @@ Published from local digests via `zotwatch-workspace/scripts/publish_digest_rss.
 Does **not** use or modify `Yorks0n/zotwatch-feed`.
 
 <!-- latest-digest -->
-最近一期：2026-12-01 · [订阅 RSS](https://yorks0n.github.io/literature-digest-rss/feed.xml)
+最近一期：2026-12-02 · [订阅 RSS](https://yorks0n.github.io/literature-digest-rss/feed.xml)
