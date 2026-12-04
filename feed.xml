@@ -5,7 +5,125 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-04</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-04</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-04</guid>
+<pubDate>Fri, 04 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang=&quot;zh&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;utf-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+  &lt;title&gt;文献精选 2026-12-04&lt;/title&gt;
+  &lt;style&gt;
+    body{font-family:-apple-system,sans-serif;max-width:680px;margin:auto;padding:12px;line-height:1.6;color:#222;background:#fafafa}
+    .c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0}
+    .t{font-weight:600}
+    .cn{color:#333;margin:.15em 0 .2em}
+    .v{color:#777;font-size:.9em}
+    .r{color:#0a6b4f}
+    a{color:#1a5fb4;word-break:break-all}
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;文献精选 2026-12-04（10 篇）&lt;/h1&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;1. A natural ZmDGK4 allele accelerates maize grain dehydration via endoplasmic-reticulum-localized phosphatidic acid signalling&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;一个天然 ZmDGK4 等位基因通过内质网定位的磷脂酸信号加速玉米籽粒脱水&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;Nature Plants&lt;/div&gt;
+    &lt;p&gt;成熟时籽粒含水量过高仍是玉米机械收获的主要限制。作者发现内质网定位的二酰甘油激酶 ZmDGK4 的有利天然等位基因，可在不损害产量相关性状的前提下加速籽粒脱水。ZmDGK4 催化产生不饱和磷脂酸，形成脂质介导的发育检查点，增强内质网能力并维持脱落酸信号，使籽粒及时从灌浆转入物理干燥。该优等位基因同时提高表达水平与催化活性；将其导入不同杂交种背景均可稳定降低籽粒含水量。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：今天最值得先看的一篇：把玉米收获湿度这一关键农艺性状落到内质网磷脂酸信号和 ABA 通路上，并给出可直接用于育种的天然等位基因。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1038/s41477-026-02457-8&quot;&gt;https://doi.org/10.1038/s41477-026-02457-8&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;2. An ancient fusion gene harboring kinase and transcription factor domains confers stem rust resistance in wheat&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;一个含激酶与转录因子结构域的古老融合基因赋予小麦秆锈病抗性&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;Nature Genetics&lt;/div&gt;
+    &lt;p&gt;作物野生祖先是抗病新变异的重要来源。作者结合全基因组测序、诱变和转基因互补，定位并解析了来自拟斯卑尔脱山羊草（Aegilops speltoides）的小麦秆锈病抗性基因 Sr39 与 Sr32。二者编码古老激酶–CBP60-like 转录因子融合蛋白 PKCL1 的等位变异，激酶活性对病抗必需。PKCL1 对多种秆锈菌小种具广谱抗性，侵染后在核内富集，转录组与植物激素分析将其抗病响应与水杨酸依赖途径联系起来。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：把小麦野生近缘种的广谱秆锈病抗性落到一种激酶–转录因子融合蛋白上，兼具作物抗病与免疫因子进化两条线索。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1038/s41588-026-02850-1&quot;&gt;https://doi.org/10.1038/s41588-026-02850-1&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;3. RNA-directed DNA methylation of two PtrCAld5H promoters regulates syringyl-monolignol biosynthesis during wood formation&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;两个 PtrCAld5H 启动子的 RNA 指导的 DNA 甲基化调控木材形成过程中的丁香基木质素单体生物合成&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;
+    &lt;p&gt;被子植物在愈创木基（G）木质素之外演化出丁香基（S）木质素支路，依赖于松柏醛 5-羟化酶（CAld5H），但其在木材形成中的表达调控仍不清楚。作者在毛果杨中发现，木质素通路基因中仅 PtrCAld5H1 与 PtrCAld5H2 的启动子受到 RdDM 的 CHH 甲基化调控；PtrDRM2 是主要的甲基转移酶，并与 PtrAGO4/6、PtrRDM1 互作。分化木质部中 PtrDRM2 表达下降伴随 CHH 甲基化降低和 CAld5H 转录激活；敲除 PtrDRM2 会提高 S-木质素积累，过表达则相反。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：把 RdDM/CHH 甲基化直接接到木材形成中的单体木质素调控上，对植物表观基因组与木质纤维素改良都很有用。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1111/nph.71797&quot;&gt;https://doi.org/10.1111/nph.71797&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;4. Phosphorylated PdbKH1 and its interacting protein PdbTad2 regulate salt-stress responses in Shanxin poplar&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;磷酸化的 PdbKH1 及其互作蛋白 PdbTad2 调控山新杨的盐胁迫响应&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;The Plant Journal&lt;/div&gt;
+    &lt;p&gt;KH 结构域蛋白在植物盐胁迫适应中的作用仍不清楚。作者从山新杨（Populus davidiana × Populus bolleana）中鉴定到盐诱导的 PdbKH1：正常条件下它负调控生长，过表达则提高耐盐性，表现为根冠比和抗氧化能力上升、电解质外渗、丙二醛及 Na+/K+ 比下降；敲除则相反。盐胁迫下 PdbKH1 经 PdbCIPK1 依赖的 Ser-267 磷酸化被激活；它还以不依赖该磷酸化的方式与 tRNA 腺苷脱氨酶 PdbTad2 互作，维持其蛋白稳态，这对耐盐必不可少。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：在木本植物中把 KH 蛋白磷酸化与 tRNA 修饰酶互作连成一条盐胁迫适应通路，贴合作物/树木胁迫研究方向。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1111/tpj.71200&quot;&gt;https://doi.org/10.1111/tpj.71200&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;5. Essential and isoform-specific functions of stand-alone SPX receptors in plants&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;植物独立 SPX 受体的必需功能与亚型特异性功能&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;bioRxiv（plant biology）&lt;/div&gt;
+    &lt;p&gt;独立 SPX 蛋白是植物磷酸盐稳态中的肌醇焦磷酸（PP-InsP）受体，但高等突变体此前未见报道。拟南芥高等 spx 突变体矮化、超累积肌醇六磷酸与 PP-InsPs，并表现组成型缺磷响应，这些表型可被破坏 PHR1 所抑制，而不能被破坏其他 SPX 调控的转录因子所抑制。地钱（Marchantia polymorpha）的单一 SPX 受体也影响叶状体形态，并改变一套由 PP-InsP 合成酶、MpSPX 与 PHR1 同源基因共同控制的保守细胞壁基因表达。比较与结构–功能分析显示拟南芥 SPX1–4 功能部分重叠、部分特异，并可用设计蛋白结合物在植株中做亚型特异性靶向。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：补上植物独立 SPX 受体的遗传证据缺口，并把拟南芥与地钱的磷酸盐信号放到同一框架里，与用户兴趣库的相似度也很高。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.64898/2026.11.30.770256&quot;&gt;https://doi.org/10.64898/2026.11.30.770256&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;6. Prime editing validates the major functional variant of the flowering time gene Photoperiod-H1 in barley&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;引导编辑验证大麦开花时间基因 Photoperiod-H1 的主要功能变异&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;bioRxiv（plant biology）&lt;/div&gt;
+    &lt;p&gt;欧洲春大麦中选留的 ppd-H1 单倍型对发育时间、茎蘖与穗结构及胁迫敏感性有多效影响，但连锁的非同义变异中何者是功能位点一直不清。结构分析指向保守 CCT 结构域中的甘氨酸到色氨酸替换（G659W）。作者用 PE5max 引导编辑，将相应的 G-to-T 替换引入已回交导入春大麦品种 Golden Promise 的野生型 Ppd-H1 等位基因，即可重现延迟花序发育与开花、穗育性下降，并在对照和高温下强烈下调成花素 FLOWERING LOCUS T1（FT1），而不改变核心生物钟基因的昼夜表达。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：用引导编辑在大麦中定点验证自然等位基因的因果变异，是基因组编辑服务作物抽穗期与驯化改良的好例子。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.64898/2026.11.30.770425&quot;&gt;https://doi.org/10.64898/2026.11.30.770425&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;7. Whole-genome duplication drives reciprocal coevolution of rediploidization and 3D genome architecture&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;全基因组复制驱动再二倍化与三维基因组结构的相互协同进化&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;bioRxiv（evolutionary biology）&lt;/div&gt;
+    &lt;p&gt;全基因组复制（WGD）后的再二倍化历时漫长。作者比较共享祖先异源四倍体事件的玉米、摩擦禾（Tripsacum dactyloides）与二倍体近缘种高粱，结合新的单倍型分辨摩擦禾基因组、Hi-C 推断的三维结构及染色质图谱，发现祖先 A/B 区室状态可在 WGD 很久之后仍预测重复基因的分馏丢失；基因组重排会通过沿染色体臂移动位点来改变区室，局部 DNA 丢失则会消除 TAD 边界。在更大尺度上，基因丢失还通过 condensin II 剂量赤字增强着丝粒簇集，这一现象见于从禾本科到非洲爪蟾的独立多倍体中。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：把作物基因组中的 WGD、基因分馏和三维核结构放在同一进化过程里看，对比较基因组与谱系进化都很有启发。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.64898/2026.12.01.770628&quot;&gt;https://doi.org/10.64898/2026.12.01.770628&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;8. Control of panicle branching and grain number by the Gnp4-LAX1-RGN1 regulatory module in rice&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;Gnp4–LAX1–RGN1 调控模块控制水稻穗分枝与粒数&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;The Plant Journal&lt;/div&gt;
+    &lt;p&gt;穗型是作物产量的基础，但其调控网络及进化保守性仍不清楚。作者表明，水稻中 LAX1 直接激活 RGN1，以调控穗分枝与粒数；Gnp4 与 LAX1 物理互作并提高 LAX1 蛋白积累，从而促进其对 RGN1 的转录激活。进一步分析显示，RGN1 在小麦和谷子的花序发育中也具有保守功能。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：给出一条控制水稻穗分枝与粒数的保守模块，并延伸到小麦和谷子，承接作物花序发育与产量性状。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1111/tpj.71276&quot;&gt;https://doi.org/10.1111/tpj.71276&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;9. A Structural Perspective on Signaling Mechanisms of Plant Phytochromes&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;从结构视角看植物光敏色素的信号机制&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+    &lt;p&gt;这篇综述总结了冷冻电镜带来的全长植物光敏色素结构进展，涵盖 phyA 的 apo 形式、生理上无活性的红光吸收（Pr）形式（phyA 与 phyB），以及 phyB 活性远红光吸收（Pfr）形式与下游光敏色素互作因子 PIF6 的复合物。这些结构揭示了色素组装、自身抑制、光敏感性，以及光诱导变构以招募 PIF 的机制，并指出后续用结构方法解析植物光敏色素信号仍待解决的问题。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：把近年全长植物光敏色素结构串成一条机制叙事，对光信号、农业策略和光遗传学工具设计都有参考价值。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1093/plphys/kiag893&quot;&gt;https://doi.org/10.1093/plphys/kiag893&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;c&quot;&gt;
+    &lt;div class=&quot;t&quot;&gt;10. Phylotranscriptomics of Ruscoideae (Asparagaceae) reveals a rapid Miocene diversification driven by climate change and range expansion&lt;/div&gt;
+    &lt;div class=&quot;cn&quot;&gt;假叶树亚科（天门冬科）的系统发育转录组学揭示气候变迁与分布区扩张驱动的中新世快速多样化&lt;/div&gt;
+    &lt;div class=&quot;v&quot;&gt;Annals of Botany&lt;/div&gt;
+    &lt;p&gt;假叶树亚科（Ruscoideae）是天门冬科七个亚科之一，其宏进化历史仍不清楚。作者利用覆盖全部七族的 30 个物种转录组，基于 452 个低拷贝核基因和 63 个质体蛋白编码基因重建系统发育，并检测不完全谱系分选（ILS）与杂交信号。核质树和基因树存在冲突，多种方法均支持 ILS 是主要原因。祖先分布与性状重建表明，该亚科源自非洲与南美洲的共同祖先，并在中新世随气候变化和分布区扩张进入亚洲、欧洲和北美洲，同时发生若干关键性状转变。&lt;/p&gt;
+    &lt;p class=&quot;r&quot;&gt;推荐理由：用系统发育转录组学处理快速辐射中的树冲突，并把多样化与中新世气候和地理扩张联系起来，贴合谱系与进化方向。&lt;/p&gt;
+    &lt;a href=&quot;https://doi.org/10.1093/aob/mcag363&quot;&gt;https://doi.org/10.1093/aob/mcag363&lt;/a&gt;
+  &lt;/div&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-03</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-03</link>
