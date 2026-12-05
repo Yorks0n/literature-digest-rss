@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-05</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-05</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-05（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-05（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s&lt;/div&gt;
+&lt;div class="cn"&gt;20 世纪 50 年代以来拟南芥 Col-0 实验室品系的遗传与表观遗传分化&lt;/div&gt;
+&lt;div class="v"&gt;PNAS · 研究论文&lt;/div&gt;
+&lt;p&gt;作者对来自不同实验室和种质中心的 Col-0 测了基因组和 DNA 甲基化组；质控后，在 75 条品系中检出 1,415 个单核苷酸多态位点和 169,677 个表观突变。两类变异重建的谱系总体一致，表观突变区分近缘品系的分辨率更高。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：同样写着 Col-0，不等于种源完全相同；这对跨实验室比较表达和胁迫表型尤其有用。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1073/pnas.2628017123"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. A putative dienelactone hydrolase-like gene, DLHL, positively regulates chilling tolerance in rice&lt;/div&gt;
+&lt;div class="cn"&gt;推定的二烯内酯水解酶样基因 DLHL 正向调控水稻耐冷性&lt;/div&gt;
+&lt;div class="v"&gt;Frontiers in Plant Science · 研究论文&lt;/div&gt;
+&lt;p&gt;作者发现，DLHL 缺失株对低温更敏感，过表达株在苗期和生殖期均更耐冷；低温下，海藻糖积累、花粉活力和结实率也随基因型而变。与 OsMAPK3 相关的表达变化提供了下游线索，但不等于已经证明直接调控。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把水稻耐冷表型连到生殖期和产量性状，比只看苗期损伤更有参考价值。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.3389/fpls.2026.2005272"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Measurement allocation and limits of transfer in cross-study single-cell perturbation prediction&lt;/div&gt;
+&lt;div class="cn"&gt;跨研究单细胞扰动预测中的测量分配与迁移边界&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv · 预印本 · 跨领域方法&lt;/div&gt;
+&lt;p&gt;作者用独立 Perturb-seq 研究比较了换细胞背景、换扰动靶点、以及两者同时变化时的预测。对于未见过的研究背景，用参考数据中同一靶点的平均响应经尺度校正后已是很强的基线，学习模型并不总能胜出。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合拿来设计扰动预测的留出评估，尤其值得看有限测量该放在本地锚点还是更多参考背景；未在植物数据上验证。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.03.771076"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. Auxin +/sca heterozygote optimizes C-N metabolism to improve rapeseed growth under nitrogen limitation and dense planting&lt;/div&gt;
+&lt;div class="cn"&gt;生长素信号突变杂合体 +/sca 优化碳氮代谢，改善低氮密植下的油菜生长&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 研究论文&lt;/div&gt;
+&lt;p&gt;作者结合盆栽、田间试验和多组学数据，发现 +/sca 杂合体在低氮密植下提高了氮素同化表现；两个遗传背景的田间试验报告增产 8.3%–27.0%。研究把这一表现与生长素调控的硝酸盐吸收及光合碳供给联系起来。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：值得看它如何把转运基因表达、碳氮代谢和田间产量放在同一个对照里。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag892"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Comprehensive assessment of seven Hi-C-based scaffolding tools on complex eukaryotic genomes&lt;/div&gt;
+&lt;div class="cn"&gt;七种基于 Hi-C 的复杂真核基因组组装挂载工具综合评估&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics · 研究论文&lt;/div&gt;
+&lt;p&gt;研究在 32 种数据组合中比较七种工具，考察物种、测序技术、倍性、Hi-C 深度及复杂区域的表现；YaHS 和 HapHiC 在作者的对照中总体更稳健。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：对倍性复杂的植物组装，值得参考它如何区分挂载结果的完整度和正确性，而不只比较长度。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag909"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. The S‐acyltransferase PAT7 regulates ROP6 activity and nanodomain dynamics during auxin signaling&lt;/div&gt;
+&lt;div class="cn"&gt;S-酰基转移酶 PAT7 调控生长素信号中的 ROP6 活性与纳米域动态&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 研究论文&lt;/div&gt;
+&lt;p&gt;作者结合拟南芥遗传分析、邻近标记蛋白组和活细胞单粒子追踪，发现生长素促进 PAT7 与 ROP6 的关联，PAT7 则促进 ROP6 的 S-酰基化和活化。缺失 PAT7 及其近缘同源基因会影响根向重力性。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：单粒子追踪让蛋白在质膜上的运动与根部生理表型能放在同一条证据链里看。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71807"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. SIZ1-mediated SUMOylation of LEC2 enhances seed filling by JMJ30-dependent transcriptional activation in Arabidopsis&lt;/div&gt;
+&lt;div class="cn"&gt;SIZ1 介导的 LEC2 SUMO 化通过依赖 JMJ30 的转录激活促进拟南芥种子充实&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Cell · 研究论文&lt;/div&gt;
+&lt;p&gt;研究把拟南芥种子充实与转录因子 LEC2 的 SUMO 化、和组蛋白去甲基化酶 JMJ30 的互作联系起来。遗传互补结果支持 JMJ30 位于 LEC2 下游，协助激活脂肪酸合成和储藏蛋白积累相关基因。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：值得看作者如何用遗传互补区分上下游，再把转录因子修饰和染色质状态连起来。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plcell/koag379"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. Integrated multi-omics reveals dynamic organ-specific co-expression networks and candidate hub genes during Brassica napus seed development&lt;/div&gt;
+&lt;div class="cn"&gt;多组学整合揭示甘蓝型油菜种子发育中动态的器官特异性共表达网络及候选枢纽基因&lt;/div&gt;
+&lt;div class="v"&gt;Frontiers in Plant Science · 研究论文&lt;/div&gt;
+&lt;p&gt;研究整合了五个发育阶段、四个解剖部位的转录组、蛋白组和 miRNA 数据，看到种子成熟过程中表达从光合相关程序转向储藏物质积累。BnaNAC094 是胚根网络的候选枢纽，尚待功能验证。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：值得参考它的取样设计：把器官差异和发育阶段拆开，并检验 RNA 与蛋白层面哪些一致、哪些不一致。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.3389/fpls.2026.2001668"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. Biomechanical and geometric dynamics determine stem lodging in grain sorghum&lt;/div&gt;
+&lt;div class="cn"&gt;力学与几何特征的变化决定粒用高粱茎秆倒伏&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · 研究论文&lt;/div&gt;
+&lt;p&gt;作者在两个生长季用 33 个基因型比较正常供水和缺水处理，把整茎弯曲强度与各节间的几何形状、抗穿刺性和细胞壁组成对照。约 46% 的茎秆最大应力出现在最上方节间，缺水时茎秆几何与弯曲强度的关联更强。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：解剖尺度的几何分配，比只用细胞壁组成或单点穿刺指标更能解释这批材料的抗倒伏差异。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag610"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. Phylogenomics and Systematics of the Neotropical Genus Stanhopea (Orchidaceae)&lt;/div&gt;
+&lt;div class="cn"&gt;新热带兰科 Stanhopea 属的系统基因组学与分类&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv · 预印本&lt;/div&gt;
+&lt;p&gt;作者用 755 个核基因组中的直系同源基因的数据比较了 51 个公认种和 3 个天然杂交种，得到 11 个支持度较高的支系。结果大体支持修订后的三个亚属，但不支持现行组级分类；基因树冲突与不完全谱系分选相符，网络分析也提示历史杂交。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：是一个把传统形态分类与基因组树、谱系分选和杂交信号分开检验的实例。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.11.29.769946"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-04</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-04</link>
