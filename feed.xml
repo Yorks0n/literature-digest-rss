@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 05 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-06</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-06</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-06（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-06（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. Mature plant chloroplasts can form gyroid cubic membranes&lt;/div&gt;
+&lt;div class="cn"&gt;成熟植物叶绿体可以形成旋曲型立方膜&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications&lt;/div&gt;
+&lt;p&gt;研究发现，成熟拟南芥叶绿体的类囊体膜可在夜间可逆地从层片状变成三维旋曲型立方膜，同时保留光系统 II 的光化学活性。作者把这次转换与膜表面电荷降低及一种促曲率脂质的相对增加联系起来，两种变化各自单独出现都不足以触发转换。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：它给出了成熟植物细胞中膜结构可逆重排的实例，适合对照显微图像来读。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-80461-4"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. Formate dehydrogenase 2 (OsFDH2)-mediated formate homeostasis is associated with regulation of cell wall aluminum-binding capacity in rice (Oryza sativa L.)&lt;/div&gt;
+&lt;div class="cn"&gt;OsFDH2 介导的甲酸稳态与水稻细胞壁的铝结合能力有关&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;水稻根尖受铝胁迫时会诱导核定位的 OsFDH2；缺失突变体积累更多甲酸、对铝更敏感，而过表达提高了耐铝性。作者发现，OsFDH2 降低根细胞壁尤其是半纤维素和果胶组分的铝结合能力，从而限制铝在根中的积累。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把根部代谢变化和细胞壁的离子结合放在同一个耐受机制里，值得和盐胁迫中的离子分配对照。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag570"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Asynchronous origins of yellow stripe1‐like transporters and nicotianamine synthase underlie the evolution of plant Strategy II iron uptake&lt;/div&gt;
+&lt;div class="cn"&gt;YSL 转运蛋白与烟草胺合酶的不同步起源塑造了植物策略 II 铁吸收&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Journal&lt;/div&gt;
+&lt;p&gt;系统发育基因组和结构分析提示，YSL 转运蛋白可能早在绿色植物演化初期就已出现；烟草胺合酶则较晚，由真菌向真叶植物和部分苔藓谱系独立水平转移。作者据此提出，禾本科的策略 II 铁吸收是在已有的螯合金属转运能力上演化出来的。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：是一个适合对照转运蛋白家族演化的案例：先有运输模块，并不等于当时就有今天的底物。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/tpj.71279"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. Cell-type label errors inflate neighborhood effects and can reverse niche claims in spatial transcriptomics&lt;/div&gt;
+&lt;div class="cn"&gt;细胞类型标注错误会放大空间转录组的邻域效应，甚至反转结论&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本，v2）&lt;/div&gt;
+&lt;p&gt;被错标的细胞仍保留真实类型的表达特征，而同类型细胞往往聚在一起，模型可能因此把类型差异算成邻域效应。作者把每个细胞的计数拆开，一部分用于标注、另一部分用于建模，并在半合成结肠数据中展示了系统性错标可使 Niche-DE 的结论反转。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：跨领域方法：分析细胞边界和邻域效应时，先检查结论是否依赖某一套细胞标签。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.11.23.768633"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Sparse Perturbation-guided Inference for Dynamic Reconstruction of Cyclic Regulatory Networks from Single-Cell Data&lt;/div&gt;
+&lt;div class="cn"&gt;用稀疏扰动数据动态重建单细胞中的含反馈环调控网络&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本，v2）&lt;/div&gt;
+&lt;p&gt;SPIDER 先用未扰动细胞的表达结构划出局部推断范围，再用已测扰动约束局部的因果关系，最后拼接成含反馈环的调控网络。作者在合成和生物扰动数据上评估了网络重建及未参与拟合的扰动响应预测。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：跨领域方法：当扰动只覆盖少数靶点时，可以拿它和只学共表达、或假定网络无环的方法做对照。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.11.25.769320"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Catechin Promotes Ammonium Capture and Nitrogen Utilization via Root Surface Microzone Expansion in Rice&lt;/div&gt;
+&lt;div class="cn"&gt;儿茶素通过扩展根表微区促进水稻捕获铵和利用氮&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;水培实验中，儿茶素在水稻根表形成富集铵的薄层，增强根表吸附，并伴随铵净流入增加。即使敲除被诱导的铵转运基因 OsAMT1;2，摄取和同化仍有改善，说明效果并不依赖这个单一转运蛋白。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把根表离子富集和膜转运子表达拆开看，对解释根表的营养离子通量很有用。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag863"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. Engineering unreduced clonal gametes and parthenogenesis towards apomixis in barley&lt;/div&gt;
+&lt;div class="cn"&gt;迈向大麦无融合生殖：获得未减数的克隆配子并诱导孤雌生殖&lt;/div&gt;
+&lt;div class="v"&gt;Nature Plants&lt;/div&gt;
+&lt;p&gt;研究分别在大麦中获得了未减数的克隆配子，并诱导卵细胞不经受精发育为单倍体后代。这两步还没有在同一杂交体系中合并验证，论文没有证明已经能从 F1 获得克隆种子。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：大麦和水稻同属禾本科，但克隆种子的路线不能照搬；这篇清楚交代了大麦做到哪一步。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41477-026-02468-5"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. Core and specialized root exudates define chemical niches for microbiome assembly across plant functional groups&lt;/div&gt;
+&lt;div class="cn"&gt;共有和特化的根系分泌物在不同植物功能群中为微生物组装划出化学生态位&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;作者比较了八种覆盖作物的无菌根系分泌物，并用其中四种分别培养源自同一土壤的微生物群。各处理都富集了九个共同类群，也选出了不同的细菌类群；这是体外富集结果，还不能直接等同于田间根际群落。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把跨作物共有的根际碳源与不同作物特有的化合物区分开来，给比较根系分泌物提供了思路。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.02.770803"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. Quiescent subterranean genotype bank in trembling aspen (Populus tremuloides) revealed by disturbance and maintained through root grafting&lt;/div&gt;
+&lt;div class="cn"&gt;扰动揭示颤杨地下的休眠基因型库，其存续与根系自然嫁接有关&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;作者在魁北克三个颤杨林分结合根系挖掘和 SNP 分型，识别出 33 个克隆基因型。其中 15 个没有出现在扰动前采样的活树中，却在扰动后萌生的根蘖中被发现；部分根蘖来自经自然嫁接连到活树的死树桩根系。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：读种群的克隆多样性时，只采地上活树可能漏掉一部分仍保存在地下的基因型。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71802"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. SpLin: a function-oriented framework for module colocalization and hotspot tracking in spatial transcriptomics&lt;/div&gt;
+&lt;div class="cn"&gt;SpLin：面向功能的空间转录组模块共定位与热点追踪框架&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics&lt;/div&gt;
+&lt;p&gt;SpLin 把共表达模块映射回切片，寻找模块协同活跃的热点并量化中心到边缘的梯度；它还可将卷曲组织沿空间形状展开分析。作者在覆盖九类人和小鼠组织的 10x Visium 与 Stereo-seq 数据中进行了评估。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：跨领域方法：如果关心的是一组盐应答基因在根组织的哪一段协同变化，而不只是细胞如何分群，这比单看聚类更切题。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag903"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-05</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-05</link>
