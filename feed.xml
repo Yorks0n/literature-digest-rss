@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-07</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-07</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-07（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-07（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. Massive satellite arrays drive 20 million years of chromosome-end restructuring across the Pistacia super-pangenome&lt;/div&gt;
+&lt;div class="cn"&gt;开心果属超泛基因组揭示：巨型卫星重复阵列塑造了约两千万年的染色体末端重排&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;作者在栽培开心果和野生近缘种的 38 个单倍型中解析出 368 个染色体末端卫星重复阵列。它们不同于着丝粒，在个别染色体上占比可达 38%；阵列内部的倒位片段和残留端粒序列留下了长期重排的线索。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：做比较基因组时，重复序列不只是需要屏蔽的背景；它们也能记录染色体如何演化。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.02.770714"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. Root lignin composition matters for a belowground specialist insect herbivore&lt;/div&gt;
+&lt;div class="cn"&gt;根系木质素组成会影响取食根部的专性昆虫&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;作者用褐色中脉玉米突变体比较根系木质素含量与单体组成。木质素总量下降时，西方玉米根虫幼虫的增重略有提高；当紫丁香基与愈创木基的比例也下降时，这一优势消失。在选择实验里，幼虫更偏向野生型根，而不是愈创木基木质素富集的突变体根。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：如果手头有细胞壁的 S/G 比或木质素组成数据，这篇提示它和总量可以回答不同的问题。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag596"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Cellular O-fucosylation is required to regulate programmed cell death in barley&lt;/div&gt;
+&lt;div class="cn"&gt;细胞蛋白的 O-岩藻糖基化参与调控大麦程序性细胞死亡&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;作者定位了一个从拔节期开始出现自发叶斑的突变，发现 Pmr2 表达下调，敲除同一基因也能重现叶斑。突变体叶肉的叶绿体减少并受损；转录组和生理数据提示，叶斑与发育性细胞死亡失调有关，可能涉及细胞壁形成，而不只是免疫反应。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把细胞壁、叶肉显微结构和谷物衰老表型放进了同一条证据链。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag895"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. Arabidopsis MIKC* type MADS‐box transcription factors redundantly regulate male gametophyte development&lt;/div&gt;
+&lt;div class="cn"&gt;拟南芥 MIKC* 型 MADS-box 转录因子冗余调控雄配子体发育&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Journal&lt;/div&gt;
+&lt;p&gt;P 类 MIKC* 因子的单突变没有明显育性缺陷，三突变则大幅降低育性；同时缺失 P 类和 S 类成员时表型进一步加重。作者还验证了铜转运基因 RAN1 是 AGL66 的靶标，并把它与花粉萌发和花粉管生长联系起来。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：看花器官发育时，单突变没表型不等于基因不重要；这篇也给出了从转录组筛靶标再做验证的例子。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/tpj.71281"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. CsRAF2-CsCS interaction impacts leaf size via ubiquitination-dependent regulation in cucumber&lt;/div&gt;
+&lt;div class="cn"&gt;CsRAF2 与 CsCS 的相互作用通过泛素化调节黄瓜叶片大小&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究发现，黄瓜缺失 Rubisco 组装相关蛋白 CsRAF2 时叶片变小，过表达则使叶片变大。CsRAF2 与参与生长素合成的 CsCS 相互作用，另一种蛋白 CsRZF1 通过促进 CsRAF2 泛素化降解来调节这一过程。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：一个光合作用相关蛋白连到了叶片发育；顺着遗传和互作两条证据读，比只看过表达表型更有意思。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag902"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Dimensionality Reduction and Feature Selection can Improve Genomic Prediction in Elite Soybean Germplasm&lt;/div&gt;
+&lt;div class="cn"&gt;降维与特征筛选可以改善优良大豆种质的基因组预测&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;研究使用 2015 至 2024 年记录产量的 1,512 个大豆育种品系，比较直接做基因组预测和先降维、筛选特征再预测。作者报告后者在其数据上提高了预测表现；能否跨育种群体或作物复用，仍需另测。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：给高维基因型数据预测复杂农艺性状提供了一个可比较的基线，而不是只比较模型本身。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.05.771249"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. HEIRLOOM: GPU accelerated reconstruction of single cell lineage trees from mitochondrial heteroplasmy&lt;/div&gt;
+&lt;div class="cn"&gt;HEIRLOOM：用 GPU 加速从线粒体异质性重建单细胞谱系树&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;HEIRLOOM 把用线粒体体细胞突变重建谱系的 MitoDrift 模型移到 GPU。作者在带实验条形码的公开数据和模拟数据中复现了参考实现的最大似然树；在 1.6 万个模拟细胞上，单块 GPU 的一次运行约 51 分钟，原实现用 10 个 CPU 核约 4.7 小时。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：跨领域方法：当数据含可用的线粒体突变时，它展示了怎样用条形码检验谱系重建，再衡量加速是否改变结果。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.01.769846"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. Short enhancer sequences from cowpea and soybean increase expression of Calvin cycle genes&lt;/div&gt;
+&lt;div class="cn"&gt;豇豆和大豆中的短增强子序列可提高卡尔文循环基因表达&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Journal&lt;/div&gt;
+&lt;p&gt;研究从植物基因组找出短增强子样序列，并用瞬时荧光报告检测其效果；部分序列能在不同启动子背景下增强表达。论文验证的是表达调节，不是作物整株光合速率或产量已经提高。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：如果想调的是内源基因的表达量，而不是另加一份编码序列，这份报告实验值得看。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/tpj.71273"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. DOST: Distance-preserving optimization for spatial transcriptomics&lt;/div&gt;
+&lt;div class="cn"&gt;DOST：用保距离优化划分空间转录组区域&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics&lt;/div&gt;
+&lt;p&gt;DOST 用一个可解释的损失函数同时考虑表达相似性与切片上的空间关系，将测量点分成不同区域。作者将其与八种方法做了基准比较，报告了相当或更好的聚类表现，并提供 R 包与复现脚本。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：跨领域方法：如果先想知道组织边界对空间权重有多敏感，可以把它当作一个容易解释的分区基线。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag906"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. From Pathway Feedback to Cross-Pathway Regulation: Emerging Roles of Plant Specialized Metabolites&lt;/div&gt;
+&lt;div class="cn"&gt;从通路内反馈到跨通路调控：植物特化代谢物的新角色&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Cell（观点文章）&lt;/div&gt;
+&lt;p&gt;这篇观点梳理了植物特化代谢物如何反过来调控代谢与信号，包括醛肟对苯丙烷类合成的抑制，以及黄酮醇与脂质合成和生长素运输的联系。它讨论的是已报道实例与后续验证难点，不是新增的一组实验结果。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：读胁迫转录组里的代谢通路时，它提醒人别把代谢物只当作响应的终产物。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plcell/koag381"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-06</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-06</link>
