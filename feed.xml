@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 07 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-08</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-08</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-08（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-08（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. Root‐hairless maize shows a larger and faster response of leaf water potential to atmospheric demand in the field&lt;/div&gt;
+&lt;div class="cn"&gt;田间缺失根毛的玉米，其叶片水势对大气蒸发需求反应更快、幅度更大&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;研究在沙土和壤土田间连续监测野生型与无根毛玉米的蒸腾和水势。在蒸腾速率相近时，缺失根毛的植株中午叶片水势可再低 1–1.5 MPa；它也更快地跟随蒸腾波动，沙土下尤为明显。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把根毛的作用从吸收面积转成了可测的水力缓冲，也提醒我们注意采样时刻和土壤质地。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71803"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. scSAGA: Single-cell Sampled Gromov Wasserstein Alignment for Scalable and Memory-efficient Integration of Multi-modal Single Cell Data&lt;/div&gt;
+&lt;div class="cn"&gt;scSAGA：以采样式 Gromov–Wasserstein 对齐整合大规模多模态单细胞数据&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics&lt;/div&gt;
+&lt;p&gt;scSAGA 用稀疏邻接图近似细胞流形，以采样式最优传输对齐配对或非配对的 scRNA-seq 与 scATAC-seq。作者在包括拟南芥根的多种数据上做了比较，并报告方法可扩展到超过一百万个细胞。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：对植物根的 RNA 和染色质可及性不来自同一批细胞的情况，这是一项可直接参考的整合基准。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag883"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. HSFA1-mediated polyprenol accumulation affects thylakoid membrane organization and plant tolerance to prolonged heat stress&lt;/div&gt;
+&lt;div class="cn"&gt;HSFA1 介导的聚异戊烯醇积累影响类囊体膜结构及植物耐受长期高温的能力&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;拟南芥在持续高温下通过 HSFA1 家族提高 CPT7 的表达，并积累叶绿体膜中的聚异戊烯醇。改变这类脂质的水平会伴随类囊体膜流动性、光合复合体排列和光合表现的变化。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合与急性热激研究对照：持续受热时，改变膜的组成也可能是耐热反应的一部分。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.02.770810"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. β-ketoacyl-CoA synthase encoding gene SEQ6 coordinates rice storage and eating quality&lt;/div&gt;
+&lt;div class="cn"&gt;编码 β-酮脂酰辅酶 A 合酶的 SEQ6 协调稻米储藏品质与食味品质&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications&lt;/div&gt;
+&lt;p&gt;研究把糙米储藏中的游离脂肪酸水平关联到 SEQ6，并发现启动子差异会改变籽粒超长链脂肪酸组成。作者还把 SEQ6 与淀粉–脂质复合体及糊化性质联系起来，说明同一基因可以同时影响耐储性和食味相关性状。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合对照品质育种中启动子变异怎样沿着脂质代谢影响两个看似不同的性状。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-79851-5"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Resolving the evolution of the Medicago sativa complex and the origin of alfalfa domestication&lt;/div&gt;
+&lt;div class="cn"&gt;解析紫花苜蓿复合群的演化与栽培苜蓿的驯化起源&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;作者用 1,498 份种质的基因分型数据比较苜蓿亚种的演化关系及驯化情景。结果支持复合群内至少三次独立的多倍化，但栽培苜蓿较可能只有一个驯化起源，随后从不同地区的野生谱系获得基因流。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：多倍化发生过几次，与作物被驯化过几次，是两个可分开检验的问题。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.03.771080"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Where single-cell foundation models help: a public-data benchmark of annotation, in silico perturbation and gene regulatory inference&lt;/div&gt;
+&lt;div class="cn"&gt;单细胞基础模型在何时有用：细胞注释、计算扰动和基因调控推断的公共数据基准&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本，v5）&lt;/div&gt;
+&lt;p&gt;这套基准把细胞注释、扰动预测和调控推断放在同一评估里。作者发现，一些模型在跨物种标签转移中胜过简单基线，但在有重复实验的计算敲除评估中，81 项测试没有一项达到预设标准；将基因向量用作额外特征则在另一项预测任务中带来收益。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：跨领域方法：它用同一套对照说明模型在哪些任务值得用、在哪些任务不应把输出当作扰动证据。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.11.03.763968"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. Loss-of-function of two MADS-box genes impairs both morphology and functionality of Chinese lantern in Physalis&lt;/div&gt;
+&lt;div class="cn"&gt;两个 MADS-box 基因的功能缺失损害了酸浆「灯笼」的形态和功能&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Cell&lt;/div&gt;
+&lt;p&gt;酸浆的花萼在受精后膨大，像灯笼一样包住果实。作者发现 PfMADS1 或 MPF3 单独失活都会让膨大花萼畸形，双突变则完全不能形成灯笼；两个基因还会影响花萼中的光合作用相关基因和光合能力。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：它把器官演化中的新形态与新用途放在一起，也与近缘茄属同源基因的作用作了对照。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plcell/koag380"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. Low interspecific hybridization and niche differentiation facilitate successful formation and persistence of autopolyploid birches&lt;/div&gt;
+&lt;div class="cn"&gt;较少的种间杂交和生态位分化有利于同源多倍体桦树形成和存续&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;研究分析了中国桦木属 Costatae 组的六个现存分类群、共 500 个个体，发现其中三种四倍体都较可能由二倍体近缘谱系独立加倍而来。倍性不同的类群所占的生态位也不同，作者据此讨论了后来如何长期共存。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：和本期苜蓿论文对读，可以区分同源多倍体的起源、生态位分化和驯化这几件事。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71800"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. Beyond nitrification inhibition: sorgoleone drives selective recruitment and metabolite‐dependent activation of plant growth‐promoting rhizobacteria in sorghum&lt;/div&gt;
+&lt;div class="cn"&gt;不只抑制硝化：高粱根系分泌的 sorgoleone 也参与选择性招募和激活促生根际细菌&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;研究发现，高粱分泌的 sorgoleone 除了抑制部分硝化微生物，还可作为部分根际细菌的碳源或趋化信号。与野生型相比，缺少这种分泌物的植株不能从接种中获得同样的促生效果，而补加分泌物后可恢复。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把根际的「谁来了」和「来了以后做什么」分开检验，比只比较群落组成更有信息。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71728"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. A new pathway for starch polysaccharide crystallisation in Chromera velia&lt;/div&gt;
+&lt;div class="cn"&gt;Chromera velia 中淀粉多糖结晶的一条新途径&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Cell&lt;/div&gt;
+&lt;p&gt;不少生物依赖异淀粉酶切除妨碍结晶的分支，之后才形成淀粉颗粒。作者利用这种藻类的淀粉合成缺陷突变体，发现它可用真核糖原代谢的酶实现颗粒聚集，不依赖异淀粉酶。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：这个比较能帮助区分半结晶淀粉颗粒这个共同性状，和不同谱系到达它的途径。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plcell/koag373"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-07</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-07</link>
