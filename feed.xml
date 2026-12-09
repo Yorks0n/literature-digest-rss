@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-09</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-09</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-09</guid>
+<pubDate>Wed, 09 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-09（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-09（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. A temporally resolved analysis of AtMYB41-induced ectopic suberin formation reveals coordinated transcriptional, metabolic, and ultrastructural progression&lt;/div&gt;
+&lt;div class="cn"&gt;AtMYB41 诱导的异位栓质形成：转录、代谢和超微结构变化的时间顺序&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;研究在本氏烟叶片中追踪 AtMYB41 诱导的异位栓质形成。作者报告，48 小时已出现苯丙烷相关转录响应，72 小时起积累栓质相关单体，较清晰的栓质层片到 144 小时才在电镜下出现。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把候选基因活性、单体积累与层片成形分开测，可用来区分特殊细胞壁里的不同证据。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.04.771505"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. A miR166-RcbZIP40-RcCOMT5/RcPOD12 module regulates salt tolerance in heterografted rose&lt;/div&gt;
+&lt;div class="cn"&gt;miR166–RcbZIP40–RcCOMT5/RcPOD12 模块调节异砧嫁接月季的耐盐性&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;作者将月季 ‘Old Blush’ 接到多花蔷薇砧木上，观察到接穗耐盐增强、miR166 表达下降。功能与结合证据支持：miR166 的靶标 RcbZIP40 可激活 RcCOMT5 和 RcPOD12，影响木质素含量及活性氧稳态。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：耐盐与细胞壁化学是同一篇论文里的两条证据链，适合与盐生植物的壁加厚现象对照，但不能直接外推机制。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag908"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Persistent drought history in poplar cambium: recurrent CG methylation sites as candidate transannual marks across shoot regeneration&lt;/div&gt;
+&lt;div class="cn"&gt;杨树形成层保留干旱历史：枝条再生后重复出现的 CG 甲基化位点是候选跨年标记&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;作者在不同遗传背景的杨树中比较旱后复水和次年再遇旱的生长与分子反应。即使经历截干、休眠和枝条再生，一些 CG 位点仍以高于随机的频率再次差异甲基化，方向多一致；这些是候选标记，不是已证实的记忆因子。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：设计上把复水后的残留效应和第二年再次受旱的响应分开了，适合参考多时间点胁迫实验。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71786"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. Computational approaches for gene regulatory network inference from plant transcriptomics data&lt;/div&gt;
+&lt;div class="cn"&gt;从植物转录组推断基因调控网络的计算方法&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany（综述）&lt;/div&gt;
+&lt;p&gt;综述按计算原理梳理从植物时空转录组及其他组学重建基因调控网络的机器学习和深度学习方法，也讨论混合模型与性能评估的局限。重点是怎样把推断出的调控关系排成可做实验验证的候选。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：做水稻根单细胞网络时，可先用它区分哪些信息适合用来推边，哪些证据才足以验证边。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag614"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Primary root elongation facilitated by molecular hydrogen involves DNA hypomethylation and auxin signaling&lt;/div&gt;
+&lt;div class="cn"&gt;分子氢促进主根伸长，涉及 DNA 低甲基化与生长素信号&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;拟南芥实验显示，分子氢增加了根分生组织的细胞分裂并促进主根伸长；干预生长素合成后，这种效应减弱。甲基组和转录组结果还指向部分色氨酸合成相关基因甲基化降低、表达升高。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：这篇把根长表型拆成分生组织、激素和表观调控三层，便于比较根转录组里哪些变化值得单独验证。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag607"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. A telomere-to-telomere genome assembly and agent-curated annotation of allotetraploid Lespedeza davurica illuminate rapid subgenome asymmetry and adaptive genome architecture&lt;/div&gt;
+&lt;div class="cn"&gt;达乌里胡枝子异源四倍体的端粒到端粒组装与智能体辅助注释揭示亚基因组不对称&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;作者获得了约 1.24 Gb 的无缺口参考组装，解析 21 条假染色体和 42 个端粒，并以小规模基准位点评估了规则约束的注释校订工具。两个亚基因组在重复序列扩增和跨组织转录优势方面并不对称。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：可拿来与盐生植物基因组的亚基因组比较和注释质控对照；注释工具的比较基准只有 20 个位点。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.03.771240"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. Longitudinal multi-omics reveals host-associated divergence in rhizosphere assembly, root exudate chemistry and microbial functional potential in Kentucky bluegrass and switchgrass&lt;/div&gt;
+&lt;div class="cn"&gt;纵向多组学揭示草地早熟禾与柳枝稷在根际组装、根系分泌物及微生物功能潜力上的差异&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;作者在 5 个时间点结合扩增子测序、宏基因组和代谢组，发现两种禾草在建植早期的根系分泌物组成及微生物群落已分化。组装了 60 个中高质量宏基因组组装基因组；分泌物与微生物差异是关联证据。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合参考如何把宿主差异和根际时间序列放进一套实验，又不过早把它们解释为因果。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag613"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. Uncovering molecular mechanisms underlying anthocyanin distribution across ferns and seed plants&lt;/div&gt;
+&lt;div class="cn"&gt;蕨类与种子植物花青素分布的分子机制&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究在 75 种蕨类中找到 84 个候选 DFR 基因，并验证了其中 4 种酶的活性，3 种还具有黄烷酮 4-还原酶活性。与种子植物相比，受测蕨类酶对二氢黄酮醇的催化效率较低，体内的代谢物模式也支持这种功能分化。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：是一例把谱系中的基因发现与底物选择、体内代谢物证据串起来的功能演化研究。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag904"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. Speedy but late: Clock-independent changes in phase in cultivated potato&lt;/div&gt;
+&lt;div class="cn"&gt;钟走得快，表达峰却来得晚：栽培马铃薯与生物钟解耦的相位变化&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本，新版本）&lt;/div&gt;
+&lt;p&gt;作者比较短周期栽培马铃薯和两个昼夜周期不同的野生种，发现栽培种虽有快钟，许多基因表达仍整体偏晚，叶片运动和蔗糖含量也有类似相位延迟。作者据调控证据提出，与早结薯有关的截短 CDF1 等位基因可能参与这一解耦。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把快速生物钟和驯化后的表达时序分开，有助于解释为什么只测一个时间点会混淆调控差异。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.11.20.767954"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. STEAM: spatial enrichment of genetically implicated genes identifies putative causal tissue structures for complex traits&lt;/div&gt;
+&lt;div class="cn"&gt;STEAM：用遗传关联基因的空间富集定位复杂性状候选组织结构&lt;/div&gt;
+&lt;div class="v"&gt;Genome Biology（跨领域方法，人和小鼠）&lt;/div&gt;
+&lt;p&gt;STEAM 用置换检验把遗传研究指向的基因与空间转录组对照，在人和小鼠的 31 个数据集中找到了性状相关的组织区和空间共表达基因。富集指向值得追查的区域，不单独证明因果。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：可参考如何把数量性状候选基因映射回组织区室；迁到植物根数据仍需核查空间背景和零模型。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1186/s13059-026-04342-1"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-08</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-08</link>
