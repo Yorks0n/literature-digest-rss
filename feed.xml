@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 09 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-10</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-10</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-10（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-10（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. PYE/IRO3 delays ORE1-dependent leaf senescence under iron deficiency in Arabidopsis and in banana&lt;/div&gt;
+&lt;div class="cn"&gt;PYE/IRO3 延缓缺铁条件下拟南芥和香蕉的 ORE1 依赖性叶片衰老&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv · 预印本&lt;/div&gt;
+&lt;p&gt;缺铁时，拟南芥 pye 突变体的老叶出现黄化和衰老程序，表型依赖衰老调节因子 ORE1；在碱性土壤中，香蕉 IRO3 敲除材料也出现黄化和衰老信号。香蕉部分并未直接验证 ORE1 的因果作用。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：有意思的是叶片中某些微量元素并不少，衰老仍会提前：缺铁信号与叶片的元素含量不能混为一谈。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.02.770727"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. Epicuticular wax removal has no effect on the rate of cuticular wax deposition in mature cherry laurel leaves&lt;/div&gt;
+&lt;div class="cn"&gt;移除成熟月桂樱叶片的表皮外蜡，不改变角质层新蜡沉积速率&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;作者用碳-13 示踪比较角质层内蜡和外蜡，发现内蜡先沉积，外蜡的标记水平随后很快追上；去掉外蜡加快了标记平衡，却未提高新蜡总体沉积速率。烷烃周转快，五环三萜则明显慢。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合与栓质屏障研究对照：材料重新分布、组分更替和净沉积是三个不同的读数。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag897"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Chlorophyll fluorescence-based phenotyping unveils differential drought stress responses in four genotypes of soybean (Glycine max)&lt;/div&gt;
+&lt;div class="cn"&gt;叶绿素荧光表型分析揭示四个大豆基因型的不同干旱响应&lt;/div&gt;
+&lt;div class="v"&gt;Functional Plant Biology&lt;/div&gt;
+&lt;p&gt;作者比较四个大豆基因型的缺水响应：最大光化学效率 Fv/Fm 变化不超过 2%，其他光系统 II 指标、植株生长和水分状态却能区分材料。电解质渗漏的排序与生长和水分指标不一致。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：耐旱材料的排名取决于测的是光系统、长势还是膜损伤；这套多指标比较适合借鉴到作物胁迫表型设计。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1071/fp26327"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. High-depth whole-genome sequencing of 181 Bangladeshi rice (Oryza sativa) cultivars: a genomic resource for association mapping, validated with grain color and shape&lt;/div&gt;
+&lt;div class="cn"&gt;181 份孟加拉国水稻品种的高深度全基因组测序：用粒色和粒形验证关联分析资源&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv · 预印本&lt;/div&gt;
+&lt;p&gt;作者对 181 份地方品种及育成品种进行高深度测序，并用粒色和粒形验证群体的定位能力：关联分析找回 Rc、GW5 和 GS3，控制 GS3 后，部分次级粒长信号不再独立。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：既补充了南亚稻种质的基因组资源，也给出一个分辨真实次级位点与长距离连锁信号的示例。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.08.772315"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Micronutrient in the Soil-Plant-Human continuum: From molecular transport to nutrition security&lt;/div&gt;
+&lt;div class="cn"&gt;土壤、植物与人类之间的微量营养元素：从分子转运到营养安全&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · 综述&lt;/div&gt;
+&lt;p&gt;作者梳理了矿质微量元素从根部吸收、经转运蛋白和螯合剂分配到可食器官的过程，重点纳入水稻相关证据，并讨论土壤酸化、盐渍化与物种差异怎样限制积累。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合查离子转运的组织分工和育种背景：根吸收更强，并不必然等同于籽粒积累更多。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag620"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Scalable time-resolved single-cell multiomics simultaneously profiles chromatin state, newly synthesized and steady-state transcriptomes&lt;/div&gt;
+&lt;div class="cn"&gt;可扩展的时间分辨单细胞多组学，同时测量染色质状态、新生 RNA 与稳态转录组&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv · 预印本（跨领域方法）&lt;/div&gt;
+&lt;p&gt;作者在同一细胞核中同时读取染色质可及性与新旧 RNA，并在小鼠脑组织、神经元刺激和人心肌分化中比较两类 RNA。新生 RNA 与启动子和增强子的可及性更一致，有助于找出总 RNA 容易漏掉的关联。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：即使不直接照搬到植物，也值得借鉴它把转录启动与 RNA 稳定性分开建模的设计。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.07.771871"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. Lessons from FLOWERING LOCUS C: a model locus for transcriptional and epigenetic regulation&lt;/div&gt;
+&lt;div class="cn"&gt;从 FLOWERING LOCUS C 学到什么：转录与表观遗传调控的模型位点&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · Darwin 综述&lt;/div&gt;
+&lt;p&gt;以拟南芥开花调控基因 FLC 为例，综述串起共转录过程、表观遗传沉默的不同阶段与核内凝聚体等新方向，并说明数学模型如何帮助区分相互作用的调控机制。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：想从转录组的表达变化走到可检验的调控模型，FLC 提供了一套积累了多种证据的参照。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag619"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. JcmiR156 Regulates Plant Architecture and Seed Yield in the Woody Perennial Jatropha curcas&lt;/div&gt;
+&lt;div class="cn"&gt;JcmiR156 调节木本多年生植物麻疯树的株型和种子产量&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;改变麻疯树 JcmiR156 的表达会影响幼年向成年转换、开花、节间和分枝；抑制这条 miRNA 的作用后，种子产量增加。GA₃ 处理还恢复了受抑制的茎细胞伸长与节间长度。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：少见的木本油料作物案例，可以对照同一发育调控因子怎样同时改变组织伸长、株型和产量。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag621"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. Light-induced degradation of ELONGATED HYPOCOTYL 5 (HY5) in the dark&lt;/div&gt;
+&lt;div class="cn"&gt;光照诱导转录因子 HY5 随后在黑暗中降解&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 研究简报&lt;/div&gt;
+&lt;p&gt;与一直在暗处生长的黄化幼苗相比，经历光照后转入黑暗的幼苗更快降解 HY5；这依赖 HY5 与 COP1 互作。质谱结果支持光照诱导的磷酸化会为随后的降解作准备。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：同样在黑暗中测量，光照历史却改变了蛋白稳定性，值得在设计昼夜或胁迫时间序列时留意。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag905"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models&lt;/div&gt;
+&lt;div class="cn"&gt;GFMBench-API：基因组基础模型的标准化评测接口&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics · 方法&lt;/div&gt;
+&lt;p&gt;这套开源 Python 接口把各模型的分词和向量处理与任务数据、评价指标分离，为调控元件预测、变异效应打分等任务规定共同的接口。论文介绍的是评测框架，不是所有模型的通用性能排名。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：比较模型时，先统一预处理和评测定义，对基因组方法开发比直接抄榜单更有价值。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag919"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-09</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-09</link>
