@@ -5,7 +5,98 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 10 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-11</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-11</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-11（9 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-11（9 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. CmXTH8 integrates jasmonic acid and abscisic acid signalling to confer high cold tolerance in young melon leaves&lt;/div&gt;
+&lt;div class="cn"&gt;CmXTH8 整合茉莉酸与脱落酸信号，增强甜瓜幼叶耐冷性&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究在不同甜瓜品种和苗龄中确认幼叶比成熟叶更耐冷。两条激素信号通路汇合到细胞壁相关基因 CmXTH8；该基因发生突变后，抗氧化酶活性下降、膜脂过氧化加重，幼苗也更不耐冷。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：比较同一植株不同叶龄，比只比较耐冷与不耐冷品种更能看清组织状态如何改变胁迫响应。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag910"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. Root‐associated Nocardioides modulates heterosis during early maize root development&lt;/div&gt;
+&lt;div class="cn"&gt;根相关类诺卡氏菌调节玉米早期根发育中的杂种优势&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;作者在三种长期养分条件下比较一周龄玉米杂交种及其亲本，发现宿主基因型更能解释根皮层转录组差异，而养分条件更能解释根际群落差异。低磷下，类诺卡氏菌与杂种优势相关根性状相关；接种五菌株群落后，自交系增重通常更多，反而缩小了地上部生物量的杂种优势。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把根皮层表达、根系表型和养分放到同一试验中，还用接种区分了相关性和微生物贡献。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71817"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Conservation and evolution of the ribosome across the photosynthetic lineage&lt;/div&gt;
+&lt;div class="cn"&gt;光合谱系中核糖体的保守性与演化&lt;/div&gt;
+&lt;div class="v"&gt;Nature Plants&lt;/div&gt;
+&lt;p&gt;研究结合结构、蛋白质组和生信分析，发现蓝细菌与叶绿体共用一套结构上保守的翻译起始区域，却并非所有细菌都如此。不同陆生植物谱系的肽链出口通道也发生了改造。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把叶绿体核糖体的特征拆分为祖先遗留、内共生后演化和陆生谱系分化三层。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41477-026-02470-x"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. Relation-aware heterogeneous graph learning for robust cell-type annotation transfer with scHetGTL&lt;/div&gt;
+&lt;div class="cn"&gt;scHetGTL：用显式建模细胞关系的异构图迁移细胞类型注释&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics · 跨领域方法&lt;/div&gt;
+&lt;p&gt;scHetGTL 把 RNA 和染色质可及性两种模态的细胞表示成不同类型的节点，分别建模模态内和模态间关系。在开放集基准中，它更能识别参考图谱中没有的目标细胞类型，作者还在人胶质母细胞瘤数据上做了应用。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：对植物根细胞图谱的跨模态注释有方法参考价值，尤其是不把胁迫后新出现的状态硬套进已有标签。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag911"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. traceCB: Trans-ancestry cell-type-specific eQTLs mapping by integrating scRNA-seq and bulk data&lt;/div&gt;
+&lt;div class="cn"&gt;traceCB：整合单细胞 RNA 与组织数据，跨人群定位细胞类型特异 eQTL&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications · 跨领域方法&lt;/div&gt;
+&lt;p&gt;作者把多个人群的单细胞与组织 eQTL 汇总统计放进同一模型，并考虑组织内细胞混合。在人类东亚和非洲队列免疫细胞的应用中，相比单人群分析检出的 eGene 约多 40%。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：值得参考的是如何把样本多的组织数据用于样本少的细胞类型分析；迁移到作物群体仍需验证。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-79631-1"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Leveraging multi‐omics to infer pathways and processes underpinning plant biology&lt;/div&gt;
+&lt;div class="cn"&gt;用多组学推断植物生物学中的通路与过程&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 观点&lt;/div&gt;
+&lt;p&gt;文章梳理植物发育和胁迫研究中整合 RNA、蛋白、代谢物与表型的瓶颈：配对数据少、先验机制用得不足，而跨层相关性难以判定因果。作者主张让模型显式纳入已有生物学知识，并配合可检验的因果设计。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合在规划转录组与代谢组联合分析时区分候选机制和已有证据。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71805"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. The making of protein N-termini in the chloroplast and the Rubisco paradigm&lt;/div&gt;
+&lt;div class="cn"&gt;叶绿体蛋白的 N 端如何成熟：以 Rubisco 为例&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · 综述&lt;/div&gt;
+&lt;p&gt;综述用 Rubisco 梳理蛋白 N 端如何经过去甲酰化、甲硫氨酸切除或乙酰化等加工，产生影响装配、活化与稳定性的不同蛋白形态。作者还比较了叶绿体内翻译的蛋白与由细胞质输入的核编码蛋白。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：提醒读者不要把转录水平、蛋白总量和可催化的 Rubisco 直接画等号。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag615"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. Early plant terrestrialization based on spore and cryptospore evolution, dynamics and palaeoclimatology&lt;/div&gt;
+&lt;div class="cn"&gt;从孢子、隐孢子及古气候证据看植物早期登陆&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 综述&lt;/div&gt;
+&lt;p&gt;作者对照化石与分子定年，讨论陆生植物起源可能早于首批化石出现。综述指出，奥陶纪至志留纪隐孢子与三裂缝孢子的已知多样性高值出现在当时的冷凉和温带气候带，而非热带。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把起源年代、首现记录和古地理上的多样性分开，是解读登陆时间线时有用的提醒。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag865"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. FIBRA+: An Analysis-Ready FASTQ Compression Framework Enabling Fine-Grained Random Access and Reconstruction-Free Pattern Matching&lt;/div&gt;
+&lt;div class="cn"&gt;FIBRA+：支持细粒度随机读取和无需重建读段的 FASTQ 压缩&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics · 方法&lt;/div&gt;
+&lt;p&gt;FIBRA+ 能在压缩表示上精确查找碱基序列，随机读取时则只解码命中的数据块。作者用 1,000 个查询验证了匹配坐标；在其最大测试数据集上，查找约比 zgrep 快 2.6 倍。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合评估长期保存的原始测序数据能否不整档解压就做快速抽查。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag921"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-10</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-10</link>
