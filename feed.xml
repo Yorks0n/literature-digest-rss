@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 11 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-12</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-12</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-12</guid>
+<pubDate>Sat, 12 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-12（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-12（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. Genome-wide association study unveils members of multigene families controlling seminal root number in maize&lt;/div&gt;
+&lt;div class="cn"&gt;全基因组关联分析找到调控玉米种子根数的多基因家族成员&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究在马齿型（Dent） 玉米群体中定位了 20 个与种子根数关联的数量性状位点。突变分析表明，ZmEXO70 和扩展蛋白基因簇中的 ZmEXPA29 分别抑制种子根形成；这些变化没有伴随胚根系统水力性状的改变。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：它把根的数量与水力功能放在同一研究里，也展示了如何区分高同源家族成员的作用。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag911"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. Condition assignment determines the appropriate differential gene expression test in single-cell RNA sequencing studies&lt;/div&gt;
+&lt;div class="cn"&gt;单细胞差异表达该怎么检验，取决于处理是施加给个体还是细胞&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics&lt;/div&gt;
+&lt;p&gt;作者把样本级分组与同一供体内的细胞级扰动分开推导，并用三个人类数据集模拟验证：前者用伪批量更能控制假阳性，后者用细胞级检验更有统计效率。负二项混合模型在样本足够时两者都适用，但计算更慢。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：数据不是植物，但这个区分直接关系到水稻整株施盐的单细胞比较和细胞级扰动筛选该怎么做统计。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag927"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. Manipulating pollination timing modulates BABY BOOM-mediated parthenogenesis in wheat&lt;/div&gt;
+&lt;div class="cn"&gt;改变授粉时机可调节 BABY BOOM 介导的小麦孤雌生殖&lt;/div&gt;
+&lt;div class="v"&gt;Nature Plants（简报）&lt;/div&gt;
+&lt;p&gt;作者在小麦卵细胞中异位表达 TaBBM1A，实现了低籽粒败育的孤雌单倍体诱导。在论文的汇总比较中，调整授粉时间使诱导率从 8.38% 提高到 53.96%。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：小麦双单倍体育种多了一条可调节的途径，也提示评价相关基因时要记下授粉时间。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41477-026-02477-4"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. An improved sunflower genome assembly enabled by plant Strand-seq&lt;/div&gt;
+&lt;div class="cn"&gt;用植物 Strand-seq 改进向日葵参考基因组&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;作者把植物 Strand-seq 的染色体方向信息与长读长、Hi-C 数据合用，构建了近乎无缺口的栽培向日葵参考基因组 HA412HOv3。新组装修正了部分方向错误、填补数千个缺口，并恢复大部分端粒区域。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：这是一例用独立的链方向证据检查高重复作物组装的工作，适合对照结构变异和泛基因组分析。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.07.771757"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Thermal acclimation sustains photosynthesis in cotton through increased carboxylation capacity per unit Rubisco under low water availability&lt;/div&gt;
+&lt;div class="cn"&gt;棉花在缺水条件下可通过提高单位 Rubisco 的羧化能力维持高温下的光合&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;作者比较陆地棉和海岛棉的温度与供水响应。较高生长温度使光饱和光合的最适温度提高 1.3 °C、25 °C 下最大羧化速率提高 49%，Rubisco 含量没有增加；缺水时两种棉的 Rubisco 活化酶表达响应并不一样。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：热和缺水常同时出现，这篇把 Rubisco 含量、单位酶羧化能力和活化酶响应分开测量，有助于解释复合胁迫。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.08.772465"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Quantitative PCR of aerial root mucilage links nifH gene abundance to inferred atmospheric nitrogen acquisition in maize&lt;/div&gt;
+&lt;div class="cn"&gt;玉米气生根黏液中的 nifH 丰度与推算的固氮供氮比例相关&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;研究直接在气生根黏液里做 nifH 定量，并用叶片天然氮同位素丰度估算来自大气的氮比例。不同材料估计值约为 20% 至 65%，与 nifH 丰度正相关，但相关和同位素估算都不是直接测得的固氮速率。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合看根系微环境与作物氮获取如何连起来，也给出了如何区分基因丰度、固氮活性和实际供氮的例子。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag616"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. Evolutionary analysis of zinc acquisition identifies MpZIP1 and MpZIP2 as zinc transporters in Marchantia polymorpha&lt;/div&gt;
+&lt;div class="cn"&gt;地钱锌获取的演化分析指向两个 ZIP 家族候选转运蛋白&lt;/div&gt;
+&lt;div class="v"&gt;bioRxiv（预印本）&lt;/div&gt;
+&lt;p&gt;研究分析了地钱的 ZIP 金属转运蛋白家族，将 MpZIP1 和 MpZIP2 列为参与锌获取的首要候选。公开摘要没有量化它们的体内贡献。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把转运蛋白家族的功能问题延伸到早分化的陆生植物，可与被子植物的金属营养机制比较。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.64898/2026.12.04.771424"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. The structure of a 2-MDa chloroplast RNA polymerase reveals unexpected evolutionary complexity&lt;/div&gt;
+&lt;div class="cn"&gt;2 兆道尔顿的叶绿体 RNA 聚合酶揭示了意外的演化复杂性&lt;/div&gt;
+&lt;div class="v"&gt;Nature Plants&lt;/div&gt;
+&lt;p&gt;研究用 2.7 Å 冷冻电镜解析了莱茵衣藻的叶绿体 RNA 聚合酶：复合体约 2 MDa，包含 12 个此前未表征的核编码亚基。不少亚基虽然占据类似陆生植物的位置，却没有可检测的同源性。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：单细胞绿藻就有更大的复合体，为区分蛋白复合体扩张与植物登陆提供了结构证据。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41477-026-02469-4"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress&lt;/div&gt;
+&lt;div class="cn"&gt;异染色质沉默因子相互依赖，帮助花粉在热胁迫下萌发&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications&lt;/div&gt;
+&lt;p&gt;在成熟花粉的营养核中，ARID1 与组蛋白去乙酰化酶 HDA6 互相维持对方的功能，使 H3K9me2 保持在基础水平。缺失这一调控时，部分转座元件重新活跃，H3K9me2 缺乏还与高温下花粉萌发率下降有关。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：它把生殖阶段的热胁迫、染色质松弛和花粉萌发放在一起，适合作为温度影响育性的机制参照。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-80446-3"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. Beyond nitro-oxidative stress: The metabolic interplay of H2O2, NO, and H2S and in plant peroxisomes&lt;/div&gt;
+&lt;div class="cn"&gt;不止于硝氧化胁迫：植物过氧化物酶体中 H₂O₂、NO 与 H₂S 的代谢互作&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany（综述）&lt;/div&gt;
+&lt;p&gt;这篇综述梳理植物过氧化物酶体中 H₂O₂、一氧化氮和硫化氢的代谢与相互作用，讨论三者如何形成自我调节。综述也指出，过氧化物酶体的代谢作用会随组织、发育阶段和物种改变。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：读胁迫转录组里的活性氧和硫代谢模块时，可以用这篇找更具体的细胞器背景。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag587"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-11</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-11</link>
