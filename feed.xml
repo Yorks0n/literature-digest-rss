@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 13 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-14</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-14</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-14</guid>
+<pubDate>Mon, 14 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-14（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-14（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. A single-cell atlas of carnivorous sundew glandular tentacles reveals compartmentalized production of prey-trapping exudate&lt;/div&gt;
+&lt;div class="cn"&gt;茅膏菜腺毛的单细胞图谱揭示捕虫黏液的分区生产&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications · 研究论文&lt;/div&gt;
+&lt;p&gt;研究用单核 RNA 测序为茅膏菜的捕虫腺毛绘制细胞类型图谱，发现不同细胞层的表达分工支持黏液成分在不同位置生成，分泌细胞层可能是脂质合成的主要部位。作者据脂质转运蛋白的表达与定位提出了脂肪酸转运模型，尚不能据此直接确定分泌物的完整运输路线。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：是把植物分泌结构的解剖分层、细胞类型和代谢功能放到同一张图谱里看的例子。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-80146-y"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. Gapless telomere-to-telomere genome of allopolyploid Abelmoschus esculentus provides insights into its origin, evolution, and divergence&lt;/div&gt;
+&lt;div class="cn"&gt;秋葵无缺口的端粒到端粒基因组揭示异源多倍体的起源、演化与分化&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications · 研究论文&lt;/div&gt;
+&lt;p&gt;作者在秋葵 Rekui 52 品种中组装了 65 条无缺口染色体，两个亚基因组分别有 29 和 36 条；对 267 份种质开展关联分析，找到 21 个性状相关位点。细胞壁多糖合成相关基因的拷贝数变化，为解释秋葵果实的多糖积累提供了候选线索。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把不对称亚基因组、细胞壁代谢和可量化果实性状放到一个作物比较框架里。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-80771-7"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. GAMYB gene of Marchantia polymorpha regulates the signaling of gibberellin-related compounds and abscisic acid&lt;/div&gt;
+&lt;div class="cn"&gt;地钱 GAMYB 基因调节赤霉素相关化合物和脱落酸信号&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 研究论文&lt;/div&gt;
+&lt;p&gt;地钱的 MpGAMYB 缺失系出现顶端分生组织、芽胞和生殖器官异常，部分表型及下调基因与不能产生该物种赤霉素相关化合物的突变体重叠。ABA 处理则给出部分方向相反的表达响应，作者据此提出 MpGAMYB 也参与 ABA 信号；结果不等于地钱已有维管植物式的经典赤霉素通路。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合对照看激素信号在早期陆生植物中保留了哪些功能，哪些是后来才分化出来的。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag899"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. The vetiver genome reveals the biosynthesis of its signature fragrance&lt;/div&gt;
+&lt;div class="cn"&gt;香根草基因组揭示其特征香气的生物合成来源&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications · 研究论文&lt;/div&gt;
+&lt;p&gt;研究组装了单倍型分辨的香根草基因组，鉴定出参与根部特征香气形成的 6 个倍半萜合酶和 8 个 CYP450。酶活与进化分析显示，两类基因家族共同塑造了香根草根精油的化学组成。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：可对照看基因家族扩张、基因簇和组织特异代谢表型怎么连起来。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-80813-0"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Flower color locus resists introgression due to correlational selection with other floral traits in Ipomoea cordatotriloba&lt;/div&gt;
+&lt;div class="cn"&gt;其他花部性状的相关选择使 Ipomoea cordatotriloba 的花色位点抵抗渐渗&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 研究论文&lt;/div&gt;
+&lt;p&gt;作者比较不同花色、花大小和花蜜糖浓度的重组自交系，未在测量的四项适合度指标上找到花色本身受直接选择的证据。花大小和花蜜糖浓度却只在粉色品系中与结实量相关；模型显示，在反复迁入率较低的条件下，这种相关选择便可抵抗花色等位基因的渐渗。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：提醒在解释作物或野生种的渐渗屏障时，要把单个位点的效应和性状组合的效应分开。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71761"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. Exposure to (Z)-3-hexenol primes Nicotiana benthamiana plants for stronger defense while maintaining reproductive performance&lt;/div&gt;
+&lt;div class="cn"&gt;（Z）-3-己烯醇预激本氏烟的防御，同时维持繁殖表现&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · 研究论文&lt;/div&gt;
+&lt;p&gt;接触单一绿叶挥发物（Z）-3-己烯醇后，本氏烟在后续受损时增强了萜类释放与茉莉酸积累，取食其叶片的幼虫长得更慢。在该试验中，处理组蒴果数和种子重量增加，所测生长指标未见下降。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：能用来对照胁迫预激研究里如何同时判断防御收益和生长、繁殖代价。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag625"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. The ‘tip of the anther’: secretory mechanisms of anther glands reveal distinct roles in mimosoid pollination&lt;/div&gt;
+&lt;div class="cn"&gt;花药顶端的腺体：不同分泌机制对应含羞草类植物不同的传粉角色&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Plant Research · 研究论文&lt;/div&gt;
+&lt;p&gt;研究结合显微成像、组织化学与野外观察，比较含羞草类 6 属 6 种植物的花药腺。几类腺体主要通过细胞解体释放富多糖分泌物并帮助花粉附着，另一类则逐渐释放富酚和脂质的分泌物，作者推测与挥发物释放有关。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：与茅膏菜图谱配着看，能比较不同植物的分泌细胞怎样用结构和化学证据来支持功能解释。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1007/s10265-026-01774-5"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. From Field Photosynthesis to Genetic Architecture: Insights from the First Dedicated Photosynthesis Hackathon&lt;/div&gt;
+&lt;div class="cn"&gt;从田间光合作用到遗传结构：首届光合作用专题黑客松的启示&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · 社区资源&lt;/div&gt;
+&lt;p&gt;团队共享豇豆、大麦、普通菜豆和马铃薯的田间光合表型及全基因组标记，比较多种分析流程。初步结果显示，利用时间序列和原始叶绿素荧光轨迹，比只取单时点或预先提取的指标更有机会捕捉遗传信号。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：提供了一个把动态表型与作物群体基因型结合、再比较不同分析策略的例子。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag626"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. CAFT: A Compositional Log-Linear Model for Microbiome Data with Zero Cells&lt;/div&gt;
+&lt;div class="cn"&gt;CAFT：处理零计数的微生物组组成数据对数线性模型&lt;/div&gt;
+&lt;div class="v"&gt;Bioinformatics · 方法论文（跨领域）&lt;/div&gt;
+&lt;p&gt;CAFT 把零读数视为低于检出限的删失观测，以免加入任意伪计数。在作者的模拟中，该方法在有无技术偏差的条件下都保持了较好的假发现率控制，并用两套人群肠道微生物组数据演示。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：虽然演示用的是人群数据，但检出限、零计数和相对丰度偏差也是根际微生物组分析中常见的问题。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/bioinformatics/btag933"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. A hierarchy of spatial confinements governs chromatin dynamics and genomic encounters&lt;/div&gt;
+&lt;div class="cn"&gt;多层空间限制共同调控染色质运动和基因组位点相遇&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications · 研究论文（跨领域）&lt;/div&gt;
+&lt;p&gt;研究以免疫球蛋白重链基因座为例区分局部与大尺度限制：转录有助于稳定邻近位点的相互作用，黏连蛋白介导的环则限制更大范围的运动。用首次相遇时间的模型分析表明，远端位点相遇的频率取决于扩散速度与空间距离两者。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把三维基因组上的静态邻近关系和真正的相遇频率分开，可借鉴到植物染色质动力学的建模。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-81095-2"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-13</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-13</link>
