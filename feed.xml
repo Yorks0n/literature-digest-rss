@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-17</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-17</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+&lt;meta charset="utf-8"&gt;
+&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;
+&lt;title&gt;文献精选 2026-12-17（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans CJK SC",sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-17（10 篇）&lt;/h1&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;1. Single-cell atlas of vascular-associated programs in tomato adventitious root formation&lt;/div&gt;
+&lt;div class="cn"&gt;番茄不定根形成中维管相关转录程序的单细胞图谱&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 研究论文&lt;/div&gt;
+&lt;p&gt;研究绘制了出根后番茄不定根的单细胞图谱，覆盖 7,248 个细胞和 12 个细胞群。未经酶解的细胞核数据复现了韧皮部和中柱的转录程序，而原生质体制备应答只在原生质体中检出；研究还用原位杂交定位了中柱富集的 LEA3。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：同一组织里对照细胞核和原生质体，是区分根细胞标记与制样应答的可借鉴做法。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag936"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;2. CYP79B2 and CYP79B3 contribute to root branching dynamics in Arabidopsis through production of indole-3-acetonitrile&lt;/div&gt;
+&lt;div class="cn"&gt;CYP79B2 和 CYP79B3 通过吲哚-3-乙腈调节拟南芥根系分枝&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 研究论文&lt;/div&gt;
+&lt;p&gt;作者发现，盐胁迫通过 CYP79B2/B3 提高形成侧根组织中的吲哚-3-乙腈含量，却没有同时观察到 IAA 水平变化。外施吲哚-3-乙腈可缓解盐下侧根密度降低，也能弥补双敲除突变体的侧根出现延迟。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把盐下侧根密度的变化拆到侧根穿出后的早期生长，有助于区分侧根出现慢和起始少。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag933"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;3. ZmARF4 mediates auxin signaling to lignin biosynthesis via direct regulation of ZmPER64 expression&lt;/div&gt;
+&lt;div class="cn"&gt;ZmARF4 直接调控 ZmPER64，将生长素信号传递到木质素合成&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 研究论文&lt;/div&gt;
+&lt;p&gt;在玉米茎中，ZmARF4 直接结合并激活 ZmPER64 启动子。ZmPER64 是维管束富集的质外体过氧化物酶，实验结果支持它参与木质素单体聚合及木质部次生壁木质化。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：为茎部局部木质化提供了一条有定位和底物活性证据的调控链，可作为比较特殊加厚细胞壁的参照。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71835"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;4. A comprehensive epidermal map from a poplar single‐cell shoot atlas reveals new trichome‐specific genes&lt;/div&gt;
+&lt;div class="cn"&gt;杨树地上部单细胞图谱解析表皮异质性并发现新的表皮毛特异基因&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 研究论文&lt;/div&gt;
+&lt;p&gt;作者用约 15.9 万个细胞构建杨树地上部发育图谱，分出 40 个转录簇，并结合无毛突变体的常规转录组筛出非腺毛标记。研究进一步验证了一个代表性表皮毛特异启动子。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：它示范了如何把少见细胞群的单细胞信号与突变体的整体转录变化交叉验证。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71791"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;5. Soybean flowering repressor E1 links photoperiod to isoflavonoid biosynthesis and metabolic allocation for latitudinal adaptation&lt;/div&gt;
+&lt;div class="cn"&gt;大豆开花抑制因子 E1 联结光周期、异黄酮合成与纬度适应中的代谢分配&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 研究论文&lt;/div&gt;
+&lt;p&gt;大豆 E1 抑制以 CHS9 为主的查尔酮合酶基因；失去 E1 后，异黄酮合成与多组织的碳氮分配随之改变。作者发现高、低纬材料携带不同强度的启动子与编码等位组合，并在田间试验中用外源异黄酮缓解了 e1 早熟伴随的减产。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：把大豆的纬度适应从开花期追到代谢分配和田间产量，适合比较驯化材料的适应性权衡。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71819"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;6. The evolutionary costs of isolation and connectivity: genomic vulnerability and mutation load in alpine plants&lt;/div&gt;
+&lt;div class="cn"&gt;隔离与连通的演化代价：高山植物的基因组脆弱性与突变负荷&lt;/div&gt;
+&lt;div class="v"&gt;New Phytologist · 研究论文&lt;/div&gt;
+&lt;p&gt;研究对高山锦鸡儿的 43 个种群、209 个个体实施重测序。与连续山脉的谱系相比，三个彼此隔离的山地谱系近交程度更高、推定的隐性有害负荷更重；模型也预测它们在未来气候下更难维持适应。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：同一物种中多处地理隔离的比较，有助于拆分种群历史、突变负荷和气候适应风险。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1111/nph.71785"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;7. Wheat ETHYLENE RESPONSE FACTOR 7 interacts with TOPLESS-RELATED 1 to regulate freezing tolerance and flowering time&lt;/div&gt;
+&lt;div class="cn"&gt;小麦乙烯响应因子 TaERF7 与 TOPLESS-RELATED 1 互作，调节抗冻性和开花时间&lt;/div&gt;
+&lt;div class="v"&gt;Journal of Experimental Botany · 研究论文&lt;/div&gt;
+&lt;p&gt;TaERF7 上调的小麦抗冻性增强，同时更早抽穗。作者证实 TaERF7 与共抑制因子 TOPLESS-RELATED 1 互作，并根据转录组与表达验证提出，TaFPF1-like 基因的表达受抑可能参与早抽穗。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：抗冻和抽穗时间在同一调控因子上联动，值得在评估作物抗逆表型时留意发育期。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/jxb/erag623"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;8. PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis&lt;/div&gt;
+&lt;div class="cn"&gt;PRX65 依赖的活性氧稳态促进 VGD1 分泌，维持拟南芥花粉管完整性与耐热性&lt;/div&gt;
+&lt;div class="v"&gt;Nature Communications · 同行评审后提前上线&lt;/div&gt;
+&lt;p&gt;研究发现，缺失过氧化物酶 PRX65 时，拟南芥花粉管活性氧减少、果胶去甲酯化受损，花粉管也更易提前破裂。作者发现 PRX65 所维持的活性氧稳态有助于果胶甲酯酶 VGD1 形成正确的二硫键并分泌到细胞壁。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：它把活性氧和胁迫下的细胞壁完整性连到了一个具体的蛋白分泌步骤。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1038/s41467-026-80489-6"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;9. From junkyard to gold mine: The intricate genetic and epigenetic regulation mediated by plant introns&lt;/div&gt;
+&lt;div class="cn"&gt;从「垃圾场」到「金矿」：植物内含子介导的遗传与表观遗传调控&lt;/div&gt;
+&lt;div class="v"&gt;The Plant Cell · 综述&lt;/div&gt;
+&lt;p&gt;综述梳理植物内含子如何通过顺式调控元件影响转录，并讨论内含子启动子、非编码 RNA、染色质环及表观遗传标记。作者提出内含子可作为表观遗传调控的平台。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：适合在判断某段内含子究竟只是剪接底物，还是可能有调控作用时建立排查思路。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plcell/koag391"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class="c"&gt;
+&lt;div class="t"&gt;10. To live by yourself or connected with your neighbors: regulatory mechanisms underlying wound-induced regeneration in plants&lt;/div&gt;
+&lt;div class="cn"&gt;独立生存还是与邻近组织重连：植物伤口诱导再生的调控机制&lt;/div&gt;
+&lt;div class="v"&gt;Plant Physiology · 综述&lt;/div&gt;
+&lt;p&gt;综述区分了分生组织重建、伤口愈伤组织介导的组织重连，以及从头器官发生，并梳理各自的激素与转录调控。ERF115、ESR1 可参与多类再生应答，不同 WOX 家族成员则更偏向特定再生过程。&lt;/p&gt;
+&lt;p class="r"&gt;推荐理由：对根尖切伤、离体器官或组织连接的实验，先弄清观察到的是哪种再生过程，能避免混用标记。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://doi.org/10.1093/plphys/kiag923"&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-16</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-16</link>
