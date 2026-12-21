@@ -1,4 +1,5 @@
 mode: "api"
+require_abstract_for_profile: true
 api:
   user_id: "${ZOTERO_USER_ID}"
   api_key_env: "ZOTERO_API_KEY"

@@ -175,6 +175,45 @@ def _github_put_file(
         raise RuntimeError(f"GitHub PUT {path} failed ({put_resp.status_code}): {put_resp.text[:300]}")
 
 
+def _gh_cli_put_file(
+    repo: str,
+    branch: str,
+    path: str,
+    content_text: str,
+    message: str,
+) -> None:
+    import subprocess
+
+    sha = None
+    get_proc = subprocess.run(
+        ["gh", "api", f"repos/{repo}/contents/{path}?ref={branch}"],
+        capture_output=True,
+        text=True,
+        timeout=30,
+    )
+    if get_proc.returncode == 0:
+        sha = json.loads(get_proc.stdout).get("sha")
+    elif "404" not in (get_proc.stderr or "") and "Not Found" not in (get_proc.stdout or ""):
+        raise RuntimeError(f"gh api GET {path} failed: {(get_proc.stderr or get_proc.stdout)[:300]}")
+
+    payload: dict[str, str] = {
+        "message": message,
+        "content": base64.b64encode(content_text.encode("utf-8")).decode("ascii"),
+        "branch": branch,
+    }
+    if sha:
+        payload["sha"] = sha
+    put_proc = subprocess.run(
+        ["gh", "api", "-X", "PUT", f"repos/{repo}/contents/{path}", "--input", "-"],
+        input=json.dumps(payload),
+        capture_output=True,
+        text=True,
+        timeout=60,
+    )
+    if put_proc.returncode != 0:
+        raise RuntimeError(f"gh api PUT {path} failed: {(put_proc.stderr or put_proc.stdout)[:300]}")
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Build and publish daily digest RSS to GitHub Pages.")
     parser.add_argument(
@@ -211,18 +250,25 @@ def main(argv: list[str] | None = None) -> int:
     if args.local_only:
         return 0
 
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-    if not token:
-        print("Missing GITHUB_TOKEN or GH_TOKEN in environment.", file=sys.stderr)
-        return 2
+    import shutil
 
-    session = requests.Session()
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     today_str = dt.datetime.now(CST).date().isoformat()
     msg = f"Update literature digest RSS ({today_str})"
-    _github_put_file(session, token, repo, args.branch, "feed.xml", feed_xml, msg)
-    if not args.skip_pages:
-        _github_put_file(session, token, repo, args.branch, "index.html", index_html, msg)
-        _github_put_file(session, token, repo, args.branch, "README.md", readme_md, msg)
+    if token:
+        session = requests.Session()
+        _github_put_file(session, token, repo, args.branch, "feed.xml", feed_xml, msg)
+        if not args.skip_pages:
+            _github_put_file(session, token, repo, args.branch, "index.html", index_html, msg)
+            _github_put_file(session, token, repo, args.branch, "README.md", readme_md, msg)
+    elif shutil.which("gh"):
+        _gh_cli_put_file(repo, args.branch, "feed.xml", feed_xml, msg)
+        if not args.skip_pages:
+            _gh_cli_put_file(repo, args.branch, "index.html", index_html, msg)
+            _gh_cli_put_file(repo, args.branch, "README.md", readme_md, msg)
+    else:
+        print("Missing GITHUB_TOKEN/GH_TOKEN and gh CLI is not available.", file=sys.stderr)
+        return 2
     print(f"Published {item_count} item(s) to {repo}@{args.branch}")
     return 0
 

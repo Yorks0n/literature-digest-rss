@@ -38,6 +38,7 @@ fi
 source "$VENV_DIR/bin/activate"
 python -m pip install --upgrade pip -q
 pip install --extra-index-url https://download.pytorch.org/whl/cpu -e "$ENGINE_DIR"
+pip install -q beautifulsoup4
 
 echo "[4/5] Pre-downloading sentence-transformers model (all-MiniLM-L6-v2)..."
 python - << 'EOF'

@@ -2,6 +2,12 @@
 *.env
 data/profile.sqlite*
 data/cache/
+data/computational/
+data/.zotwatch-state.lock
+data/delivered_digest_state.json.bak-*
+data/rss_build/
+reports/feed.xml
+reports/report*.html
 logs/
 zotwatch-venv/
 __pycache__/
