@@ -5,8 +5,8 @@ set -euo pipefail
 # Uses paths relative to this script's directory instead of hardcoding /workspace.
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-WORKSPACE_DIR="${ZOTWATCH_WORKSPACE:-$ROOT_DIR/zotwatch-workspace}"
-ENGINE_DIR="${ZOTWATCH_ENGINE_DIR:-$ROOT_DIR/ZotWatch}"
+WORKSPACE_DIR="${ZOTWATCH_WORKSPACE:-$ROOT_DIR}"
+ENGINE_DIR="${ZOTWATCH_ENGINE_DIR:-$ROOT_DIR/../ZotWatch}"
 VENV_DIR="${ZOTWATCH_VENV:-$ROOT_DIR/zotwatch-venv}"
 PYTHON_BIN="${PYTHON_BIN:-python3}"
 
