@@ -1,0 +1,6 @@
+.env
+*.env
+data/profile.sqlite*
+data/cache/
+logs/
+zotwatch-venv/
