@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 23 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-24</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-24</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;文献精选 2026-12-24（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-24（10 篇）&lt;/h1&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;1. Chromatin Remodeler ZmASI3 Sustains Maize Yield Stability under Drought Stress&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;染色质重塑因子 ZmASI3 在干旱胁迫下维持玉米花期同步与产量稳定&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;
+&lt;p&gt;玉米花期干旱常导致散粉–吐丝间隔（ASI）延长并造成严重减产。研究揭示编码 SNF2 家族 SHPRH 亚家族染色质重塑因子的 ZmASI3 功能转录本可通过缩短 ASI 赋予玉米抗旱韧性：在干旱胁迫下，ZmASI3 降低多个乙烯响应因子（ERF）与热激蛋白（HSP）位点的染色质可及性并抑制其转录，从而避免雌穗发育受抑、维持雌雄花期同步。作者进一步鉴定出两个此前未表征的下游靶基因 ZmHSP18C 与 ZmERF112，敲除任一基因均可在田间干旱条件下缩短 ASI 并提高籽粒产量。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把玉米表观染色质可及性重塑与关键农艺抗旱性状（花期 ASI 与田间产量稳定）直接贯通，并提供了经田间验证的编辑育种新靶点。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag398&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;2. Unravelling the processes controlling pollen formation and functions with cross-species comparative analysis&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;跨 90 种植物的比较转录组分析揭示花粉发育与功能的演化调控机制&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Nature Communications&lt;/div&gt;
+&lt;p&gt;作者整合了从苔藓到被子植物共 90 个植物物种的 16,904 份 RNA-seq 样本，系统开展跨物种比较转录组分析。通过计算组织特异性指标并结合聚类与功能富集，研究鉴定出与花粉和花药发育相关的保守及谱系特异基因家族；其计算流程发掘出多个此前未被研究的关键候选基因，并通过突变体表型、基因分型与精细形态学分析完成实验验证。研究同时刻画了主要植物支系间花粉形态、细胞壁结构、细胞质组成与萌发孔特征的差异与渐进演化规律。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以超大规模跨谱系（90 物种、近 1.7 万份转录组）比较分析结合突变体功能验证，为植物生殖发育、花粉细胞壁演化与跨物种同源基因挖掘提供了高质量公共资源。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41467-026-80148-w&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;3. Nuclear basket GBPL3 is essential for meiotic nuclear envelope reformation and chromosome condensation/decondensation in Arabidopsis&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;核篮蛋白 GBPL3 协同调控拟南芥减数分裂核膜重建与染色体解浓缩&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Nature Communications&lt;/div&gt;
+&lt;p&gt;研究发现具 dynamin 类 GTP 酶活性的拟南芥核篮蛋白 GBPL3 在减数分裂末期 II 发挥独立于已知转录调控功能的新作用，将染色质解浓缩与核膜（NE）重建偶联起来。GBPL3 缺失会导致末期 II 染色质压缩不均与核膜碎片化，进而损害减数分裂进程并引发配子异常与不育；相比之下，核孔蛋白 Nup136 与 Nup82 仅参与核膜重建而不影响染色质均匀压缩/解浓缩状态（Nup136 先于 GBPL3 被招募，但二者核膜定位相互依赖），且核骨架蛋白 CRWN2 可能与 GBPL3 共同参与核膜与染色体结构重塑。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：揭示植物核篮与核骨架在减数分裂终末期协调染色体动力学与核膜重装的分工机制，补全了植物减数分裂核结构重建的关键拼图。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41467-026-81371-1&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;4. Development and application of prime editors assisted by the small RNA-binding protein La in Arabidopsis&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;小 RNA 结合蛋白 La 辅助的高效拟南芥引导编辑系统构建与应用&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;针对拟南芥中引导编辑（PE）长期效率低下的瓶颈，作者在引导编辑器中引入小 RNA 结合蛋白 La 并同步抑制内源 RNA 依赖的 RNA 聚合酶 6（RDR6），构建了系列优化系统 PE-At。该系统在拟南芥原生质体中建立了稳健的瞬时评估平台，在稳定转基因株系中跨 7 个测试位点实现 2 至 58 倍的编辑频率提升；替换为识别 NG PAM 的 SpCas9-NG 变体后，在 1 个 NGC 与 2 个 NGT 位点也取得较高编辑效率。基于该优化平台并结合 GRAND 与模板跳跃引导编辑（TJ-PE）策略，作者还在拟南芥中成功实现了 34 bp DNA 插入与 51 bp DNA 替换。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：通过 La 蛋白辅助与 RDR6 抑制显著突破双子叶模式植物拟南芥的引导编辑效率瓶颈，并验证了数十 bp 级片段插入与替换能力，实用工具价值突出。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag954&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;5. A cytosolic fungal carotenoid pathway enables stable and bioaccessible provitamin A rice&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;细胞质真菌类胡萝卜素通路打造高稳定且高生物可及性的维生素 A 原水稻&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Proceedings of the National Academy of Sciences&lt;/div&gt;
+&lt;p&gt;传统质体工程化黄金大米面临维生素 A 原类胡萝卜素（PAC）在储存与加工中稳定性受限的瓶颈。作者在水稻胚乳细胞质中装配了一套极简真菌类胡萝卜素生物合成通路，通过优化多功能真菌酶并强化甲羟戊酸通路，实现高效 PAC 合成并伴随细胞质脂滴封存。与同遗传背景下的质体工程化 Golden Rice 2 对照相比，细胞质工程株系在采后储藏与烹煮过程中的类胡萝卜素保留率更高、体外消化生物可及性更强，且在测试条件下对植株生长与籽粒发育无明显负面影响。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：证明亚细胞区室化（从质体转向细胞质脂滴封存）是植物合成生物学与营养强化中决定代谢物积累、稳定性与生物可及性的关键工程维度。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2628426123&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;6. The Euler Characteristic Transform enables classification of complex plant shapes and prediction of leaf venation from blade geometry&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;欧拉特征变换实现复杂植物形态分类及由叶片几何轮廓预测叶脉结构&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;面对植物形态常缺乏传统几何形态测量所需同源地标点的挑战，作者将拓扑数据分析中的欧拉特征变换（ECT）应用于二维植物轮廓编码，将复杂轮廓转化为保留完整形态信息的类图像表征以无缝接入卷积神经网络（CNN）。在大规模叶片（含逾 400 万份标本馆叶片轮廓）及表皮铺板细胞数据集上，基于 ECT 的 CNN 准确捕获了类别与科级形态信号，并可训练近似逆映射从径向 ECT 重建叶片形状掩模；在葡萄叶片数据中，模型还能仅凭叶片外部轮廓部分预测内部叶脉网络结构。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：将严谨的拓扑不变量（ECT）与深度学习结合，解决了植物无同源地标复杂形态的高通量量化难题，为植物表型组学与叶片发育演化分析提供通用计算表征。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71848&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;7. The Arabidopsis transcription factor MYB30 activates the Fe transporter IRT1 and protects the Fe regulator FIT to optimize iron acquisition&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;拟南芥转录因子 MYB30 兼具直接激活铁转运体 IRT1 与保护核心因子 FIT 的双功能模块&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Journal of Experimental Botany&lt;/div&gt;
+&lt;p&gt;研究系统解析了拟南芥 R2R3-MYB 转录因子 MYB30 在缺铁响应中的双重作用与协同机制：核心复合物 FIT–bHLH Ib 通过 E-box 直接激活 MYB30 转录，而 MYB30 直接结合铁转运蛋白基因 IRT1 启动子的 MBS 元件激活其转录，形成正反馈环。利用 FIT 水平归一化的 FIT/bHLH38 双过表达株系，作者证实 MYB30 为 IRT1 提供独立于 FIT 的转录激活输入，而 FRO2 的激活仍依赖 FIT；体内回补 DNA 结合缺陷型突变体 MYB30（N102A/N106A）可恢复 FIT 蛋白稳定性与 FRO2 表达，却无法完全挽救 IRT1 表达、铁含量与缺铁生长，表明 MYB30 的 DNA 结合界面与竞争结合 E3 连接酶 BTSL1 的蛋白互作界面为遗传上可分离且共同必需的功能模块。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：用精巧的遗传解偶联实验把同一转录因子“直接结合 DNA 激活转运体”与“蛋白互作阻断 E3 降解上游核心因子”两个模块拆解清楚，是植物营养胁迫调控网络的典范解析。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/jxb/erag657&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;8. PHACTn enables training-free, context-independent inference of nucleotide variant tolerance across the genome&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;PHACTn：基于系统发育树的免训练全基因组核苷酸变异耐受性推断方法&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;针对非编码区单核苷酸变异（SNV）效应预测中机器学习模型易受数据循环与群体偏倚影响、基因组语言模型算力开销大且可解释性不足的难题，作者提出免训练、无需 GPU 的概率系统发育模型 PHACTn。该方法通过遍历哺乳动物系统发育树，显式建模已观测碱基替换的演化独立性及其距目标物种的系统发育距离来推断位点耐受性。在 ClinVar、gnomAD 非编码变异与 OMIM 孟德尔病非编码变异评测中，PHACTn 超越全部参评方法，在编码与剪接变异上亦具竞争力，并在现有工具预测分歧位点表现最佳。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：免训练、轻量化且基于显式系统发育约束的非编码变异打分思路，极适合迁移至多物种全基因组比对丰富的植物/作物有害突变负荷与顺式调控变异优先排序，但实际迁移需依托高质量植物跨物种多序列比对并注意全基因组复制与同源基因共线性干扰。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.09.08.750126&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;9. SCOPE: A generative model for decoding cellular evolution from unpaired single-cell transcriptomic snapshots via Schrödinger Bridge&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;SCOPE：基于广义多阶段薛定谔桥从非配对单细胞快照解码细胞命运演化&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;由于单细胞转录组测序具有破坏性，发育时序实验通常只能获得非配对的时间点快照，给连续细胞命运轨迹重建带来挑战。作者提出生成模型 SCOPE，将细胞分化建模为广义多阶段薛定谔桥（Schrödinger Bridge）问题，从非配对快照中学习连续、可解释且物理一致的细胞状态演化动力学，并在单细胞状态间建立细粒度对应关系。在多个数据集上的验证表明，SCOPE 能够重建高分辨率完整发育轨迹、插值缺失时间点、预测基因扰动下的细胞命运偏移并捕获时空结构。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：直接面向“非配对时间点单细胞图谱轨迹重建 + 基因扰动命运偏移预测”核心难题，适合借鉴用于植物分生组织/根尖/胚发育时序单细胞数据，但模型假设基于连续扩散动力学，对植物离散细胞壁约束与批次效应仍需实证检验。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.21.775627&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;10. How many donors does a single-cell perturbation study need? Guaranteed bounds on responding cell proportions&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;BoundCell：为配对单细胞扰动研究的响应细胞比例提供统计下界保证与样本量规划&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;在配对单细胞转录组扰动研究中，因同一细胞无法同时处于处理与对照两种状态且常受限于供体（重复）数量，所报告的响应细胞比例往往缺乏可靠统计保证。作者开发了 BoundCell 框架，将紧界理论与序贯供体级检验结合，在受控错误率下给出响应细胞比例的最小下界保证。对已发表数据的分析表明，在总细胞数固定时将细胞分配到更多供体比在单个供体中测更多细胞更能提高有效下界；模拟结果显示效应越弱所需供体数陡增，而在无真实效应的随机对照拆分中，BoundCell 的假阳性率仅为 0.006%（而基于阈值的方法高达 95%）。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：切中单细胞扰动与逆境处理实验中“生物学重复数 vs 单样本细胞数”资源分配与假阳性控制痛点，可直接指导植物胁迫/激素单细胞多重复实验设计与显著性评估，但框架针对配对设计，若用于跨基因型非配对扰动需结合相应统计假设调整。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.20.775644&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-23</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-23</link>
@@ -2311,23 +2410,6 @@
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. PETRO enables robust estimation of on-target perturbation effects in Perturb-seq&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本&lt;/div&gt;&lt;p&gt;Perturb-seq 中多条 guide 的脱靶效应会让靶点层面的估计产生偏差，即使合并细胞也消除不了；PETRO 允许每个结局下有未知少数 guide 存在任意脱靶效应，仍能恢复真正的靶上效应，在 CRISPRa/CRISPRi 数据和模拟中都显著降低偏差。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：直接服务于单细胞扰动建模：分析或用 Perturb-seq 数据训练模型时，guide 层面的偏差处理是容易被忽视的坑。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.15.759256&quot;&gt;https://doi.org/10.64898/2026.10.15.759256&lt;/a&gt;&lt;/div&gt;
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. Photosynthesis-derived carbon gates cell cycle activation to enable hormone-autonomous shoot regeneration&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;&lt;p&gt;建立不加激素和糖的拟南芥再生体系 HYDRA：切除茎尖分生组织后，光合碳在子叶-下胚轴边界区积累，经 RBR1 通路激活细胞周期，使预先具备成苗能力的边界细胞再生出茎；缺碳时即便分生组织基因被诱导也无法再生。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：细胞命运重编程的新模型，把代谢与细胞周期联系起来，做单细胞再生图谱时很值得参考。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag318&quot;&gt;https://doi.org/10.1093/plcell/koag318&lt;/a&gt;&lt;/div&gt;
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. Identification of QTL for yield potential under heat stress conditions through a tomato MAGIC population&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本&lt;/div&gt;&lt;p&gt;用 8 亲本番茄 MAGIC 群体的 262 个家系在田间高温下评估生殖性状，发现花粉活力与坐果率相关很弱，而果数与坐果率高度相关（r=0.86）；GWAS 定位多个 QTL，6 号染色体约 31–33 Mb 区域与多个性状相关，候选基因包括 SlAGO7、SlWUS 等。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物胁迫的田间遗传学数据，提醒温室筛选指标未必能迁移到大田，对耐热育种和性状选择有参考价值。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1101/2025.01.23.634636&quot;&gt;https://doi.org/10.1101/2025.01.23.634636&lt;/a&gt;&lt;/div&gt;
-&lt;/body&gt;&lt;/html&gt;</description>
-</item>
-<item>
-<title>每日文献推荐 · 2026-10-22</title>
-<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-10-22</link>
-<guid isPermaLink="false">urn:literature-digest:2026-10-22</guid>
-<pubDate>Thu, 22 Oct 2026 08:31:00 +0800</pubDate>
-<description>&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;每日文献推荐 2026-10-22&lt;/title&gt;
-&lt;style&gt;body{font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:680px;margin:0 auto;padding:16px;line-height:1.6;color:#222;background:#fafafa}h1{font-size:1.25em}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}.t{font-weight:600}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;h1&gt;每日文献推荐 · 2026-10-22&lt;/h1&gt;&lt;p&gt;今天挑了 7 篇。&lt;/p&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. Sequencing-based spatial transcriptomics with high sensitivity&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Communications&lt;/div&gt;&lt;p&gt;一种测序型空间转录组新方法，主打高灵敏度：在保持全转录组无偏捕获的同时提高分辨率和检出能力。抓取到的摘要不完整，具体分辨率和基准对比需看原文。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：空间转录组是单细胞分析的自然延伸，测序型方法对植物组织同样友好，值得关注它在灵敏度上的改进能否迁移到植物样本。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41467-026-78854-6&quot;&gt;https://doi.org/10.1038/s41467-026-78854-6&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. Leveraging genomic deep learning models for the prediction of noncoding variant effects&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Genetics&lt;/div&gt;&lt;p&gt;Nature Genetics 上关于用基因组深度学习模型预测非编码变异效应的文章。抓取结果里没有摘要，具体内容需看原文。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：非编码变异的功能解读是作物 GWAS 和驯化位点研究的老难题，这类序列到功能的模型正是生物信息学方法里最活跃的一块。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41588-026-02769-7&quot;&gt;https://doi.org/10.1038/s41588-026-02769-7&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. Nuclear NPR1 Modulates Salicylic Acid/Jasmonic Acid Crosstalk via Transcriptional Control of WRKY Transcription Factors&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本&lt;/div&gt;&lt;p&gt;用多种拟南芥 npr1 突变体证明 NPR1 在细胞核内调控水杨酸/茉莉酸拮抗：RNA-seq 找到 32 个受影响的 SA 响应基因，其中 WRKY53、WRKY70、WRKY63、WRKY67 等能抑制 ORA59 诱导的 PDF1.2 表达，WRKY53/67 还能降低 ORA59 蛋白水平。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：经典植物免疫激素串扰问题的机制推进，转录组加功能验证的组合很扎实，首次把 WRKY63、WRKY67 拉进 SA/JA 串扰。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.20.760389&quot;&gt;https://doi.org/10.64898/2026.10.20.760389&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. TOMATO FERTIGATION MANAGEMENT UNDERPINS A PHYSIOLOGICAL AND MOLECULAR REPROGRAMMING UNDER SALT STRESS&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本&lt;/div&gt;&lt;p&gt;研究氮素供应如何影响番茄耐盐：适度降低硝态氮可缓解盐胁迫下叶绿素下降，产量性状与全量施肥相当，果实糖分和番茄红素反而提高；转录组显示适度供氮时盐诱导的转录重编程最强。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物胁迫加转录组的典型组合，营养与盐胁迫互作这个角度比单一胁迫更贴近田间实际。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.20.760371&quot;&gt;https://doi.org/10.64898/2026.10.20.760371&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. Genome-wide analysis of the rice phloem protein 2 gene family identifies OsPP2–10 and OsPP2–13 as candidate genes associated with salt and osmotic stress responses&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Frontiers in Plant Science&lt;/div&gt;&lt;p&gt;鉴定水稻 20 个 OsPP2 基因，分析进化关系、片段/串联重复、启动子元件和胁迫表达谱；OsPP2-10 和 OsPP2-13 对盐和渗透胁迫响应强，在酵母中异源表达能提高耐盐和耐渗透能力。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：基因家族全基因组分析加作物胁迫，属于常规但对口的工作，可作为水稻胁迫候选基因的参考，优先级中等。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1953442&quot;&gt;https://doi.org/10.3389/fpls.2026.1953442&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. Learning Protein-Protein Interaction Interfaces from Multimodal Representations&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本&lt;/div&gt;&lt;p&gt;基于多模态蛋白语言模型 ESM3 微调出 ESM3-PPISites，做残基级蛋白互作界面预测，在多个基准上超过现有方法；把预测位点作为 HADDOCK 对接约束，可提高近天然构象的召回并把计算时间缩短一个数量级。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：偏生物信息学方法，用开源权重模型就能做互作界面预测，对植物蛋白互作或免疫受体研究有工具价值。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.05.29.728739&quot;&gt;https://doi.org/10.64898/2026.05.29.728739&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Programmable design of functional proteins from natural language&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature&lt;/div&gt;&lt;p&gt;Nature 文章，主题是从自然语言描述出发可编程地设计功能蛋白。抓取结果里没有摘要，具体内容需看原文。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：和主方向关联较弱，但作为今天最显眼的 AI 蛋白设计工作，适合了解一下领域前沿，排在最后。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41586-026-11205-z&quot;&gt;https://doi.org/10.1038/s41586-026-11205-z&lt;/a&gt;&lt;/div&gt;
 &lt;/body&gt;&lt;/html&gt;</description>
 </item>
 </channel>
