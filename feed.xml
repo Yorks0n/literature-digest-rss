@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 26 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-27</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-27</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;文献精选 2026-12-27（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-27（10 篇）&lt;/h1&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;1. PagERF105 promotes root meristem activity during adventitious root elongation in poplar&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;杨树转录因子 PagERF105 激活有丝分裂相关基因以促进不定根伸长期根尖分生组织活性&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究综合时间序列转录组、单细胞核 RNA 测序（snRNA-seq）及遗传分子实验，解析了杂交杨“84K”扦插不定根突破表皮后持续伸长阶段的根尖分生组织（RAM）调控机制。时序分析显示 AP2/ERF 转录因子 PagERF105 早期即持续上调并富集于根发育与分生组织模块；过表达 PagERF105 显著促进不定根伸长、增大 RAM 长度、分生区细胞密度与 EdU 增殖信号，敲除株系则呈相反表型。过表达株系的 snRNA-seq 表明增殖期分生细胞拥有最多的转基因相关差异表达基因并富集有丝分裂与胞质分裂通路，机制上 PagERF105 直接结合并激活 Aurora 激酶基因 PagAUR1 与成膜体相关驱动蛋白基因 PagPAKRP2 的启动子。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：结合时序转录组与单细胞核测序，精准定位到木本植物不定根伸长期增殖分生细胞的直接调控模块（PagERF105–PagAUR1/PagPAKRP2），兼具植物单细胞组学与林木再生机制深度。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag960&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;2. From Bulk to Single-Cell: A Retrospective on the High-Resolution Revolution in Plant Sciences&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;从 Bulk 到单细胞：植物科学高分辨率组学革命的回顾与展望&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;这篇 Plant Physiology 专题综述系统回顾了单细胞与单细胞核测序如何推动植物研究从组织均值分析迈向细胞分辨率解析。文章梳理了领域突破植物刚性细胞壁等特有技术瓶颈的关键进展，总结了整合转录组、染色质可及性与空间组学数据在发现稀有细胞群、揭示组织功能异质性及解析细胞身份与环境应答调控网络方面的代表成果，并讨论了推动植物单细胞研究从描述性图谱走向机制解析及构建跨物种植物界细胞图谱的核心挑战与未来机遇。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：紧扣植物单细胞/单核多组学与空间组学核心主线，系统梳理了从“图谱描述”迈向“机制解析与跨物种整合”的方法学路线与关键瓶颈。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag953&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;3. The root-knot nematode effector Minc02097 targets the splicing factor SF7 to reprogram host RNA processing and promote susceptibility&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;根结线虫效应子 Minc02097 靶向植物剪接因子 SF7 重编程宿主可变剪接并促进感病&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究揭示了南方根结线虫（Meloidogyne incognita）保守效应子 Minc02097 劫持宿主 RNA 加工以建立取食巨细胞的分子机制。Minc02097 定位于质膜与细胞核，在核内特异结合随巨细胞发育轨迹持续上调的植物剪接因子 SF7。番茄中过表达 Minc02097 或 SF7 均提高感病性，而沉默 SF7 降低感病性并在 Minc02097 过表达背景下完全消除其促感病效应，证明 Minc02097 毒力依赖 SF7。转录组分析表明二者不仅在氧化还原、激素、防御与细胞壁重塑基因表达上高度重叠，还共同诱导免疫信号、激素响应、RNA 加工与囊泡运输等通路的广泛全基因组可变剪接重编程。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：通过清晰的遗传上位性与全基因组剪接组分析，确立了植物病原/寄生线虫效应子靶向宿主剪接因子 SF7 协同重编程表达与可变剪接的致病新机制。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag959&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;4. Natural variation in peptide exit tunnel and P-stalk ribosomal proteins suggests a role for protein–protein interactions in plant cold tolerance&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;核糖体肽链出口通道与 P-stalk 蛋白自然变异揭示蛋白互作在植物耐寒演化中的作用&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;为探究中温植物物种内部是否存在由细微气候差异驱动的核糖体蛋白结构适应，作者对玉米、拟南芥与水稻自然种质的核糖体蛋白（RP）序列进行跨物种比对，筛选与耐寒性相关的自然变异。结果显示，三个物种中与耐寒性相关的变异均显著富集在核糖体肽链出口通道（PET）及 P-stalk 区域；FoldX 预测表明这些变异并未明显降低蛋白自身折叠稳定性，而是集中分布在 P 蛋白 GTP 酶激活中心及 PET 通道内外表面等潜在蛋白–蛋白互作界面，提示改变核糖体与其他因子的蛋白互作可能在植物低温适应中起关键作用。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：横跨玉米、拟南芥与水稻三大体系发现核糖体 PET 与 P-stalk 互作界面自然变异的趋同耐寒富集，为植物翻译机器低温适应性演化提供新视角。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71853&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;5. A molecular glue in plants: The lectin domain of LecRK-I.9 creates persistent plasma membrane - cell wall connections&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;植物分子胶水：凝集素类受体激酶 LecRK-I.9 胞外凝集素域维系持久质膜–细胞壁锚定&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;高渗水分胁迫引发质壁分离时形成的赫氏丝（Hechtian strands）已被观察逾百年，但维系质膜与细胞壁持久锚定的分子基础仍知之甚少。作者经候选蛋白筛选发现，过表达凝集素类受体蛋白 LecRK-I.9 或 LecTM 可显著增加本氏烟中质膜–细胞壁连接密度，且 LecRK-I.9 胞外凝集素域在质壁分离期间滞留于细胞壁，缺失该结构域则使赫氏丝密度回落至野生型水平。在拟南芥高渗胁迫下，LecRK-I.9 形成几乎不移动的聚集簇（缺失凝集素域后变为可移动），其聚集密度与细胞壁预测张应力及力学加固水平正相关；过表达 LecRK-I.9 可增强低水势抗性，而删除凝集素域后该抗逆表型消失。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把植物细胞壁力学、质膜–细胞壁物理锚定（赫氏丝）与低水势抗旱生理通过 LecRK-I.9 胞外凝集素域直接打通，机制直观且具细胞生物学突破性。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1101/2025.08.14.670329&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;6. Haplotype-based relationships for genomic selection and association mapping: a case study in a commercial hybrid maize breeding program&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;商业杂交玉米育种群体中基于单倍型亲缘矩阵的基因组选择与关联定位评测&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;针对商业育种材料高度近缘且结构非平衡的特点，作者利用欧洲商业玉米育种项目的 24,272 份试验杂交种及 6 个农艺性状，系统比较了单倍型基因组亲缘关系矩阵（haplotype-based GRM）与传统 SNP-GRM 在基因组选择和全基因组关联分析（GWAS）中的表现。结果显示，单倍型 GRM 改变了各性状的方差分解与预测排序，使前 10% 入选优良自交系平均有 14.5% 发生变化；同时在 GWAS 中额外检出 79 个显著关联信号（含已知株高与花期调控区），所鉴定的有利单倍型对应矮秆株型、稳定花期与更高籽粒产量。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：基于超 2.4 万份真实商业杂交玉米育种大数据实证评估单倍型 GRM 对选择排序与位点挖掘的实质影响，直接服务于作物基因组选择与精英种质关联分析。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.18.774453&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;7. Non-viability of YY genotypes in Cannabis sativa: the X chromosome is essential for female gametophyte function&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;大麻 YY 基因型致死机制：X 染色体对雌配子体功能不可或缺&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;大麻（Cannabis sativa）拥有植物界最古老的 X/Y 性染色体系统之一。作者利用性别表达表型可塑性在雄株（XY）上诱导可育雌花并进行 XY × XY 杂交，结果子代 XX:XY 比例与常规 XX × XY 对照无统计学差异，完全未检出 YY 基因型个体，表明 XY 植株雌花无法产生可育的含 Y 染色体雌配子体。作者进一步在大麻 X 染色体非重组区（NRR）中鉴定出缺乏功能性 Y 染色体对应拷贝的拟南芥同源基因，并借助 Mercator4 与同源 GO 注释锁定了参与雌配子体发育与受精的候选基因，提出大麻古老性染色体演化已从孢子体性别决定延伸至配子体层面。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以简洁有力的遗传杂交实验结合 X 染色体非重组区比较基因组注释，揭示了植物古老性染色体从孢子体向雌配子体必需性演化的清晰证据。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.22.776177&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;8. SpliceVI: joint modeling of alternative splicing and gene expression at single-cell resolution&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;SpliceVI：单细胞分辨率下联合建模可变剪接与基因表达的多模态变分自编码器&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;全长及组合索引单细胞测序虽能捕获剪接位点读段，但单细胞覆盖度极稀疏，易使剪接检测与基因表达量混淆并导致 LeafCutter 等伪混合（pseudobulk）检验难以覆盖稀有细胞类型。作者提出多模态变分自编码器 SpliceVI，其部分剪接编码器仅使用检出位点并以群体平均使用率中心化。在两套小鼠图谱共 132,706 个细胞的两项解偶联评测中，5 个模型中仅 SpliceVI 与 LeafletFA 全部通过；在降采样至 EasySci 深度的脑细胞中，SpliceVI 在同等精确率下检出的差异剪接位点数达 LeafCutter 的 3 倍，并在逾百万核 EasySci 图谱中发现了大量 LeafCutter 无法检验且可在未见细胞核中复现的稀有细胞剪接切换。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：精准解决稀疏单细胞数据中“可变剪接与表达量混杂及稀有细胞检出力不足”的痛点，适合迁移至植物全长单细胞/单核转录组（如逆境剪接重编程）分析；但当前评估基于小鼠 Smart-seq2/EasySci 数据，迁移至常规 3&#x27; 端 10x 植物单细胞数据时受限于剪接位点覆盖度。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1101/2025.11.26.690853&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;9. AmbiDose: per-cell removal budgets for ambient RNA contamination&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;AmbiDose：基于单细胞级去除预算的液滴单细胞游离 RNA 污染精准去污工具&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;液滴式单细胞与单细胞核 RNA 测序普遍受游离（ambient）RNA 污染干扰。作者开发了与 Scanpy 原生集成的 Python 工具 AmbiDose，将空液滴环境 RNA 谱与单细胞级去除预算及两阶段计数扣减相结合：优先去除未表达的外源标记基因，在按细胞类型与基因设定的污染上限下按比例缩减其余基因，同时保护谱系特异标记基因。在 11,875 个人–鼠混合单细胞基准中，AmbiDose 去除了 96.5% 的跨物种 UMI 并保留 99.999% 的同物种 UMI（精确率 0.999）；在肾肿瘤与胎肝队列中将标记泄漏降至 0.82% 与 2.16%（目标保留率 95.8% 与 96.2%）且无计数膨胀。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：植物原生质体制备与抽核单细胞实验极易因细胞破碎产生严重叶绿体与高表达基因游离 RNA 污染，AmbiDose 的零计数膨胀与谱系标记保护机制可直接接入 Scanpy 植物流程；但仍需在植物高比例叶绿体/液泡裂解背景中进一步校验空液滴估计效果。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.09.27.754849&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;10. scFair: Geometry-Aware Gene Selection with Cell-Type Marker Coverage&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;scFair：兼顾数据几何自适应规模与细胞类型标记覆盖度的单细胞高变基因筛选&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;单细胞 RNA-seq 分析常默认固定选取前 2,000 个高变基因（HVG），但作者在 18 个带标注数据集（panel-18）上的系统评测表明，n = 2,000 仅在 1/18 个数据集上达到 ARI 最优，且全局均值–方差排序常遗漏 25%–50% 的细胞类型特异标记基因。为此作者提出 scFair，将几何感知的自适应基因数量预算与特异性门控的轮询标记基因选择（最多补充 200 个标记并排除线粒体与核糖体结构基因）整合进单一高变基因掩模。在无标签默认模式下，scFair 选出 1,126–3,500 个基因（均值 2,004），使宏平均标记召回率提高 +0.104、最弱 3 类细胞召回率提高 +0.100、宏平均 kNN 纯度提高 +0.0060，而整体聚类一致性在不同数据集间略有分化。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：直击单细胞分析第一步 HVG 固定截断导致稀有或近缘细胞类型标记基因流失的问题，对细胞类型比例悬殊的植物组织单细胞图谱注释尤具实用价值；迁移至植物体系时需同步自定义排除叶绿体与核糖体基因列表，并留意其在部分数据集上对全局聚类的权衡。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.08.08.743679&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-26</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-26</link>
@@ -2539,26 +2638,6 @@
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. Phytohormonal networks and thermomemory in plant heat stress tolerance: From mechanistic integration to precision engineering&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Plant Physiology（综述）&lt;/div&gt;&lt;p&gt;综述各类植物激素如何协同调控热胁迫适应，把激素作用归纳为氧化还原、碳能分配、生殖稳定性和生长-防御权衡等模块，并梳理热引发与热记忆的分子基础及育种/工程策略。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：和第 1 篇热激单细胞研究正好互补，可作为热胁迫方向的背景框架。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag788&quot;&gt;https://doi.org/10.1093/plphys/kiag788&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. The revised diploid genome sequence of an individual human: A workflow for near telomere-to-telomere assemblies using only Oxford Nanopore Technologies Simplex-reads&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;PNAS&lt;/div&gt;&lt;p&gt;仅用 ONT Simplex 读段和 hifiasm 重新组装 HuRef，三个流动槽（约 103×）即得到 26 条 contig、23 条染色体无缺口，最终 T2T 组装碱基精度超过 Q60；单个流动槽（约 35×）的组装连续性已超过 GRCh38。同等覆盖下 HiFi 组装不如纠错 ONT 连续。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：虽然是人类基因组，但「只用 ONT 做近 T2T」的流程对植物基因组组装也有直接借鉴意义。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2616836123&quot;&gt;https://doi.org/10.1073/pnas.2616836123&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. Si-scRNA-seq: Enabling ambient-stable single-cell transcriptomics through spatially confined biosilicification&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;PNAS&lt;/div&gt;&lt;p&gt;用纳米级二氧化硅包裹细胞内 RNA（空间受限生物硅化），实现单细胞转录组常温保存：7 天后与新鲜样本 R² = 0.95，25 °C 下 RNA 半衰期延长到 54.8 天，兼容主流平台，每样本约 0.1 元。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞样本保存的新技术，野外或田间采样做单细胞时可能很有用。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2617730123&quot;&gt;https://doi.org/10.1073/pnas.2617730123&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;/body&gt;&lt;/html&gt;</description>
-</item>
-<item>
-<title>每日文献推荐 · 2026-10-25</title>
-<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-10-25</link>
-<guid isPermaLink="false">urn:literature-digest:2026-10-25</guid>
-<pubDate>Sun, 25 Oct 2026 08:31:00 +0800</pubDate>
-<description>&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;每日文献推荐 2026-10-25&lt;/title&gt;
-&lt;style&gt;body{font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:680px;margin:0 auto;padding:16px;line-height:1.6;color:#222;background:#fafafa}h1{font-size:1.25em}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}.t{font-weight:600}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;h1&gt;每日文献推荐 · 2026-10-25&lt;/h1&gt;&lt;p&gt;今天挑了 10 篇。&lt;/p&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. Uncovering the genetic basis of agronomic traits in over 1,000 grapevine genotypes derived from a disease resistance breeding program&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（genetics）&lt;/div&gt;&lt;p&gt;分析法国 INRAE-ResDur 抗病育种项目 95 个杂交组合共 1081 个葡萄基因型、5 个地点 2006–2024 年的 13 个物候、产量和果实成分性状，整合家系内 QTL、多群体 QTL 和考虑群体结构的 GWAS。79 个家系 QTL 区间中只有 7 个在三种框架下一致，最强信号是 16 号染色体上与转色期和采收期相关的区域；局部 GEBV 的留一群体预测相关约 0.47。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物育种群体里的多框架遗传定位 + 基因组预测，正好对上你的作物基因组与驯化/育种兴趣，也说明了家系特异性对定位可迁移性的影响。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1101/2025.10.05.680539&quot;&gt;https://doi.org/10.1101/2025.10.05.680539&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. Genotype-associated transcriptional differences among grapevine lines carrying single and pyramided Rpv resistance loci&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（plant biology）&lt;/div&gt;&lt;p&gt;对携带单个（Rpv12）、两个或三个霜霉病抗性位点的葡萄及感病对照做了 36 个时间序列转录组，结合共表达网络和 AlphaFold2-Multimer 筛选候选免疫受体复合体。发现以 SOBIR1 为中心的受体网络，相关伙伴基因只在 Rpv12 单位点材料中于接种时协同上调；抗性位点叠加更像是重塑调控结构而非简单叠加免疫激活。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物胁迫/抗病 + 时序转录组 + 结构预测的组合，方法上可借鉴，且和你最近关注的葡萄抗病基因组工作衔接。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1101/2025.11.27.690962&quot;&gt;https://doi.org/10.1101/2025.11.27.690962&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. Comparative Single-Cell Profiling of CRISPR Knockout and Interference Defines Modality-Specific Strengths in Functional Genomics&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（genomics）&lt;/div&gt;&lt;p&gt;建立单细胞 CRISPR 敲除（CRISPRko）流程，并用 87 条 sgRNA 靶向 29 个未折叠蛋白反应基因，与 CRISPRi 系统对比。两者转录表型高度一致、通路水平反应相近，但在靶上和脱靶效应上各有不同；CRISPRi 便于直接评估靶基因抑制，CRISPRko 更适合完全功能缺失研究。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞扰动筛选的模态基准，对你做扰动建模时理解训练数据来源（ko 与 i 的差异）很直接有用。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.08.26.747303&quot;&gt;https://doi.org/10.64898/2026.08.26.747303&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. High false sign rates in transcriptome-wide association studies&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Genetics&lt;/div&gt;&lt;p&gt;利用血浆蛋白（表达升高通常应使蛋白升高）和功能缺失负荷检验作为“预期方向”，估计 TWAS 推断基因效应方向的错误率：血浆蛋白约 23%，复杂性状约 33%。作者认为主要原因是非相关组织的 eQTL 通过紧密连锁的不同调控变异标记 GWAS 单倍型，基因找对了但方向不可靠。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：转录组-性状关联是你基因组/转录组方向常用的方法，这篇直接提醒 TWAS 方向性结论要谨慎解读。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41588-026-02796-4&quot;&gt;https://doi.org/10.1038/s41588-026-02796-4&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. Co-regulation confounds direction of genetic effects in transcriptome-wide association studies&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Genetics（评述）&lt;/div&gt;&lt;p&gt;配套评述：连锁不平衡导致不同细胞类型间基因表达的共调控，使因果变异与附近标记变异难以区分；相关研究量化了这一混杂对 TWAS 中基因—疾病关联方向的影响。（摘要从出版社页面补全，内容较短。）&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：和上一篇一起读，几分钟就能抓住 TWAS 方向混杂问题的核心。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41588-026-02793-7&quot;&gt;https://doi.org/10.1038/s41588-026-02793-7&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. Haplotype-based fine-mapping of variant associations for complex traits&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（bioinformatics）&lt;/div&gt;&lt;p&gt;提出精细定位方法 happler，在单个变异之外同时建模顺式单倍型效应，可捕捉变异组合效应以及未分型的因果变异（如复杂结构变异）。在 Geuvadis 359 人中找到 32 个与基因表达相关的单倍型，其中 5 个在 GTEx 中得到更强支持，并用 All of Us 数据展示了标记稀有因果变异的能力。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：生物信息学新方法，单倍型/结构变异视角对作物群体中 SV 丰富的情形同样有启发。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.19.760226&quot;&gt;https://doi.org/10.64898/2026.10.19.760226&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Noncoding transcription controls the developmental dynamics of long-range gene regulation&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Science&lt;/div&gt;&lt;p&gt;在果蝇胚胎中用活体成像发现，不同调控元件依次转录出的非编码 RNA 支撑基因激活；中等强度的增强子活性反而带来最佳激活。破坏增强子相关 ncRNA 会导致基因过早激活，且增强子转录能调节复杂调控区域内的长程相互作用。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：弱相关于植物，但涉及增强子转录与基因表达时序控制的普适机制，对理解转录调控有价值。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1126/science.aek5696&quot;&gt;https://doi.org/10.1126/science.aek5696&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. scTHREAD: a cell-resolved long-read transcriptome database with linked isoform, poly(A), junction, and allelic evidence&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nucleic Acids Research&lt;/div&gt;&lt;p&gt;整合 34 个人和小鼠单细胞长读长数据集（453 个 run、约 92 万细胞，Nanopore 与 PacBio），统一流程记录异构体、poly(A) 位点、剪接位点和等位表达证据，并保留到研究、细胞类型和单细胞层面的来源信息，提供网页、批量下载和 API。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞长读长转录组的数据整合与统一流程设计，可作为你做单细胞异构体分析的参考资源和流程范式。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/nar/gkag1038&quot;&gt;https://doi.org/10.1093/nar/gkag1038&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. scSpatial: an atlas for single-cell spatial omics&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nucleic Acids Research&lt;/div&gt;&lt;p&gt;汇集 630 个项目、16 种空间技术、1800 多张组织切片、超过 2000 万个空间定位细胞，统一注释为 173 种 Cell Ontology 类型，并提供空间表达图谱、细胞类型分布、空间可变基因等分析与可视化，无需登录即可使用。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞空间组学资源，标准化注释和分析模块的设计思路值得借鉴。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/nar/gkag993&quot;&gt;https://doi.org/10.1093/nar/gkag993&lt;/a&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. scTraitReg: a single-cell multi-omic database of trait-relevant transcription factor eRegulons&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nucleic Acids Research&lt;/div&gt;&lt;p&gt;整合 655 套 GWAS 汇总统计与 111 个同细胞 RNA+染色质可及性单细胞多组学数据集（34 种组织、252 种细胞类型、约 208 万细胞），给出与性状相关的转录因子 eRegulon（TF、靶基因与顺式调控区），共 67,666 条通过三重标准的候选记录。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把 GWAS 信号落到单细胞调控网络的整合框架，对你做性状—调控—细胞类型关联分析有方法参考。&lt;/p&gt;&lt;a href=&quot;https://doi.org/10.1093/nar/gkag1017&quot;&gt;https://doi.org/10.1093/nar/gkag1017&lt;/a&gt;&lt;/div&gt;
 &lt;/body&gt;&lt;/html&gt;</description>
 </item>
 </channel>
