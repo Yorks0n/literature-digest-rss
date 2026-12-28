@@ -5,7 +5,90 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 27 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-28</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-28</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;文献精选 2026-12-28（8 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-28（8 篇）&lt;/h1&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;1. Current Matters in Guard Cell Membrane Transport and Stomatal Engineering&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;保卫细胞膜转运与气孔工程化改造近五年进展评述&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;气孔保卫细胞通过质膜与液泡膜离子转运调节细胞膨压和气孔开度，是研究植物膜转运调控的核心模型。本文聚焦近五年来备受关注的三大方向展开批判性评述：保卫细胞感知与响应 CO&lt;sub&gt;2&lt;/sub&gt; 的分子机制、驱动保卫细胞信号转导的 Ca&lt;sup&gt;2+&lt;/sup&gt; 通道本质，以及通过生物工程改造保卫细胞离子通道以增强气孔功能的最新进展，并展望了面向全球气候变化提升作物抗逆性的研究方向。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：紧扣植物水分利用、CO&lt;sub&gt;2&lt;/sub&gt; 感知与 Ca&lt;sup&gt;2+&lt;/sup&gt; 通道调控核心主题，系统评述了从离子通道机理走向气孔生物工程改造的关键进展与争议点。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag930&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;2. Evolution of plant immune signalling: from pathogen perception to defence hormones&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;植物免疫信号的演化：从病原感知到防御激素&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;植物–微生物互作自植物陆生化的最早阶段起便深刻塑造了陆地植物演化，而现有分子机制认识大多局限于被子植物。本文综述了演化分子植物–微生物互作（EvoMPMI）领域向非种子植物谱系及其天然伴生微生物拓展的最新发现，强调整合系统发育基因组学与功能实验研究的重要性，梳理了数亿年植物–病原协同演化中病原感知受体与防御激素信号通路的起源、扩张与分化。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把植物免疫信号研究从被子植物模式体系拓展至跨陆地植物谱系的系统发育基因组学视角，呼应植物发育与系统演化核心兴趣。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71864&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;3. DeepRoot: Deep learning reveals 3D root architecture and environmental signatures in soil using low-field MRI&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;DeepRoot：低场核磁共振联合深度学习原位解析土壤中植物三维根系构型与环境特征&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;针对土壤中植物三维根系构型难以无损量化的难题，作者提出深度学习框架 DeepRoot，将低场磁共振成像（low-field MRI）与基于随机退化训练的超分辨率模型及拓扑保持分割相结合。相较强分割基线，DeepRoot 显著提升了体素重叠度、分支检测与骨架覆盖度，超分辨率处理增加了检出分支数与平均长度且未引起平均分枝角的显著偏移，并与收获实测值正相关。在不同土壤质地与水分条件下，DeepRoot 清晰区分出环境构型特征：水分亏缺下的土壤质地与空间填充度及构型密度相关，而水分制度则与随发育龄变化的根系深度分布差异相关。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以可部署的低场 MRI 配合拓扑保持深度学习分割突破土壤原位三维根系无损表型测量瓶颈，为作物根系抗旱构型遗传解析提供新工具。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.17.774796&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;4. Four decades of virulence phenotypes and genomes reveal the evolutionary processes that shape resistance-breaking variants of the lettuce downy mildew pathogen Bremia lactucae&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;四十年毒力表型与基因组数据揭示生菜霜霉病菌突破抗性基因的多尺度演化机制&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;作者整合了覆盖 40 年、逾 10,000 份生菜霜霉病专性活体营养卵菌（Bremia lactucae）分离株的毒力表型数据与约 200 份主要来自欧洲和美国西部的全基因组测序数据，解析病原群体反复突破宿主抗性基因的演化过程。结果显示，欧洲群体具有更丰富的毒力表型与基因组多样性，美国群体则呈现瓶颈效应与更强的多位点关联；洲内以无性克隆传播为主并伴随多次洲际迁移。宿主抗性基因部署驱动相应毒力频率上升，并偶然促成携带有利毒力谱的罕见 B 交配型扩张，进而增加有性重组机会；同时在无性繁殖期间，大规模杂合性缺失以及由同域不同同核体融合形成异核体（heterokaryon）共同提供了快速适应的多尺度遗传变异库。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以罕见的 40 年大尺度表型与基因组数据集，系统拆解了作物抗病育种选择压力下病原群体瓶颈、交配型转换、杂合性缺失与异核体重组协同演化的完整图景。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.25.776141&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;5. Anionic lipids stabilize etioplast prolamellar bodies and facilitate thylakoid biogenesis during etioplast-to-chloroplast differentiation&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;阴离子脂质 PG 与 SQDG 稳定黄化体前片层体并促进黄化体向叶绿体分化中的类囊体发生&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;暗生长被子植物幼苗黄化体中的晶格状前片层体（PLB）在见光后迅速转化为类囊体，但主要阴离子脂质磷脂酰甘油（PG）与硫代异鼠李糖二酰基甘油（SQDG）在其中的作用尚不清楚。作者分析了拟南芥 PG 合成减弱突变体 pgp1-1、SQDG 完全缺失突变体 sqd1 及其双突变体 pgp1-1 sqd1：pgp1-1 在红外光固定下保持正常 PLB 晶格、但在白光下更易发生光诱导解聚，伴随暗积累原叶绿素酸酯快速转化为叶绿素与片层形成，而随后见光下的叶绿素从头合成则明显受阻；sqd1 单突变体无明显缺陷，但 pgp1-1 sqd1 双突变体在内膜形成、叶绿素积累、光合激活及光合基因表达方面均出现显著加剧的缺陷，表明 PG 在分化膜重塑中起核心作用，而 SQDG 在 PG 受限时发挥协同缓冲作用。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：厘清了质体膜阴离子脂质（PG 与 SQDG）在暗–光转换瞬间稳定前片层体晶格与驱动类囊体发生的分工机制，深化了叶绿体发育生物学认识。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.31.763292&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;6. Distinct roles of qE and PGR5 in protecting the photosynthetic machinery under submergence in Arabidopsis thaliana&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;qE 与 PGR5 在拟南芥淹水胁迫下分工保护 PSII 与 PSI 光合机构&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;淹水限制陆生植物气体交换并导致 CO&lt;sub&gt;2&lt;/sub&gt; 供应不足，增加光合电子传递链激发压。作者利用拟南芥突变体剖析了能量依赖型淬灭（qE）与质子梯度调节蛋白 PGR5 在淹水光保护中的功能：淹水降低 PSII 光化学效率并增强 qE，而补充碳酸氢盐可抑制该响应，证实 CO&lt;sub&gt;2&lt;/sub&gt; 受限是触发能量耗散升级的诱因。npq1-2 与 npq4-1 突变体表明 qE 主要通过耗散过剩激发能保护 PSII 免受光抑制；相比之下，pgr5 突变体不仅 NPQ 降低，在淹水光照下更出现严重 PSI 电子传递受损、活性氧（ROS）大量积累及明显光漂白，说明 PGR5 除支持 qE 诱导外，还承担维持 PSI 电子传递的更广域光保护作用。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：清晰区分了淹水缺碳逆境下非光化学淬灭（qE）保护 PSII 与 PGR5 守护 PSI 的两条光保护防线，直接服务于作物耐涝光生理机制研究。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.20.775686&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;7. The Portable Microhaplotype Object and Tools&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;PMO：面向靶向扩增子定相微单倍型测序数据的标准化无损格式与工具集&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Bioinformatics&lt;/div&gt;
+&lt;p&gt;随着靶向扩增子与分子倒位探针（MIP）测序快速发展，定相微单倍型（microhaplotype）数据因缺乏统一存储标准而制约跨实验室共享与工具互操作。作者提出基于 JSON 的标准化格式 Portable Microhaplotype Object（PMO），以精简必填字段结合本体化可选元数据，高效无损地记录具明确起止坐标的定相微单倍型数据，并配套开源工具包 pmotools-python（支持构建、操作、校验与常见格式导出）及表格转 PMO 网页应用，已在疟原虫、按蚊及细菌数据集上验证通用性。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：作物分子育种与高通量群体基因分型中基于靶向扩增子的微单倍型（microhaplotype）面板日益普及，PMO 规范与转换工具可直接借鉴用于标准化育种芯片/扩增子数据交换；但目前示例集中于病原与媒介生物，应用于多倍体作物时需重点核查倍性等位基因计数与元数据本体扩展支持。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/bioinformatics/btag958&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;8. Introducing the Bottleneck-Neutrality Test: Advanced Selection Inference for Biological Diversity Data&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;Bottleneck-Neutrality Test：显式整合群体瓶颈效应的深度测序选择信号推断方法&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;群体瓶颈会剧烈放大遗传漂变，使基于深度测序等位基因频率变化的自然选择推断极易产生假阳性。作者提出 Bottleneck-Neutrality Test，将群体瓶颈规模估计直接嵌入中性检验框架，显式联合建模奠基者抽样、随机增长与有限测序深度，以显式中性模型预测的变异度为参照评估频率偏移并给出理论性质分析。在肺炎链球菌全基因组 CRISPRi 体内筛选 sgRNA 频率数据上的验证表明，该方法既复现了已知适应度结果，又显著收窄了受选择候选基因集合并发现新候选基因。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：在作物驯化/育种强瓶颈群体及植物混合池 CRISPR/诱变筛选测序中，“漂变 vs 真实选择”分离是核心统计难题，该框架显式耦合瓶颈规模与测序深度的思路极具迁移价值；但实际迁移至植物群体演化数据时需注意重组连锁不平衡及世代重叠对独立位点/单倍型频率模型的偏离。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.07.07.737025&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-27</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-27</link>
@@ -2619,26 +2702,6 @@
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. Two sides of the same coin: the intertwined relationship between photosynthesis and light stresses&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Frontiers in Plant Science（综述）&lt;/div&gt;&lt;p&gt;综述遮荫与强光两类光胁迫对光合作用的影响：遮荫触发避荫反应、降低光合效率；强光导致叶绿素过激发和 ROS 积累，植物通过叶片与叶绿体运动、NPQ、ROS 清除和 ATP/NADPH 稳态等进行光保护，并讨论农业中的光胁迫管理。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：光胁迫与光合的背景综述，弱相关但内容系统，适合作为胁迫方向的补充阅读。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1958982&quot;&gt;https://doi.org/10.3389/fpls.2026.1958982&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;/body&gt;&lt;/html&gt;
 </description>
-</item>
-<item>
-<title>每日文献推荐 · 2026-10-26</title>
-<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-10-26</link>
-<guid isPermaLink="false">urn:literature-digest:2026-10-26</guid>
-<pubDate>Mon, 26 Oct 2026 08:31:00 +0800</pubDate>
-<description>&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;每日文献推荐 2026-10-26&lt;/title&gt;
-&lt;style&gt;body{font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:680px;margin:0 auto;padding:16px;line-height:1.6;color:#222;background:#fafafa}h1{font-size:1.25em}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}.t{font-weight:600}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;h1&gt;每日文献推荐 · 2026-10-26&lt;/h1&gt;&lt;p&gt;今天挑了 10 篇。&lt;/p&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. Regulatory architecture tunes gene expression noise in the plant heat shock response&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（plant biology）&lt;/div&gt;&lt;p&gt;用 HSP70 启动子报告株和单核 RNA-seq 看拟南芥根的热激响应：细胞间响应差异很大但在整个热激调控子内是协同的，强响应细胞走共同的耐热程序，弱响应细胞则呈现细胞类型特异的防御/茉莉酸状态。随机建模加 hsfa2 突变体实验表明，HSFA2 的放大作用会拓宽细胞间表达分布。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物胁迫 + 单细胞 + 基因表达噪声建模三者兼具，是今天和你兴趣最贴合的一篇。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.22.760979&quot;&gt;https://doi.org/10.64898/2026.10.22.760979&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. DELLA proteins modulate responsive and buffered transcriptional programs in Arabidopsis and rice roots under water limitation&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（plant biology）&lt;/div&gt;&lt;p&gt;在拟南芥和水稻根中用 PEG 模拟缺水，发现 DELLA 缺失会降低根生长对缺水的敏感性；转录组把 DELLA 依赖的调控分成「需要 DELLA 才响应」和「无 DELLA 时才显现（缓冲）」两类。DELLA 的必要性跨物种保守，但下游程序大多物种特异。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物干旱胁迫的跨物种（模式植物 vs 水稻）转录组比较，适合你关注的胁迫与比较转录组方向。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.22.760938&quot;&gt;https://doi.org/10.64898/2026.10.22.760938&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. Maternal repression of imprinted genes in endosperm by gene body demethylation&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（genetics）&lt;/div&gt;&lt;p&gt;报道玉米胚乳中去除 CG 型基因体甲基化同样驱动印记，造成母本被抑制的 PEG，这是玉米最常见的印记形式；母本拷贝在胚乳获得 H3K27me3，过程由 DNG 糖基化酶介导。这一机制能解释玉米和水稻大多数 PEG，在拟南芥中影响较弱。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：谷物表观基因组与印记的新机制，跨玉米、水稻、拟南芥比较，偏基因组学又贴近作物。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.09.29.755427&quot;&gt;https://doi.org/10.64898/2026.09.29.755427&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. Information contracts determine what inverse perturbation benchmarks measure&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（bioinformatics）&lt;/div&gt;&lt;p&gt;提出 InverseBench，把「逆扰动」基准中候选信息和终点构建方式显式化：同样输入下，ridge 对转录主成分代理指标 Spearman 达 0.959，但对独立测得的 K562 生长适应度只有 0.445。作者指出终点依赖的精度差距本身不代表生物学决策更差。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：直击扰动建模基准的评估口径问题，对你做单细胞扰动预测/评估很有参考价值。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.19.760271&quot;&gt;https://doi.org/10.64898/2026.10.19.760271&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. Root gene regulatory network analysis reveals roles for defense hormones and secondary metabolites in establishment of disease-suppressive soil&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（plant biology）&lt;/div&gt;&lt;p&gt;拟南芥叶片感染霜霉菌后，对根做 7 天时间序列 RNA-seq 并构建基因调控网络：一天内根就发生重编程，SA 通路上调、JA 与次生代谢下调，主要发生在根尖。突变体验证 SA、JA、吲哚硫苷、camalexin 和类黄酮都参与抑病土壤遗留效应的建立。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：时间序列转录组 + GRN 推断 + 遗传验证的完整链条，方法上可借鉴。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.22.760950&quot;&gt;https://doi.org/10.64898/2026.10.22.760950&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. Ten rules for identifying horizontal gene transfers in deep plant phylogenies&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;&lt;p&gt;针对植物深层系统发育中的水平基因转移鉴定，提出 10 条实用规则，涵盖排除污染、确认基因组整合、取样偏差、比对与替代模型、定根与支持度等。以 GH9、GH32、GH18 糖苷水解酶家族为例，说明分析选择可让表观 HGT 信号完全消失。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：谱系与进化方向的方法论清单，做系统发育分析（以及 rhaeTree 相关场景）时很实用。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71680&quot;&gt;https://doi.org/10.1111/nph.71680&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Genome-wide association analysis identifies candidate miRNA-targeted genes associated with spatial grain size and weight variation in barley&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Annals of Botany&lt;/div&gt;&lt;p&gt;比较二棱/六棱大麦穗上不同位置籽粒的大小和重量，发现明显的基部到顶部梯度；基于基因的关联分析找到 miRNA 调控的 HvSPL 和 HvAP2/ERF 转录因子与粒形性状相关。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物性状 GWAS，连接穗位置效应与 miRNA 调控，契合作物遗传与驯化育种兴趣。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/aob/mcag327&quot;&gt;https://doi.org/10.1093/aob/mcag327&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. Phytohormonal networks and thermomemory in plant heat stress tolerance: From mechanistic integration to precision engineering&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Plant Physiology（综述）&lt;/div&gt;&lt;p&gt;综述各类植物激素如何协同调控热胁迫适应，把激素作用归纳为氧化还原、碳能分配、生殖稳定性和生长-防御权衡等模块，并梳理热引发与热记忆的分子基础及育种/工程策略。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：和第 1 篇热激单细胞研究正好互补，可作为热胁迫方向的背景框架。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag788&quot;&gt;https://doi.org/10.1093/plphys/kiag788&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. The revised diploid genome sequence of an individual human: A workflow for near telomere-to-telomere assemblies using only Oxford Nanopore Technologies Simplex-reads&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;PNAS&lt;/div&gt;&lt;p&gt;仅用 ONT Simplex 读段和 hifiasm 重新组装 HuRef，三个流动槽（约 103×）即得到 26 条 contig、23 条染色体无缺口，最终 T2T 组装碱基精度超过 Q60；单个流动槽（约 35×）的组装连续性已超过 GRCh38。同等覆盖下 HiFi 组装不如纠错 ONT 连续。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：虽然是人类基因组，但「只用 ONT 做近 T2T」的流程对植物基因组组装也有直接借鉴意义。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2616836123&quot;&gt;https://doi.org/10.1073/pnas.2616836123&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. Si-scRNA-seq: Enabling ambient-stable single-cell transcriptomics through spatially confined biosilicification&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;PNAS&lt;/div&gt;&lt;p&gt;用纳米级二氧化硅包裹细胞内 RNA（空间受限生物硅化），实现单细胞转录组常温保存：7 天后与新鲜样本 R² = 0.95，25 °C 下 RNA 半衰期延长到 54.8 天，兼容主流平台，每样本约 0.1 元。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞样本保存的新技术，野外或田间采样做单细胞时可能很有用。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2617730123&quot;&gt;https://doi.org/10.1073/pnas.2617730123&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;/body&gt;&lt;/html&gt;</description>
 </item>
 </channel>
 </rss>
