@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 28 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-29</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-29</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;文献精选 2026-12-29（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-29（10 篇）&lt;/h1&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;1. A structural window into the guard cell CO2 sensor of plants&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;2.2 Å 晶体结构揭示植物气孔保卫细胞 CO2 感受器 HT1–MPK4 的碳酸氢根门控机制&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Proceedings of the National Academy of Sciences&lt;/div&gt;
+&lt;p&gt;植物气孔通过蛋白激酶模块 HT1–MPK4/12 感知 CO&lt;sub&gt;2&lt;/sub&gt;/HCO&lt;sub&gt;3&lt;/sub&gt;&lt;sup&gt;−&lt;/sup&gt;，但其直接感知与抑制激酶活性的原子机制长期未知。作者解析了 2.2 Å 分辨率的 HT1–MPK4 复合物 X 射线晶体结构，鉴定出 5 个结合态碳酸氢根离子：其中 4 个（BCT2–5）在 HT1 核苷酸结合口袋内形成水合网络并与 ATP 结合位点重叠，伴随 αC 螺旋与 DFG 基序的非经典构象而阻碍 ATP 结合与激酶活性；第 5 个（BCT1）直接桥联 HT1–MPK4 界面，并通过 HT1-Y166 与 MPK4-Y203 构成的芳香族锁扣与内部 BCT2–5 网络偶联。生物膜干涉实验证实升高 NaHCO&lt;sub&gt;3&lt;/sub&gt; 主要通过减缓复合物解离来稳定 HT1–MPK4，且该结构同时解释了显性激活突变体 HT1-R102K/A109V 及隐性 MPK4/12 突变体的表型基础，揭示 MPK4 作为非催化结构支架稳定被抑制态 HT1 的可逆感知机制。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以 2.2 Å 原子分辨率直接拍到五个碳酸氢根离子如何门控 HT1–MPK4 气孔 CO&lt;sub&gt;2&lt;/sub&gt; 感受器复合物，解决了植物逆境与水分利用领域的长期核心结构难题。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2633582124&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;2. PA–PHOT–HSFA2 module couples blue-light and lipid signaling to mediate heat stress memory in plants&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;PA–PHOT–HSFA2 模块偶联蓝光受体与磷脂酸脂质信号介导植物热胁迫记忆&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Proceedings of the National Academy of Sciences&lt;/div&gt;
+&lt;p&gt;热胁迫记忆（HSM）使植物能够耐受反复出现的极端高温，除已知转录与表观调控外，其他环境与细胞内信号如何接入该过程仍不明朗。研究发现植物通过整合蓝光与膜脂信号强化热胁迫记忆：在蓝光照射下，植物即使恢复常温后仍能维持受热增强的蓝光受体 PHOT1 活性；膜脂磷脂酸（PA）充当维持 PHOT1 持续激活的分子“维稳器”。进一步机制表明，PHOT1/2 直接磷酸化核心热激转录因子 HSFA2，促进其在恢复期的核积累并驱动热胁迫记忆相关基因的持续转录记忆，确立了汇聚脂质与蓝光信号的 PA–PHOT–HSFA2 调控模块。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：发现蓝光受体 PHOT1/2 与膜脂磷脂酸协同磷酸化 HSFA2 维系热胁迫记忆，为光–脂–逆境记忆交叉调控提供了清晰分子路径。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2616679124&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;3. BIL7 acts as a coactivator of the BIL1/BZR1 transcription factor to promote plant growth in brassinosteroid signaling&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;BIL7 作为油菜素内酯主控因子 BIL1/BZR1 的特异共激活子促进植物生长&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Proceedings of the National Academy of Sciences&lt;/div&gt;
+&lt;p&gt;油菜素内酯（BR）信号核心转录因子 BIL1/BZR1 同时介导靶基因的激活与抑制，但其决定双向转录效应的分子机制长期悬而未决。作者阐明了此前功能未知的互作因子 BIL7 的作用机制：BIL7 可从质膜转位入核充当 BIL1/BZR1 共激活子，缺失 BIL7 家族基因的高阶突变体表现为短下胚轴与成熟期严重矮化，且仅能被 bil1/bzr1-1D 部分挽救。转录组与全基因组 ChIP 分析表明，不同于既往报道的共因子，BIL7 虽不含已知功能域，但通过其两个 40 氨基酸结构域显著增强转录活性，并特异协同 BIL1/BZR1 结合在被激活靶基因（而非被抑制靶基因）的启动子上，促进植物生长。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：补齐了经典油菜素内酯主控因子 BZR1“为何在同一细胞内既能激活又能抑制不同靶基因”的共激活子机制拼图，对作物株型与生物量改良具参考意义。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2632447124&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;4. LOX4 links EXECUTER1 to JA biosynthesis to promote singlet oxygen-mediated Alternaria alternata pathogenicity in Arabidopsis&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;脂氧合酶 LOX4 连接 EXECUTER1 与茉莉酸合成以介导单线态氧叶绿体逆向信号&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;
+&lt;p&gt;在链格孢（Alternaria alternata）侵染期间，茉莉酸（JA）是 EXECUTER1（EX1）依赖的单线态氧（&lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt;）叶绿体逆向信号的关键下游效应物，但 EX1 如何驱动 JA 合成一直未明。研究揭示，在拟南芥中定位于类囊体基粒边缘的 EX1 通过其 DUF3506 结构域与位于叶绿体内膜的脂氧合酶 LOX4 直接互作，增强 LOX4 及总 13-LOX 催化活性，加速 α-亚麻酸（α-LeA）向 13-HPOT 的转化与后续 JA 生物合成；升高的 JA 进而经由不依赖 COI1 但依赖 JAZ1 的信号通路重编程细胞核 &lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt; 响应基因与细胞死亡相关基因，促进叶片病斑扩展。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以 EX1–LOX4–JAZ1 轴直接打通叶绿体类囊体 &lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt; 感知、内膜 JA 合成酶催化激活与核基因重编程之间的物理缺失环节。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71860&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;5. Parental genome assemblies and a genome language model prioritize causal genes across structural variants in Oregon Wolfe Barley&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;双亲染色体级基因组组装联合基因组语言模型 Evo2 在大麦结构变异区间精准排序因果基因&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;作者完成了大麦经典双单倍体遗传群体 Oregon Wolfe Barley 两个合成亲本（DOM 与 REC）的染色体级组装与转录本支持注释，鉴定出 2,950 万个 SNP、98,881 个转座子（TE）插入缺失、43 个倒位及 1,819 个仅存在于单亲共线性位点的高置信基因（98% 的 TE 缺失/插入位于分化单倍型区且多数亲本特异 LTR 逆转座子插入早于驯化）。结合 175 个双单倍体系遗传图谱，作者开发了整合连锁定位、亲本序列差异及基因组语言模型 Evo2 祖先/衍生等位基因预测（AUC = 0.88–0.89）的框架 LEAD，将 12 个已知经典位点因果基因的中位排名从第 30 位提升至第 6 位，并将 64 个性状区间的预期因果基因找回率从 24% 提高至 50%。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把大麦双亲高质量结构变异泛基因组、经典 DH 遗传图谱与基因组语言模型 Evo2 直接融合用于因果基因优先排序，是“作物泛基因组 + 基因组大模型”落地的极佳范例。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.28.777099&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;6. Retained introns are the main source of transposable element sequences in bread wheat mRNA&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;滞留内含子是普通小麦 mRNA 中转座子序列的主要来源&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;普通小麦基因组约 85% 由转座子（TE）构成，但基因 DNA 上的 TE 含量是否直接决定其 mRNA 中的 TE 序列此前未有全基因组对照检验。作者分析 311 份公共 RNA-seq 文库（6,220 万条读段）及 18 份自测深度文库（10.753 亿对读段）发现，小麦 mRNA 中的 TE 序列并不随 DNA 含量同步变化：比对到基因的 TE 源读段在公共和自测数据中分别有 73% 和 88% 位于滞留内含子内，其在内含子中的富集倍数为普通读段的 21 倍与 53 倍。同时，染色质组装与重塑相关基因的转录本显著排斥 TE 序列（对照比值比 OR = 0.51，p = 1.6e-08；在全部 14 个品种中一致，唯一比对读段 OR 降至 0.25），而其 DNA 水平及外显子 TE 比例（9.63% 对 9.24%）并无显著差异，说明决定 TE 是否进入小麦 mRNA 的关键在于含 TE 内含子的剪接效率。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：以严谨对照与逾十亿级读段纠正了“基因 DNA 转座子密度直接决定转录本 TE 占比”的直觉误区，揭示内含子滞留与染色质基因剪接纯化在巨型多倍体小麦转录组中的核心作用。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.22.776178&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;7. Nitrate-derived arginine turnover sustains early seedling establishment&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;硝酸盐衍生的精氨酸代谢周转支撑植物幼苗早期定植&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Proceedings of the National Academy of Sciences&lt;/div&gt;
+&lt;p&gt;幼苗定植需实现从依赖种子内源储藏向吸收外界养分的代谢切换，而植物如何完成从内源氮储藏到外源氮吸收的转换尚不明晰。作者综合时间序列代谢组、转录组与 &lt;sup&gt;15&lt;/sup&gt;N 同位素示踪，刻画了拟南芥幼苗早期对外源硝酸盐的响应，发现子叶中三羧酸循环中间体上升并激活氮同化通路，呈现出显著的器官特异代谢重塑。同位素示踪进一步表明外源硝酸盐氮被迅速整合进入精氨酸库，精氨酸构成受外源硝酸盐调控的核心动态代谢枢纽；破坏精氨酸代谢周转会显著削弱硝酸盐依赖的幼苗生长。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：用时间分辨代谢组与 &lt;sup&gt;15&lt;/sup&gt;N 示踪精准锁定精氨酸周转作为幼苗由“内源储藏”转向“外源硝酸盐利用”的关键代谢枢纽，填补了早期氮营养转轨机制空白。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2634192124&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;8. bedder: flexible genome interval intersection with user-defined scripting and index-aware streaming&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;bedder：支持索引流式处理与自定义 Python 脚本的高灵活基因组区间交集工具&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Bioinformatics&lt;/div&gt;
+&lt;p&gt;BEDTools 核心作者与维护团队（Quinlan Lab）使用 Rust 开发并开源了命令行工具与库 bedder（MIT 协议），用于补足传统 BEDTools 在自定义输出格式与定制区间运算逻辑方面的局限。bedder 利用索引实现高速流式查询，并允许用户在区间交集结果上直接嵌入简短 Python 函数，灵活定制交集判定规则、输出列及 VCF 字段报告，在易用性与扩展性之间取得平衡。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：出自 BEDTools 团队的 Rust 下一代基因组区间基础设施，可直接无缝融入植物基因组注释比对、ChIP/ATAC-seq 峰注释与作物群体 VCF 结构变异交叉分析流程；迁移使用几乎无物种限制，仅需留意自定义 Python 回调在超大规模区间流式处理时的开销平衡。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/bioinformatics/btag968&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;9. Annotrieve: unified access to eukaryotic genome annotations facilitates biodiversity genomics&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;Annotrieve：跨库统一检索、质控与获取真核生物基因组注释的开源平台&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;面对跨数据库真核基因组 GFF3 注释文件格式不统一、命名混乱且难以横向比较的痛点，作者开发了开源平台 Annotrieve（MIT 协议，提供网页端、API 与 CLI），每周自动从 Ensembl、NCBI RefSeq、NCBI GenBank 与 Community Registry 聚合 GFF3 元数据，统一映射至 INSDC 组装编号与 NCBI 分类编号，并计算标准化的基因、转录本及 BUSCO 统计指标。截至 2026 年 12 月，平台已收录 9,210 个物种、15,720 份组装的 19,436 套注释，同时系统量化了不同注释流程差异及非编码基因注释不均问题。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：对多物种植物比较基因组、系统演化与泛基因组研究中批量收集并按 BUSCO/特征指标筛选高质量真核 GFF3 注释极具实用效率提升；但目前仅聚合四大公共库，植物社区专库（如 Phytozome、Ensembl Plants 定制版外的地方作物库）仍需补充本地核对。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.22.776184&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;10. Extending the Receptive Field of Genomic Foundation Models through Positional Adaptation and Sparse Pretraining&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;通过位置编码适配与稀疏预训练低成本扩展基因组基础模型感受野至百万碱基尺度&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;基因组基础模型（GFM）常依赖高昂的端到端长上下文架构重训来捕捉远端调控依赖，部署与微调成本极高。作者系统评估了无需全量长上下文预训练的位置扩展策略，包括推理期重缩放旋转频率的 YaRN、校准后移除位置编码的 DRoPE，并提出新方法 SparsePT——从大跨度基因组区间采样保留真实坐标的有序不连续窗口进行稀疏预训练。在多尺度基因组基准评测中，事后上下文扩展可使短上下文模型在 32K 至 1M token 长度上追平原生模型，并在有监督长上下文任务中一致提升基线，同时揭示 YaRN、DRoPE 与 SparsePT 在不同下游任务间各有权衡、无单一最优方案。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：直击植物/作物巨型高重复基因组（如玉米、小麦、大麦）训练与微调长上下文基因组基础模型的算力瓶颈，SparsePT 保留真实基因组坐标的稀疏预训练思路极具借鉴价值；但现有基准主要基于哺乳动物调控任务，在植物高转座子稀疏编码区上的坐标跨度与任务权衡仍需实测验证。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.17.774749&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-28</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-28</link>
@@ -2682,26 +2781,6 @@
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Cell3D: a comprehensive database for interactive 3D visualization and crosstalk analysis of single-cell and spatial omics&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nucleic Acids Research&lt;/div&gt;&lt;p&gt;收录 898 个公开单细胞与空间转录组数据集（11 个物种、约 292 万个细胞/空间点），整合 12 套功能注释体系，支持 2D/3D 交互可视化、多层级特征投影和细胞互作分析。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞/空间数据可视化与整合工具，偏资源类，可作为工具参考。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/nar/gkag1055&quot;&gt;https://doi.org/10.1093/nar/gkag1055&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. Best Practices for Pre-Processing Large-Scale ATAC-Seq Data: Why Epidemiological Studies Demand Greater Stringency&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（bioinformatics 预印本）&lt;/div&gt;&lt;p&gt;提出大规模 ATAC-seq 质控与 peak 集整理流程 PIPPA，用两个细胞分选数据集表明 peak calling 表现随数据集而变、没有单一显著性阈值普遍最优，并给出参数建议；方法也适用于 ChIP-seq 和 CUT&amp;amp;Tag。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：ATAC-seq 预处理的实用经验，做染色质可及性分析时能参考其参数建议。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.22.760939&quot;&gt;https://doi.org/10.64898/2026.10.22.760939&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
 &lt;/body&gt;&lt;/html&gt;</description>
-</item>
-<item>
-<title>每日文献推荐 · 2026-10-27</title>
-<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-10-27</link>
-<guid isPermaLink="false">urn:literature-digest:2026-10-27</guid>
-<pubDate>Tue, 27 Oct 2026 08:31:00 +0800</pubDate>
-<description>&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;每日文献推荐 2026-10-27&lt;/title&gt;
-&lt;style&gt;body{font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:680px;margin:0 auto;padding:16px;line-height:1.6;color:#222;background:#fafafa}h1{font-size:1.25em}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}.t{font-weight:600}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;h1&gt;每日文献推荐 · 2026-10-27&lt;/h1&gt;&lt;p&gt;今天挑了 9 篇。&lt;/p&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. A single‐nucleus multiome profiling reveals the regulatory programs driving plant nematode–induced syncytium&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;&lt;p&gt;对甜菜胞囊线虫（Heterodera schachtii）在拟南芥根上诱导的成熟合胞体做并行 snRNA-seq 和 snATAC-seq，鉴定出多个跨维管与皮层身份的合胞体富集细胞状态和数百个富集基因；拟时序提示合胞体细胞核存在功能分化，开放染色质区域主要富集 AP2、bZIP、bHLH、MYB、TCP 等转录因子基序。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物单细胞多组学（RNA + ATAC 联合）用于生物胁迫，和你的单细胞与调控网络兴趣高度重合，是今天最贴合的一篇。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71707&quot;&gt;https://doi.org/10.1111/nph.71707&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. Phosphatidylcholine acyl turnover facilitates thylakoid lipid remodeling and promotes plant survival under heat stress&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;&lt;p&gt;用遗传、脂质组和光合分析研究拟南芥热胁迫下的膜脂重塑：LPCAT1/2 缺失严重削弱基础和获得性耐热性，导致不可逆的 PSII 损伤和类囊体脂重塑紊乱；热诱导 TAG 合成所需的 DAG 主要来自 lipin 介导的磷脂酸去磷酸化。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物热胁迫的新机制，把 PC 酰基周转与叶绿体膜稳态联系起来，适合你关注的胁迫生理方向。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71698&quot;&gt;https://doi.org/10.1111/nph.71698&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. A spatially deployable iron redox rheostat tunes root growth under nutritional stress&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;PNAS&lt;/div&gt;&lt;p&gt;发现由 CYBDOM 铁还原酶与 LPR 铁氧化酶组成的拮抗模块调控质外体铁稳态，使根生长抑制随铁积累按比例变化而非开关式响应；铁诱导的氧化胁迫上调 HYP1 以限制进一步积铁，且该模块在缺磷时被重新部署到不同组织。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把营养胁迫（铵毒、缺磷）下的根发育可塑性归结到一个可量化的铁调控模块，有转录组区分特异与共有响应，机制清楚。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2614796123&quot;&gt;https://doi.org/10.1073/pnas.2614796123&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. SpatialRegNet: spatially resolved mapping of active regulatory network of human and mouse&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nucleic Acids Research&lt;/div&gt;&lt;p&gt;整合 152 个人和小鼠空间转录组数据集、1322 张切片、约 374 万个 spot，在 spot 水平量化 6733 个转录因子调控子的活性（超过 1270 万对 TF–靶基因），并提供空间异质性、分化轨迹、细胞通讯和三维可视化等在线分析工具。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：虽然是人鼠数据，但空间 GRN 活性的量化与组织方式可借鉴到植物空间组学分析。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/nar/gkag1037&quot;&gt;https://doi.org/10.1093/nar/gkag1037&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. Building computational benchmarks: an Omnibenchmark reimplementation of a single-cell preprocessing pipeline evaluation&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（bioinformatics）&lt;/div&gt;&lt;p&gt;用 Omnibenchmark 框架重新实现一项单细胞预处理基准，在三个数据集上比较五条涵盖过滤、标准化、降维和聚类的 scRNA-seq 流程；统一流程时发现不同工具对聚类 resolution 参数的实现并不相同。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：关注基准的可复现与可扩展设计，对你做单细胞方法比较或扰动建模评估都有实际参考。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.05.01.722166&quot;&gt;https://doi.org/10.64898/2026.05.01.722166&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. scTGCL: A Transformer-Based Graph Contrastive Learning Approach for Efficiently Clustering Single-Cell RNA-seq Data&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv 预印本（bioinformatics）&lt;/div&gt;&lt;p&gt;用多头自注意力自适应构建加权细胞图，再以基因遮蔽加注意力边随机丢弃做对比增强来应对 dropout；在 20 个真实与模拟数据集上，聚类准确率、NMI、ARI 的平均表现优于 9 个基线方法，大数据集上运行更快，代码已开源。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞聚类的新方法，有开源代码，适合快速了解或在自己数据上试用。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.03.28.714542&quot;&gt;https://doi.org/10.64898/2026.03.28.714542&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Urbanisation drives parallel genomic divergence across cities and bumble bee species&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;&lt;p&gt;对中欧九对城乡样点、三种熊蜂共 524 个个体做全基因组分析：遗传多样性对城市化的响应因物种而异，但在高基因流背景下仍检测到跨城市平行的等位基因频率变化和重复的正选择信号，分化高度多基因且多在非编码区，功能富集在胁迫、行为、代谢和免疫通路上跨物种趋同。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：平行进化与环境适应的群体基因组学案例，分析框架（GEA + 选择扫描 + 跨物种比较）可迁移到作物驯化与适应研究。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04322-5&quot;&gt;https://doi.org/10.1186/s13059-026-04322-5&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. Plant Nutrient Homeostasis In A Rising CO2 World&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Journal of Experimental Botany（综述）&lt;/div&gt;&lt;p&gt;综述大气 CO2 升高如何在促进光合与产量的同时降低作物可食部位的营养品质，重点讨论硝态氮与铵态氮在高 CO2 下对氮营养的影响、硝酸盐吸收信号机制、光呼吸与氮同化的关系，以及硫、磷、铁、锌稳态的变化。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物在气候变化下的营养品质问题，和第 3 篇的铁/营养胁迫研究可以对照着读。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/jxb/erag541&quot;&gt;https://doi.org/10.1093/jxb/erag541&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. Two sides of the same coin: the intertwined relationship between photosynthesis and light stresses&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Frontiers in Plant Science（综述）&lt;/div&gt;&lt;p&gt;综述遮荫与强光两类光胁迫对光合作用的影响：遮荫触发避荫反应、降低光合效率；强光导致叶绿素过激发和 ROS 积累，植物通过叶片与叶绿体运动、NPQ、ROS 清除和 ATP/NADPH 稳态等进行光保护，并讨论农业中的光胁迫管理。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：光胁迫与光合的背景综述，弱相关但内容系统，适合作为胁迫方向的补充阅读。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.3389/fpls.2026.1958982&quot;&gt;https://doi.org/10.3389/fpls.2026.1958982&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;/body&gt;&lt;/html&gt;
-</description>
 </item>
 </channel>
 </rss>
