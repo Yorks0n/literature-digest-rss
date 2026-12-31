@@ -5,7 +5,106 @@
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml</link>
 <description>每日精选文献推荐：一天一篇汇总文章，正文为当日 curated digest HTML。由本地 digests 生成，不含虚构论文。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 30 Dec 2026 08:31:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 08:31:00 +0800</lastBuildDate>
+<item>
+<title>每日文献推荐 · 2026-12-31</title>
+<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-31</link>
+<guid isPermaLink="false">urn:literature-digest:2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 08:31:00 +0800</pubDate>
+<description>&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;title&gt;文献精选 2026-12-31（10 篇）&lt;/title&gt;
+&lt;style&gt;body{font-family:-apple-system,BlinkMacSystemFont,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:720px;margin:0 auto;padding:1rem;line-height:1.6;color:#222}.c{border-top:1px solid #bbb;padding:1rem 0}.t,.cn{font-weight:600}.v,.r{color:#555}.v{font-size:.9em}a{color:#1765a6}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1&gt;文献精选 2026-12-31（10 篇）&lt;/h1&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;1. Benchmarking long-read aligner-caller pipelines for structural variant detection across ten angiosperm species with PacBio high-fidelity sequencing&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;十种被子植物 PacBio HiFi 长读长结构变异检测流程的系统基准评测&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;
+&lt;p&gt;植物基因组普遍具有体积大、重复度高和结构复杂等特点，但针对植物的 HiFi 长读长结构变异（SV）检测基准长期缺失。作者基于多种组装变异检测策略为 10 种代表性被子植物构建了碱基级 SV 真值集，并系统评测了 91 套 HiFi 比对器–检测器组合流程。跨物种评估显示流程间与物种间性能异质性显著，缺失检测整体优于插入检测：稳定性得分表明 NGMLR/Sniffles2 与 NGMLR/DeBreak 在跨物种缺失检测中最稳健，Minimap2/Sniffles1、Minimap2/cuteSV2 与 pbmm2/cuteSV1 在插入检测中表现稳健；此外，大片段 SV 与简单重复序列区准确率急剧下降，且单个单倍型 F1 得分在约 15× 覆盖深度时达到峰值。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：直接面向植物基因组结构变异与泛基因组分析的权威基准工作，91 套 HiFi 流程跨十物种评测结论与 15× 单倍型深度拐点对作物长读长重测序极具实操指导价值。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04300-x&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;2. Single-base mapping of occupancy and cooperativity across plant transcription factor families using deaminase-based CAFE-seq&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;基于脱氨酶的 CAFE-seq 在单碱基分辨率解析植物转录因子家族结合占居与协同作用&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;作者开发了酶促脱氨染色质可及性与足迹图谱技术 CAFE-seq，可在全基因组内源开放染色质区以单碱基分辨率同步检测染色质可及性、转录因子（TF）足迹占居及潜在协同共结合模式。在拟南芥幼苗中，CAFE-seq 鉴定出 319,044 个独立足迹（TCP 家族结合频率最高），有效识别了多组织特异调控 TF 及热胁迫下热激转录因子（HSF）的快速动态结合，并联合时序转录组锁定关键动态 TF 对；从头基序挖掘共发现 1,456 个基序（其中 510 个匹配已知序列）。作者还将 CAFE-seq 成功拓展至玉米、燕麦与水稻等主要单子叶作物，展示了其在解析植物顺式调控语法中的广泛适用性。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：在拟南芥及玉米、水稻、燕麦等多作物中落地的单碱基 TF 足迹与协同结合新技术，直接服务于植物顺式调控语法解码与精准育种元件挖掘。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.27.776713&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;3. Conserved RGN effectors from Phytophthora spp. target plant autophagic pathways to promote pathogenicity&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;疫霉属保守效应子 RGN 靶向激活植物自噬通路以促进致病性&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Nature Communications&lt;/div&gt;
+&lt;p&gt;大豆疫霉（Phytophthora sojae）可通过分泌效应子劫持宿主免疫，但其操纵植物自噬的分子机制一直未明。研究鉴定出一种非经典 RxLR 效应子 PsRGN1：它通过结合 Ca&lt;sup&gt;2+&lt;/sup&gt; 促进宿主 ATG6 与激酶 CPGK1 互作并增强 ATG6 在 Thr305 位点的磷酸化，进而推动磷脂酰肌醇 3-激酶（PI3K）复合物装配、激活植物自噬并诱导细胞死亡以促进病原菌侵染。此外，不同疫霉属物种中定位于自噬体的同源 RGN 蛋白均保留了靶向激活植物自噬的保守功能。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：解析了大豆疫霉效应子依赖 Ca&lt;sup&gt;2+&lt;/sup&gt; 经 CPGK1–ATG6(Thr305) 磷酸化劫持植物自噬 PI3K 复合物的保守致病机制，为豆科抗疫霉育种提供新切入点。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41467-026-79490-w&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;4. Paralogous carotenoid acyltransferases LbaZAT1/LbaZAT2 of Lycium barbarum divergently orchestrate lipid homeostasis and plastid morphogenesis&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;枸杞旁系同源类胡萝卜素酰基转移酶 LbaZAT1 与 LbaZAT2 分化调控脂质稳态与质体形态建成&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;研究在宁夏枸杞（Lycium barbarum）中鉴定出一对底物偏好分化的旁系同源类胡萝卜素酰基转移酶 LbaZAT1（可酯化 α 与 β 分支类胡萝卜素）与 LbaZAT2（偏好 α 分支）。整合转录组与脂质组表明，在番茄果实中过表达任一同源基因均引发核心类胡萝卜素合成基因的组织特异反馈调控及广泛脂质重塑；透射电镜进一步揭示了跨愈伤组织质体、叶片叶绿体与果实有色体均一致的形态分化——LbaZAT1 促进球形质体形成（且特异与 LbaTic40、LbaFBN2a 物理互作以促进酯化类胡萝卜素转运与质体小球储存），而 LbaZAT2 驱动质体伸长。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：把类胡萝卜素酯化酶旁系分化、脂质代谢重编程与叶绿体/有色体超微形态建成直接关联，兼具植物次生代谢、细胞器发育与营养强化价值。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag965&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;5. CsTOR regulates cucumber powdery mildew susceptibility via phosphorylation-dependent nuclear localization of CsbZIP61 to activate CsERF1B&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;黄瓜 TOR 激酶通过磷酸化调控 CsbZIP61 入核激活 CsERF1B 以介导白粉病感病性&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;
+&lt;p&gt;雷帕霉素靶蛋白（TOR）激酶是植物生长与逆境应答的保守核心，但其在作物抗病中的磷酸化转录下游通路仍不清楚。研究在黄瓜白粉病（Podosphaera xanthii）侵染中鉴定出受水杨酸与病原诱导的 bZIP 转录因子 CsbZIP61：过表达 CsbZIP61 增强感病性，而沉默或突变该基因可提升防御基因表达与抗氧化能力从而增强抗病性。机制上，CsTOR 直接互作并磷酸化 CsbZIP61（Ser110 取代影响其核积累与转录活性），入核后的 CsbZIP61 直接结合并激活 CsERF1B 启动子；拟磷酸化变体 CsbZIP61&lt;sup&gt;S110D&lt;/sup&gt; 进一步强化 CsERF1B 激活与感病表型，确立了 CsTOR–CsbZIP61–CsERF1B 调控模块。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：补全了作物中保守生长枢纽 TOR 激酶经 Ser110 磷酸化门控 bZIP 入核调控抗病/感病转录程序的直接分子证据。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag961&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;6. PFPTok enables efficient long-context genomic sequence modeling&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;PFPTok：基于无前缀解析的高效长上下文基因组序列词元化方法&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;
+&lt;p&gt;词元化方式是制约 Transformer 基因组模型上下文长度的关键瓶颈。作者提出基于无前缀解析（Prefix-Free Parsing, PFP）的基因组词元化器 PFPTok，利用基因组序列固有的重复性构建紧凑词典表征。在结核分枝杆菌耐药预测任务中，PFPTok 取得与 BPE、Unigram 相当或更优的性能且支持整基因组直接建模；在 DNALongBench 的增强子–靶基因预测与 eQTL 分类任务中，PFPTok 在固定 token 预算下达到与单碱基级模型相当的精度，同时显著降低微调计算成本。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：利用序列重复性压缩词元的 PFP 思路天然契合转座子与重复序列比例极高的植物/作物长上下文基因组建模降本提效；但对富含高变异短串联重复与多倍体亚基因组同源区的植物基因组词典构建及单碱基变异敏感度仍需实测验证。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04363-w&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;7. AURA decomposes spatial gene expression to reveal composition-dependent regulation&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;AURA：无需预设空间域即可量化单细胞空间转录组中局部邻域组成依赖的基因调控&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;
+&lt;p&gt;单细胞分辨率空间转录组可将细胞表达与其微环境关联，但现有方法大多依赖预先划定的离散空间域或生态位。作者提出可扩展至数百万细胞的统计框架 AURA，直接检验并量化特定细胞类型的基因表达如何依赖其周围连续细胞组成，将该组成依赖效应与细胞内在转录输出分离，同时自动标记邻近转录本串扰（spillover）。AURA 经模拟校准并适用于 Xenium、CosMx 与 Visium HD 平台，在淋巴结、肺纤维化与肿瘤组织中揭示了组织成少数可解释轴线的广泛微弱邻域调控效应。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：无需预设离散空间域即可量化连续邻域细胞组成对目标细胞表达的调控并识别转录本串扰，十分适合植物根尖、叶片维管束与共生根瘤等高分辨率空间转录组分析；迁移至植物体系时需针对细胞壁边界和低表达转录本特点校准邻域半径与串扰阈值。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04357-8&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;8. Benchmarking niche identification via domain segmentation for spatial transcriptomics data&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;空间转录组 16 种域分割算法在功能微环境识别中的系统基准评测&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;
+&lt;p&gt;空间转录组中常直接用“域分割（domain segmentation）”算法识别“功能微环境（niche）”，但二者定义并不等同。作者基于高分辨率单细胞 CosMx 淋巴结空间转录组精细标注参考集，系统评测了 16 种主流域分割算法，发现绝大多数算法在默认配置下无法准确还原生物学定义的功能微环境边界：外周细胞类型的随机浸润显著拉低空间信噪比，使偏好局部转录组方差的现有算法掩盖了核心功能谱系的空间架构。研究进一步证明，对核心功能谱系施加策略性加权可在部分框架中恢复微环境边界分辨率。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：清晰区分了“转录组均质空间域”与“功能微环境”，为植物根尖、维管束、花分生组织及侵染病灶等空间转录组域分割工具选型与核心标记细胞加权策略提供重要参考；不过植物细胞空间排布高度固定且极少随机浸润，需结合植物组织切片特征校验权重设定。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04346-x&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;9. Joint-Cabernet enables scalable single-cell joint profiling of transcriptomes with DNA methylation and hydroxymethylation in the brain&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;Joint-Cabernet：无需亚硫酸氢盐处理的单细胞转录组、5mC 与 5hmC 同步多组学测序&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;
+&lt;p&gt;传统亚硫酸氢盐测序无法区分 5-甲基胞嘧啶（5mC）与 5-羟甲基胞嘧啶（5hmC）且对 DNA 损伤严重。作者开发了免亚硫酸氢盐、可扩展的单细胞联合测序平台 Joint-Cabernet，可在同一细胞核内同步捕获转录组、5mC 与 5hmC，并在 47,712 个成年小鼠脑细胞核中绘制了细胞类型特异羟甲基化图谱，揭示了“渐进式去甲基化”与“稳态羟甲基化”两类与基因激活相关的表观调控模式。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：免亚硫酸氢盐酶法高通量单细胞“转录组 + DNA 甲基化”联测策略极具技术借鉴价值，未来若适配植物抽核体系与 CG/CHG/CHH 非对称甲基化上下文，将大幅推动植物单细胞表观多组学研究；需注意植物中 5hmC 丰度极低，核心迁移价值在免亚硫酸氢盐单核 5mC–RNA 联测架构。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04351-0&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;section class=&quot;c&quot;&gt;
+&lt;div class=&quot;t&quot;&gt;10. scPRIME: path-based regulatory inference and multi-entity embedding for single-cell chromatin accessibility&lt;/div&gt;
+&lt;div class=&quot;cn&quot;&gt;scPRIME：融合异构图多实体嵌入与路径推断的单细胞染色质可及性调控网络解析&lt;/div&gt;
+&lt;div class=&quot;v&quot;&gt;bioRxiv&lt;/div&gt;
+&lt;p&gt;现有 scATAC-seq 分析常将细胞降维聚类与下游转录因子（TF）活性推断割裂，而现有共享空间图嵌入又因均匀负采样和直接距离度量忽略了“细胞→开放峰→基序”的调控路径。作者提出异构图框架 scPRIME，将细胞、开放峰与 TF 基序统一建模，通过自适应难负样本采样学习多实体嵌入，并经由开放峰路径推断细胞–TF 调控关系。在 10 套 scATAC-seq 数据集及 8 种竞争方法对比中，scPRIME 取得最优综合聚类表现、更低运行时间与内存开销并支持批次校正；在多组学数据中其推断的 TF 活性与配对 RNA 表达相关性最高，并精准解析细胞类型特异的 TF–增强子–靶基因回路。&lt;/p&gt;
+&lt;p class=&quot;r&quot;&gt;推荐理由：跨领域方法：将“细胞–开放峰–TF 基序”三类节点统一建图并做路径式调控推断，非常适合植物单核 ATAC-seq（snATAC-seq）结合 JASPAR/PlantTFDB 基序库直接构建细胞类型特异顺式调控回路；迁移至植物体系时需依据植物顺式元件分布与基因组大小重新设定峰–基因关联窗口。&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.12.28.777128&quot;&gt;Home Page&lt;/a&gt;&lt;/p&gt;
+&lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</description>
+</item>
 <item>
 <title>每日文献推荐 · 2026-12-30</title>
 <link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-12-30</link>
@@ -2842,26 +2941,6 @@
 <guid isPermaLink="false">urn:literature-digest:2026-10-30</guid>
 <pubDate>Fri, 30 Oct 2026 08:31:00 +0800</pubDate>
 <description>&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;每日文献推荐 2026-10-30&lt;/title&gt;&lt;style&gt;body{font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:680px;margin:0 auto;padding:16px;line-height:1.6;color:#222;background:#fafafa}h1{font-size:1.25em}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}.t{font-weight:600}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;&lt;h1&gt;每日文献推荐 · 2026-10-30&lt;/h1&gt;&lt;p&gt;今天挑了 10 篇。&lt;/p&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. Allelic tuning of PtoRLK609 kinase activity shapes adaptive xylem remodeling in Populus tomentosa&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;&lt;p&gt;在302份毛白杨群体转录组与群体基因组中，定位到与气候相关木质素变异关联的壁相关激酶PtoRLK609；北方干旱凉爽群体近乎固定的Hap2激酶活性更高，通过磷酸化转录因子PtoERF105增强木质素合成基因和导管发育调控因子表达，提高木质化、S/G比与保水能力。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：树木气候适应 + 群体基因组 + 激酶等位变异，正好对应作物胁迫与进化育种兴趣。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag328&quot;&gt;https://doi.org/10.1093/plcell/koag328&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. Directional water transport system resolves fertilization-dispersal conflicts in Marchantia&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Plants&lt;/div&gt;&lt;p&gt;在地钱雌性生殖托上发现定向输水系统，由GRAS转录因子MpLAS协调表面结构发育以保证陆生缺水条件下的精卵受精；柄的形成依赖MpGRAS10调控赤霉素相关代谢。祖先状态重建显示促受精性状在促散播的柄之后出现，体现功能冲突驱动复杂性状组装。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：陆地植物生殖进化与复杂性状组装，正对进化兴趣。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41477-026-02450-1&quot;&gt;https://doi.org/10.1038/s41477-026-02450-1&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. The SCHENGEN pathway regulates lignin barrier formation via the receptor-like cytoplasmic kinase BIK1 in plant immunity&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Plants&lt;/div&gt;&lt;p&gt;拟南芥中原本负责凯氏带监视的SGN3/GSO1与CIF肽在叶片效应子触发免疫中控制木质素屏障与抗病；SGN3优先以BAK1为共受体并直接激活BIK1，NLR驱动的CIF-SGN3-BIK1与模式识别受体通路协同促进ROS与木质素聚合。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把根系屏障监测模块接到免疫木质素沉积，植物免疫与细胞壁交叉的重要发现。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41477-026-02446-x&quot;&gt;https://doi.org/10.1038/s41477-026-02446-x&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. Telomere-to-telomere genome of a dodecaploid desert shrub Prunus pedunculata reveals polyploidy-driven arid adaptation&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Genome Biology&lt;/div&gt;&lt;p&gt;完成蒙古高原干旱灌木柄扁桃的端粒到端粒基因组：十二倍体（2n=96）、1.38 Gb、48条染色体；确认同源多倍化约349万年前，与青藏高原抬升和亚洲内陆干旱化同期。器官特异转录组显示ABA、CLE25、BES1/BIN2与生长素模块协同，干旱诱导基因与扩展基因家族显著重叠。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物超高倍性T2T加干旱适应，基因组与胁迫进化两条兴趣线都踩中。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1186/s13059-026-04317-2&quot;&gt;https://doi.org/10.1186/s13059-026-04317-2&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. Maize endonuclease NOB1 couples ribosome biogenesis with translational regulation during kernel development&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;&lt;p&gt;鉴定玉米保守旁系同源ZmNOB1a/b，二者具RNA结合与内切酶活性并关联pre-40S；双敲严重损害配子体传递、胚与胚乳发育，伴随D位点切割缺陷、核糖体组装与翻译能力下降，淀粉与贮藏蛋白减少；ZmNOB1还与翻译起始因子eIF4A直接互作。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物籽粒发育的核糖体生物发生关键节点，连接翻译调控与产量品质。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag330&quot;&gt;https://doi.org/10.1093/plcell/koag330&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. A homolog of Growth Regulating Factor Targets Protein Synthesis Genes to Regulate Seed Protein Accumulation in Soybean&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;&lt;p&gt;大豆GmGRF5a正向调控籽粒蛋白积累：原生或CAB3启动子过表达可提高约1个百分点蛋白且三年田间无产量惩罚，CRISPR突变体蛋白与油分下降。DAP-seq与转录组显示其直接激活贮藏蛋白与翻译组分基因；WRC结构域附近124位氨基酸自然变异与蛋白含量及纬度育种偏好相关。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：大豆蛋白QTL级别的转录因子靶点，可直接对接高蛋白育种。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag805&quot;&gt;https://doi.org/10.1093/plphys/kiag805&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. 4-hydroxyphenethyl alcohol, a phenolic metabolite synthesized by GhADH1, positively regulates cotton fiber elongation&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Plant Physiology&lt;/div&gt;&lt;p&gt;棉花纤维伸长阶段高表达的MDR同源基因GhADH1-A/D催化4-HPAA生成4-HPEA；敲除纤维变短铃变小，过表达相反。4-HPEA与过表达转录组一致激活生长素信号，生长素抑制剂可消除伸长促进效应。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：次生代谢调控纤维品质的新路径。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plphys/kiag806&quot;&gt;https://doi.org/10.1093/plphys/kiag806&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. A RIN-SlJMJ6 transcriptional-epigenetic module activates carotenoid biosynthesis through H3K27me3 demethylation in tomato&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;New Phytologist&lt;/div&gt;&lt;p&gt;番茄组蛋白H3K27me3去甲基化酶SlJMJ6与成熟主调控因子RIN物理并功能互作，共占据并激活PSY1 DXS1 ZISO等类胡萝卜素合成基因。rin中SlJMJ6占据下降，显示转录因子可招募染色质修饰酶做位点特异表观激活。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：果实成熟的转录与表观协同模块，对植物表观调控有参考。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1111/nph.71672&quot;&gt;https://doi.org/10.1111/nph.71672&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. Localized Chromatin Rewiring Shapes Rhythmic Transcription within a Stable 3D Genome in Rice&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（genomics 预印本）&lt;/div&gt;&lt;p&gt;水稻24小时昼夜周期六个时间点整合BL-Hi-C、H3K9ac ChIP-seq与RNA-seq：高层级A/B区室与TAD基本稳定（大于84.5%与大于95%保守），但557个动态区室转换与活性染色质标记联动；结构域内接触与染色质环呈强时间可塑性，黎明与清晨相互作用锚点富集Myb基序。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物3D基因组与昼夜转录的时空耦合，接昨天PDS5A那条线。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.23.761304&quot;&gt;https://doi.org/10.64898/2026.10.23.761304&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. Scooby-2: fine-tuning AlphaGenome for single-cell genomic track prediction&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（bioinformatics 预印本）&lt;/div&gt;&lt;p&gt;在AlphaGenome上加细胞特异解码器，从DNA序列预测单细胞RNA-seq coverage与染色质可及性轨迹。NeurIPS骨髓单细胞数据上细胞类型特异表达差异Pearson相关0.56（原Scooby 0.53）；蒸馏骨干上OneK1K eQTL效应一致性Spearman从0.37提到0.47。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：单细胞分辨率序列到功能模型，方法兴趣强文；虽是人类数据，框架可借鉴。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.28.762238&quot;&gt;https://doi.org/10.64898/2026.10.28.762238&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;</description>
-</item>
-<item>
-<title>每日文献推荐 · 2026-10-29</title>
-<link>https://yorks0n.github.io/literature-digest-rss/feed.xml#2026-10-29</link>
-<guid isPermaLink="false">urn:literature-digest:2026-10-29</guid>
-<pubDate>Thu, 29 Oct 2026 08:31:00 +0800</pubDate>
-<description>&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;&lt;title&gt;每日文献推荐 2026-10-29&lt;/title&gt;
-&lt;style&gt;body{font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif;max-width:680px;margin:0 auto;padding:16px;line-height:1.6;color:#222;background:#fafafa}h1{font-size:1.25em}.c{background:#fff;border-radius:10px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}.t{font-weight:600}.v{color:#777;font-size:.9em}.r{color:#0a6b4f}a{color:#1a5fb4;word-break:break-all}&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
-&lt;h1&gt;每日文献推荐 · 2026-10-29&lt;/h1&gt;&lt;p&gt;今天挑了 10 篇。&lt;/p&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;1. SmartPE enables efficient prime editing in dicot crops&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature Plants&lt;/div&gt;&lt;p&gt;SmartPE 把双 pegRNA、在逆转录模板里刻意设计错配碱基、顺式调控元件和改造过的逆转录酶组合起来，在拟南芥、番茄、大豆、甘蓝型油菜原生质体中把先导编辑效率提高约 6 到 38 倍；稳定转化中实现拟南芥 FLAG 标签无缝插入和番茄增强子与重组位点插入，效率最高 32.3%。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：双子叶作物精准编辑的实用新工具，做番茄、大豆等功能验证或育种编辑时很可能直接用得上，今天最值得先看。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41477-026-02447-w&quot;&gt;https://doi.org/10.1038/s41477-026-02447-w&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;2. Promoter variation in BraHDAC1 modulates stomatal regulation and thermotolerance in Brassica rapa&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;&lt;p&gt;结合 GWAS 和 BSA，在白菜组蛋白去乙酰化酶基因 BraHDAC1 启动子里找到两个 SNP，它们只在耐热单倍型中构成 ABRE-CE 顺式元件，让 BraAREB1 在高温下激活 BraHDAC1；后者通过 H3K9/K14 去乙酰化抑制果胶甲酯酶 BraPME1，进而影响气孔先开后关的时序，帮助叶片蒸腾降温。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：自然变异 + 顺式调控 + 表观修饰 + 热胁迫气孔生理，一条完整的作物胁迫适应机制链。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag329&quot;&gt;https://doi.org/10.1093/plcell/koag329&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;3. The lncRNA-encoded micropeptide ANCHOR promotes lateral root growth and drought tolerance in rice&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;PNAS&lt;/div&gt;&lt;p&gt;水稻 lncRNA 编码的小肽 ANCHOR 主要在侧根原基表达，定位于质体，像「分子胶」一样促进赖氨酸合成酶 LL-DAPAT 二聚化，通过赖氨酸代谢提高生长素前体色氨酸水平；过表达使侧根更长更粗、抗旱性增强，敲除则相反。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：作物根系构型与干旱胁迫，同时涉及非编码 RNA 编码小肽这一容易在注释中被漏掉的基因组元件。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1073/pnas.2623578123&quot;&gt;https://doi.org/10.1073/pnas.2623578123&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;4. PDS5A restricts SYN4-dependent long-range chromatin contacts to shape TAD-like chromatin architecture in Arabidopsis&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;The Plant Cell&lt;/div&gt;&lt;p&gt;用 Hi-C 和 Micro-C 证明拟南芥黏连蛋白调节因子 PDS5A 是主要的黏连蛋白卸载因子，限制依赖 kleisin SYN4 的环挤出；pds5a 突变体出现跨组织、跨倍性都很相似的 TAD 样结构域，高转录的开放启动子充当环和条纹的锚点，新形成的远程接触可作为顺式调控模块影响基因表达。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物 3D 基因组组织的机制性工作，回答了植物里环挤出怎么被调控，对理解植物远端调控很有参考价值。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1093/plcell/koag325&quot;&gt;https://doi.org/10.1093/plcell/koag325&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;5. Contrasting genomic routes to domestication in Occidental and Oriental pears&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（genomics 预印本）&lt;/div&gt;&lt;p&gt;用分谱系参考基因组分析欧洲和东亚 396 份野生与栽培梨的 SNP 和转座子多态性，发现驯化瓶颈弱、野生与栽培间基因流广泛；欧洲甜食梨和酿酒梨按用途独立分化，东亚砂梨在中日走了不同路线；栽培梨的有害突变负担反而低于野生种，不支持「驯化代价」假说。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：多年生果树驯化的群体基因组学，涉及谱系分化、选择扫描和结构变异，正对你的驯化与进化兴趣。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1101/2025.11.17.687327&quot;&gt;https://doi.org/10.1101/2025.11.17.687327&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;6. Integrating Green Revolution Rht-1 Alleles in Diverse Wheat Landraces Using CRISPR/Cas9, Cytosine Base Editing and Prime Editing&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（molecular biology 预印本）&lt;/div&gt;&lt;p&gt;在 Watkins 地方品种集合中 5 个少被利用的祖先群体里，组合 CRISPR/Cas9 删除 DELLA 基序、小麦适配的胞嘧啶碱基编辑和先导编辑，精确复制绿色革命半矮秆 Rht-D1b 的 G-to-T 突变；先导编辑活性在不同基因型间差异很大。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：把驯化关键等位基因直接编辑进多样的地方品种，是挖掘作物遗传多样性的新思路，和上面的 SmartPE 可以对照着看。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.03.16.712109&quot;&gt;https://doi.org/10.64898/2026.03.16.712109&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;7. Conserved genes, discordant structure: a pangenomic view of plant mitochondrial genome evolution&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（evolutionary biology 预印本）&lt;/div&gt;&lt;p&gt;从头组装注释了 300 多个植物线粒体基因组，构建跨陆地植物系统发育的「超级」泛基因组：基因内容高度保守，苔藓和地钱的基因顺序也保守，但维管植物中共线性几乎完全崩溃；系统发育混合模型显示基因组大小和散在重复比例最能预测结构复杂度，来自核和质体的 DNA 转移并不驱动基因组扩张。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：谱系尺度的细胞器基因组进化 + 泛基因组方法，进化与基因组两条兴趣线都踩中。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.26.761860&quot;&gt;https://doi.org/10.64898/2026.10.26.761860&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;8. Creator 1.0: Phylogeny-Guided Stagewise Pretraining for Plant Genome Foundation Models across 1,000 Species&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（genomics 预印本）&lt;/div&gt;&lt;p&gt;20 亿参数的植物基因组语言模型，在 1000 个植物基因组上按系统发育顺序分 83 个阶段预训练，留下 52 个对应不同目的的检查点；在 GENEB 的 10 个植物任务中排第一，不同 lncRNA 任务和少样本设定下最佳检查点不同。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：植物专用 DNA 基础模型，把系统发育结构用进预训练，可以留意后续能否用于植物调控元件预测。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.22.761197&quot;&gt;https://doi.org/10.64898/2026.10.22.761197&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;9. Genetic variants shape single-cell chromatin accessibility and disease risk&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;Nature&lt;/div&gt;&lt;p&gt;对 1042 名带全基因组测序的供体约 350 万个外周血单个核细胞做 scATAC-seq，在 28 种免疫细胞中鉴定 24 万多个 caQTL（60% 细胞类型特异），与单细胞 eQTL 共定位得到约 2.9 万个候选顺式调控元件，并显示 caQTL 比 eQTL 能多解释 4.5% 到 22.6% 的 GWAS 信号。（摘要原缺，已从出版社页面补全）&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：人类数据，但它是单细胞分辨率遗传调控图谱的方法标杆，细胞类型特异 QTL 和细胞状态交互的分析框架可以借鉴。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1038/s41586-026-11173-4&quot;&gt;https://doi.org/10.1038/s41586-026-11173-4&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;div class=&quot;c&quot;&gt;&lt;div class=&quot;t&quot;&gt;10. How Much Can AI Virtual Cells Gain from Unified Perturbational Modeling?&lt;/div&gt;&lt;div class=&quot;v&quot;&gt;bioRxiv（bioinformatics 预印本）&lt;/div&gt;&lt;p&gt;提出统一扰动建模，用基因通道对齐、共享扰动编码和表达与身份的联合嵌入三个模块，把测量基因集、扰动类型和细胞背景都不同的 Perturb-seq 数据整合进一个 VAE 预测器；汇集 1.1 亿个细胞训练十亿参数模型，在遗传扰动基准上表现最好，并在 Tahoe-100M 留出细胞系上优于 State。&lt;/p&gt;&lt;p class=&quot;r&quot;&gt;推荐理由：直接对应你的单细胞扰动建模兴趣，讨论的是异质扰动数据怎么整合，这正是扩大训练数据时最头疼的问题。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.64898/2026.10.25.761625&quot;&gt;https://doi.org/10.64898/2026.10.25.761625&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;
-&lt;/body&gt;&lt;/html&gt;</description>
 </item>
 </channel>
 </rss>
